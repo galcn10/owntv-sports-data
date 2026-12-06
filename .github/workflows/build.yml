@@ -28,6 +28,9 @@ jobs:
       - run: python3 scripts/venues.py
         continue-on-error: true
         timeout-minutes: 8
+      - run: python3 scripts/venue_photos.py
+        continue-on-error: true
+        timeout-minutes: 8
       - run: python3 scripts/cycling.py
         continue-on-error: true
         timeout-minutes: 15
@@ -47,5 +50,5 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add acb.json euroleague.json eurocup.json primerafeb.json lega.json asobal.json ehfcl.json ehfel.json lnh.json hhl.json khl.json hbl.json tennis.json competitions.json venues.json venues_cache.json venues_manual.json cycling.json snooker.json dakar.json wrc.json davis.json logos
+          git add acb.json euroleague.json eurocup.json primerafeb.json lega.json asobal.json ehfcl.json ehfel.json lnh.json hhl.json khl.json hbl.json tennis.json competitions.json venues.json venues_cache.json venues_manual.json venue_photos.json venue_photos_cache.json cycling.json snooker.json dakar.json wrc.json davis.json logos
           git diff --cached --quiet || { git commit -qm "Update data"; git pull -q --rebase; git push; }
