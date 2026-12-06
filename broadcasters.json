@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "season": "2026/27",
+ "about": "Who shows each competition in each country (ISO code). Written by hand from the rights holders' and the press's announcements; checked 6 Dec 2026. 'pay': where every match or most of them are; 'free': free-to-air, usually a few matches.",
+ "leagues": {
+  "esp.1": {"ES": {"pay": ["Movistar Plus+", "DAZN"], "free": ["DAZN (1 partido por jornada)", "Teledeporte (1 partido por jornada)"]}},
+  "esp.2": {"ES": {"pay": ["DAZN", "Movistar Plus+", "Orange TV"], "free": ["Autonómicas (algunos partidos)"]}},
+  "esp.copa_del_rey": {"ES": {"pay": ["Movistar Plus+"], "free": ["RTVE (algunos partidos)"]}},
+  "esp.super_cup": {"ES": {"pay": ["Movistar Plus+"]}},
+  "uefa.champions": {"ES": {"pay": ["Movistar Plus+"], "free": ["La 1 (la final)"]}},
+  "uefa.europa": {"ES": {"pay": ["Movistar Plus+"]}},
+  "uefa.europa.conf": {"ES": {"pay": ["Movistar Plus+"]}},
+  "uefa.super_cup": {"ES": {"pay": ["Movistar Plus+"]}},
+  "uefa.nations": {"ES": {"pay": ["DAZN"]}},
+  "eng.1": {"ES": {"pay": ["DAZN"]}},
+  "ita.1": {"ES": {"pay": ["DAZN"]}},
+  "ger.1": {"ES": {"pay": ["DAZN"]}},
+  "f1": {"ES": {"pay": ["DAZN"], "free": ["Telecinco (algunos Grandes Premios)"]}},
+  "motogp": {"ES": {"pay": ["DAZN"], "free": ["Telecinco (algunos Grandes Premios)"]}},
+  "acb": {"ES": {"pay": ["DAZN", "Movistar Plus+ (2 partidos por jornada)"], "free": ["DAZN (1 partido por jornada)", "Autonómicas (algunos partidos)"]}},
+  "asobal": {"ES": {"pay": ["Asobal TV", "Eurosport 2 · HBO Max (2 partidos por jornada)"]}}
+ }
+}
