@@ -1,23 +1,338 @@
 {
  "v": 1,
  "season": "2026/27",
- "about": "Who shows each competition in each country (ISO code). Written by hand from the rights holders' and the press's announcements; checked 6 Dec 2026. 'pay': where every match or most of them are; 'free': free-to-air, usually a few matches.",
+ "about": "Who shows each competition in each country (ISO code). Written by hand from the rights holders' and the press's announcements; Spain, Mexico, Argentina, Colombia and Chile checked 6 Dec 2026. 'pay': where every match or most of them are; 'free': free-to-air, usually a few matches.",
  "leagues": {
-  "esp.1": {"ES": {"pay": ["Movistar Plus+", "DAZN"], "free": ["DAZN (1 partido por jornada)", "Teledeporte (1 partido por jornada)"]}},
-  "esp.2": {"ES": {"pay": ["DAZN", "Movistar Plus+", "Orange TV"], "free": ["Autonómicas (algunos partidos)"]}},
-  "esp.copa_del_rey": {"ES": {"pay": ["Movistar Plus+"], "free": ["RTVE (algunos partidos)"]}},
-  "esp.super_cup": {"ES": {"pay": ["Movistar Plus+"]}},
-  "uefa.champions": {"ES": {"pay": ["Movistar Plus+"], "free": ["La 1 (la final)"]}},
-  "uefa.europa": {"ES": {"pay": ["Movistar Plus+"]}},
-  "uefa.europa.conf": {"ES": {"pay": ["Movistar Plus+"]}},
-  "uefa.super_cup": {"ES": {"pay": ["Movistar Plus+"]}},
-  "uefa.nations": {"ES": {"pay": ["DAZN"]}},
-  "eng.1": {"ES": {"pay": ["DAZN"]}},
-  "ita.1": {"ES": {"pay": ["DAZN"]}},
-  "ger.1": {"ES": {"pay": ["DAZN"]}},
-  "f1": {"ES": {"pay": ["DAZN"], "free": ["Telecinco (algunos Grandes Premios)"]}},
-  "motogp": {"ES": {"pay": ["DAZN"], "free": ["Telecinco (algunos Grandes Premios)"]}},
-  "acb": {"ES": {"pay": ["DAZN", "Movistar Plus+ (2 partidos por jornada)"], "free": ["DAZN (1 partido por jornada)", "Autonómicas (algunos partidos)"]}},
-  "asobal": {"ES": {"pay": ["Asobal TV", "Eurosport 2 · HBO Max (2 partidos por jornada)"]}}
+  "esp.1": {
+   "ES": {
+    "pay": [
+     "Movistar Plus+",
+     "DAZN"
+    ],
+    "free": [
+     "DAZN (1 partido por jornada)",
+     "Teledeporte (1 partido por jornada)"
+    ]
+   },
+   "MX": {
+    "pay": [
+     "Sky Sports"
+    ],
+    "free": [
+     "Canal 5 (1 partido por jornada)"
+    ]
+   },
+   "AR": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CO": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CL": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   }
+  },
+  "esp.2": {
+   "ES": {
+    "pay": [
+     "DAZN",
+     "Movistar Plus+",
+     "Orange TV"
+    ],
+    "free": [
+     "Autonómicas (algunos partidos)"
+    ]
+   }
+  },
+  "esp.copa_del_rey": {
+   "ES": {
+    "pay": [
+     "Movistar Plus+"
+    ],
+    "free": [
+     "RTVE (algunos partidos)"
+    ]
+   },
+   "MX": {
+    "pay": [
+     "Sky Sports"
+    ]
+   }
+  },
+  "esp.super_cup": {
+   "ES": {
+    "pay": [
+     "Movistar Plus+"
+    ]
+   }
+  },
+  "uefa.champions": {
+   "ES": {
+    "pay": [
+     "Movistar Plus+"
+    ],
+    "free": [
+     "La 1 (la final)"
+    ]
+   },
+   "MX": {
+    "pay": [
+     "HBO Max",
+     "TNT Sports",
+     "FOX"
+    ]
+   },
+   "AR": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CO": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CL": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   }
+  },
+  "uefa.europa": {
+   "ES": {
+    "pay": [
+     "Movistar Plus+"
+    ]
+   },
+   "AR": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CO": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CL": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   }
+  },
+  "uefa.europa.conf": {
+   "ES": {
+    "pay": [
+     "Movistar Plus+"
+    ]
+   },
+   "AR": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CO": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CL": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   }
+  },
+  "uefa.super_cup": {
+   "ES": {
+    "pay": [
+     "Movistar Plus+"
+    ]
+   }
+  },
+  "uefa.nations": {
+   "ES": {
+    "pay": [
+     "DAZN"
+    ]
+   }
+  },
+  "eng.1": {
+   "ES": {
+    "pay": [
+     "DAZN"
+    ]
+   },
+   "MX": {
+    "pay": [
+     "HBO Max",
+     "FOX One"
+    ]
+   },
+   "AR": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CO": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CL": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   }
+  },
+  "ita.1": {
+   "ES": {
+    "pay": [
+     "DAZN"
+    ]
+   }
+  },
+  "ger.1": {
+   "ES": {
+    "pay": [
+     "DAZN"
+    ]
+   },
+   "MX": {
+    "pay": [
+     "FOX"
+    ]
+   },
+   "AR": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CO": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CL": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   }
+  },
+  "f1": {
+   "ES": {
+    "pay": [
+     "DAZN"
+    ],
+    "free": [
+     "Telecinco (algunos Grandes Premios)"
+    ]
+   },
+   "MX": {
+    "pay": [
+     "Sky Sports"
+    ],
+    "free": [
+     "Canal 5"
+    ]
+   },
+   "AR": {
+    "pay": [
+     "Fox Sports",
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CO": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CL": {
+    "pay": [
+     "ESPN Premium",
+     "Disney+ Premium"
+    ]
+   }
+  },
+  "motogp": {
+   "ES": {
+    "pay": [
+     "DAZN"
+    ],
+    "free": [
+     "Telecinco (algunos Grandes Premios)"
+    ]
+   }
+  },
+  "acb": {
+   "ES": {
+    "pay": [
+     "DAZN",
+     "Movistar Plus+ (2 partidos por jornada)"
+    ],
+    "free": [
+     "DAZN (1 partido por jornada)",
+     "Autonómicas (algunos partidos)"
+    ]
+   }
+  },
+  "asobal": {
+   "ES": {
+    "pay": [
+     "Asobal TV",
+     "Eurosport 2 · HBO Max (2 partidos por jornada)"
+    ]
+   }
+  },
+  "fra.1": {
+   "MX": {
+    "pay": [
+     "FOX"
+    ]
+   },
+   "AR": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CO": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CL": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   }
+  }
  }
 }
