@@ -1,6 +1,6 @@
 {
  "adidas arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Chabe01",
    "l": "CC BY-SA 4.0",
@@ -12,10 +12,10 @@
   "home": null,
   "item": "Adidas Arena",
   "name": "Adidas Arena, Paris",
-  "r": 1
+  "r": 2
  },
  "alexandreio melathron": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "en:User:Salonica84",
    "l": "Public domain",
@@ -27,10 +27,10 @@
   "home": null,
   "item": "Alexandreio Melathron",
   "name": "Alexandreio Melathron, Thessaloniki",
-  "r": 1
+  "r": 2
  },
  "all england club": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Clavecin",
    "l": "Public domain",
@@ -42,10 +42,10 @@
   "home": null,
   "item": "All England Lawn Tennis and Croquet Club",
   "name": "All England Club, London",
-  "r": 1
+  "r": 2
  },
  "alsterdorfer sporthalle": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Omi´s Törtchen",
    "l": "Public domain",
@@ -57,10 +57,10 @@
   "home": null,
   "item": "Westenergie Sporthalle",
   "name": "Alsterdorfer Sporthalle, Hamburg",
-  "r": 1
+  "r": 2
  },
  "ankara arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "A.Savin",
    "l": "FAL",
@@ -72,33 +72,33 @@
   "home": null,
   "item": "Ankara Arena",
   "name": "Ankara Arena",
-  "r": 1
+  "r": 2
  },
  "antares": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "Antarès, Le Mans",
-  "r": 1
+  "r": 2
  },
  "arena botevgrad": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
-   "a": "photo taken by flickr user ReneS",
-   "l": "CC BY 2.0",
-   "p": "https://commons.wikimedia.org/wiki/File:NBA_Game.jpg",
-   "u": "https://upload.wikimedia.org/wikipedia/commons/e/eb/NBA_Game.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   "a": "Alf van Beem",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Arena,_Ajax_stadion,_Amsterdam.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Arena%2C_Ajax_stadion%2C_Amsterdam.JPG/1280px-Arena%2C_Ajax_stadion%2C_Amsterdam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "NBA Game.jpg",
-  "f": "NBA Game.jpg",
+  "cf": "Arena, Ajax stadion, Amsterdam.JPG",
+  "f": "Arena, Ajax stadion, Amsterdam.JPG",
   "home": null,
-  "item": "arena",
+  "item": "Johan Cruyff Arena",
   "name": "Arena Botevgrad",
-  "r": 1
+  "r": 2
  },
  "arena ludwigsburg": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Pilettes",
    "l": "CC BY-SA 3.0",
@@ -110,10 +110,10 @@
   "home": null,
   "item": "Arena Ludwigsburg",
   "name": "Arena Ludwigsburg",
-  "r": 1
+  "r": 2
  },
  "arena stozice": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Gremi35",
    "l": "CC BY-SA 3.0",
@@ -125,10 +125,10 @@
   "home": null,
   "item": "Arena Stožice",
   "name": "Arena Stožice, Ljubljana",
-  "r": 1
+  "r": 2
  },
  "arena zagreb": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Branko Radovanović",
    "l": "CC BY-SA 4.0",
@@ -140,10 +140,10 @@
   "home": null,
   "item": "Arena Zagreb",
   "name": "Arena Zagreb",
-  "r": 1
+  "r": 2
  },
  "astroballe": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Benoît Prieur",
    "l": "CC0",
@@ -155,10 +155,10 @@
   "home": null,
   "item": "Astroballe",
   "name": "Astroballe, Villeurbanne",
-  "r": 1
+  "r": 2
  },
  "autodromo hermanos rodriguez": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Gobierno CDMX",
    "l": "CC0",
@@ -170,10 +170,10 @@
   "home": null,
   "item": "Autódromo Hermanos Rodríguez",
   "name": "Autodromo Hermanos Rodriguez",
-  "r": 1
+  "r": 2
  },
  "autodromo jose carlos pace": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Boaventuravinicius",
    "l": "CC BY-SA 4.0",
@@ -185,10 +185,10 @@
   "home": null,
   "item": "Autódromo José Carlos Pace",
   "name": "Autodromo Jose Carlos Pace",
-  "r": 1
+  "r": 2
  },
  "aviation club tennis centre": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Kiranlal A",
    "l": "CC BY-SA 4.0",
@@ -200,10 +200,10 @@
   "home": null,
   "item": "Aviation Club Tennis Centre",
   "name": "Aviation Club Tennis Centre, Dubai",
-  "r": 1
+  "r": 2
  },
  "basketball development center": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Zafer",
    "l": "CC BY 4.0",
@@ -215,10 +215,10 @@
   "home": null,
   "item": "Basketball Development Center (National Teams Venue)",
   "name": "Basketball Development Center, Istanbul",
-  "r": 1
+  "r": 2
  },
  "bbc arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Gostsens",
    "l": "CC BY-SA 4.0",
@@ -230,10 +230,10 @@
   "home": null,
   "item": "BBC Arena",
   "name": "BBC Arena, Schaffhausen",
-  "r": 1
+  "r": 2
  },
  "belgrade arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Štark arena",
    "l": "CC BY-SA 4.0",
@@ -245,10 +245,10 @@
   "home": null,
   "item": "Belgrade Arena",
   "name": "Belgrade Arena",
-  "r": 1
+  "r": 2
  },
  "bilbao arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Xabi1980 (xabier3007 at panoramio.com)",
    "l": "CC BY-SA 3.0",
@@ -260,10 +260,10 @@
   "home": null,
   "item": "Bilbao Arena",
   "name": "Bilbao Arena",
-  "r": 1
+  "r": 2
  },
  "bjk akatlar arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Aniosgel",
    "l": "CC BY-SA 3.0",
@@ -275,10 +275,10 @@
   "home": null,
   "item": "BJK Akatlar Arena",
   "name": "BJK Akatlar Arena, Istanbul",
-  "r": 1
+  "r": 2
  },
  "bmw park": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Henning Schlottmann (User:H-stt)",
    "l": "CC BY 1.0",
@@ -290,10 +290,10 @@
   "home": null,
   "item": "BMW Park",
   "name": "BMW Park, Munich",
-  "r": 1
+  "r": 2
  },
  "caja magica": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Diario de Madrid",
    "l": "CC BY 4.0",
@@ -305,10 +305,10 @@
   "home": null,
   "item": "Caja Mágica",
   "name": "Caja Mágica, Madrid",
-  "r": 1
+  "r": 2
  },
  "centennial hall": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Zereshk",
    "l": "CC BY 2.5",
@@ -320,10 +320,10 @@
   "home": null,
   "item": "Centennial Hall",
   "name": "Centennial Hall, Wrocław",
-  "r": 1
+  "r": 2
  },
  "chemnitz arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Lord van Tasm",
    "l": "CC BY-SA 3.0",
@@ -335,10 +335,10 @@
   "home": null,
   "item": "Chemnitz Arena",
   "name": "Chemnitz Arena",
-  "r": 1
+  "r": 2
  },
  "circuit of the americas": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Zach Catanzareti Photo",
    "l": "CC BY 2.0",
@@ -350,10 +350,10 @@
   "home": null,
   "item": "Circuit of the Americas",
   "name": "Circuit of the Americas",
-  "r": 1
+  "r": 2
  },
  "ciutat esportiva joan gamper": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Jordiferrer",
    "l": "CC BY-SA 3.0",
@@ -365,10 +365,10 @@
   "home": null,
   "item": "Ciutat Esportiva Joan Gamper",
   "name": "Ciutat Esportiva Joan Gamper, Barcelona",
-  "r": 1
+  "r": 2
  },
  "coca-cola arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Ninoksha Maria",
    "l": "CC BY-SA 4.0",
@@ -380,10 +380,10 @@
   "home": null,
   "item": "Coca-Cola Arena",
   "name": "Coca-Cola Arena, Dubai",
-  "r": 1
+  "r": 2
  },
  "coliseum burgos": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Asturkian",
    "l": "CC BY-SA 4.0",
@@ -395,10 +395,10 @@
   "home": null,
   "item": "Coliseum Burgos",
   "name": "Coliseum Burgos, Burgos",
-  "r": 1
+  "r": 2
  },
  "community of madrid sports centre": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Luis García (Zaqarbal)",
    "l": "CC BY-SA 3.0 es",
@@ -410,10 +410,10 @@
   "home": null,
   "item": "Community of Madrid Sports Centre",
   "name": "Community of Madrid Sports Centre",
-  "r": 1
+  "r": 2
  },
  "copper box arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Paul Gillett",
    "l": "CC BY-SA 2.0",
@@ -425,10 +425,10 @@
   "home": null,
   "item": "Copper Box",
   "name": "Copper Box Arena, London",
-  "r": 1
+  "r": 2
  },
  "dragao arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Carambol",
    "l": "CC0",
@@ -440,10 +440,10 @@
   "home": null,
   "item": "Dragão Arena",
   "name": "Dragão Arena, Porto",
-  "r": 1
+  "r": 2
  },
  "ekinox": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Chabe01",
    "l": "CC BY-SA 4.0",
@@ -455,10 +455,10 @@
   "home": null,
   "item": "Ekinox",
   "name": "Ekinox, Bourg-en-Bresse",
-  "r": 1
+  "r": 2
  },
  "elek gyula arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Fmvh",
    "l": "CC BY-SA 3.0",
@@ -470,18 +470,18 @@
   "home": null,
   "item": "Elek Gyula Aréna",
   "name": "Elek Gyula Aréna, Budapest",
-  "r": 1
+  "r": 2
  },
  "elverumshallen": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "Elverumshallen",
-  "r": 1
+  "r": 2
  },
  "estadi mallorca son moix": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Arne Müseler",
    "l": "CC BY-SA 3.0 de",
@@ -493,10 +493,10 @@
   "home": null,
   "item": "Estadi Mallorca Son Moix",
   "name": "Estadi Mallorca Son Moix, Palma",
-  "r": 1
+  "r": 2
  },
  "ews arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "dealerofsalvation",
    "l": "CC BY-SA 3.0",
@@ -508,10 +508,10 @@
   "home": null,
   "item": "EWS Arena",
   "name": "EWS Arena, Göppingen",
-  "r": 1
+  "r": 2
  },
  "fernando buesa arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Tim Tregenza",
    "l": "CC BY-SA 3.0",
@@ -523,10 +523,10 @@
   "home": null,
   "item": "Fernando Buesa Arena",
   "name": "Fernando Buesa Arena, Vitoria-Gasteiz",
-  "r": 1
+  "r": 2
  },
  "foro italico": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Mister No",
    "l": "CC BY 3.0",
@@ -538,10 +538,10 @@
   "home": null,
   "item": "Foro Italico",
   "name": "Foro Italico, Rome",
-  "r": 1
+  "r": 2
  },
  "forum di milano": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Savino Paolella",
    "l": "CC BY 2.0",
@@ -553,10 +553,10 @@
   "home": null,
   "item": "Forum di Milano",
   "name": "Forum di Milano",
-  "r": 1
+  "r": 2
  },
  "gabino sosa stadium": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Robertoe",
    "l": "CC BY-SA 3.0",
@@ -568,10 +568,10 @@
   "home": null,
   "item": "Gabino Sosa Stadium",
   "name": "Gabino Sosa Stadium, Rosario",
-  "r": 1
+  "r": 2
  },
  "getec arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Greifen",
    "l": "CC BY-SA 3.0",
@@ -583,18 +583,18 @@
   "home": null,
   "item": "GETEC Arena",
   "name": "GETEC Arena, Magdeburg",
-  "r": 1
+  "r": 2
  },
  "gigantium": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "Gigantium, Aalborg Municipality",
-  "r": 1
+  "r": 2
  },
  "grakjær arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Lindberg",
    "l": "CC BY-SA 3.0",
@@ -606,10 +606,10 @@
   "home": null,
   "item": "Gråkjær Arena",
   "name": "Gråkjær Arena, Holstebro Municipality",
-  "r": 1
+  "r": 2
  },
  "gran canaria arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "El Coleccionista de Instantes",
    "l": "CC BY-SA 2.0",
@@ -621,18 +621,18 @@
   "home": null,
   "item": "Gran Canaria Arena",
   "name": "Gran Canaria Arena, Las Palmas de Gran Canaria",
-  "r": 1
+  "r": 2
  },
  "hall of the legions": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "Hall of the Legions, Kielce",
-  "r": 1
+  "r": 2
  },
  "hard rock stadium": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "elisfkc2",
    "l": "CC BY-SA 2.0",
@@ -644,10 +644,10 @@
   "home": null,
   "item": "Hard Rock Stadium",
   "name": "Hard Rock Stadium, Miami Gardens",
-  "r": 1
+  "r": 2
  },
  "hliðarendi": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Raf24~commonswiki",
    "l": "CC BY-SA 4.0",
@@ -659,10 +659,10 @@
   "home": null,
   "item": "Hlíðarendi",
   "name": "Hlíðarendi",
-  "r": 1
+  "r": 2
  },
  "horia demian sports hall": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "The original uploader was Istvánka at Hungarian Wikipedia.",
    "l": "CC BY-SA 3.0",
@@ -674,10 +674,10 @@
   "home": null,
   "item": "Horia Demian Sports Hall",
   "name": "Horia Demian Sports Hall, Cluj-Napoca",
-  "r": 1
+  "r": 2
  },
  "iga stadium": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Sorin Nechita",
    "l": "CC BY-SA 2.0",
@@ -689,10 +689,10 @@
   "home": null,
   "item": "IGA Stadium",
   "name": "IGA Stadium, Montreal",
-  "r": 1
+  "r": 2
  },
  "inalpi arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Rap57",
    "l": "CC BY-SA 4.0",
@@ -704,10 +704,10 @@
   "home": null,
   "item": "Torino Palasport Olimpico",
   "name": "Inalpi Arena, Turin",
-  "r": 1
+  "r": 2
  },
  "indian wells tennis garden": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Vision360media",
    "l": "CC BY-SA 4.0",
@@ -719,10 +719,10 @@
   "home": null,
   "item": "Indian Wells Tennis Garden",
   "name": "Indian Wells Tennis Garden, California",
-  "r": 1
+  "r": 2
  },
  "jane sandanski arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Familyaerodrom",
    "l": "CC BY-SA 3.0",
@@ -734,10 +734,10 @@
   "home": null,
   "item": "Jane Sandanski Arena",
   "name": "Jane Sandanski Arena, Skopje",
-  "r": 1
+  "r": 2
  },
  "kalnapilio arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Dombrelis",
    "l": "CC BY 1.0",
@@ -749,10 +749,10 @@
   "home": null,
   "item": "Kalnapilio Arena",
   "name": "Kalnapilio Arena, Panevėžys",
-  "r": 1
+  "r": 2
  },
  "king abdullah sports city": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "saudipics",
    "l": "CC BY-SA 4.0",
@@ -764,26 +764,26 @@
   "home": null,
   "item": "King Abdullah Sports City",
   "name": "King Abdullah Sports City, Jeddah",
-  "r": 1
+  "r": 2
  },
  "king saud university indoor arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "King Saud University Indoor Arena, Riyadh",
-  "r": 1
+  "r": 2
  },
  "klingenhalle": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "Klingenhalle, Solingen",
-  "r": 1
+  "r": 2
  },
  "kolstad arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Kjersti Lie",
    "l": "CC BY-SA 4.0",
@@ -795,10 +795,10 @@
   "home": null,
   "item": "Kolstad Arena",
   "name": "Kolstad Arena",
-  "r": 1
+  "r": 2
  },
  "kristianstad arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "JoolzWiki",
    "l": "CC BY-SA 3.0",
@@ -810,10 +810,10 @@
   "home": null,
   "item": "Kristianstad Arena",
   "name": "Kristianstad Arena",
-  "r": 1
+  "r": 2
  },
  "las vegas street circuit": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Valentin JJ.",
    "l": "CC BY-SA 4.0",
@@ -825,18 +825,18 @@
   "home": null,
   "item": "Las Vegas Strip Circuit",
   "name": "Las Vegas Street Circuit",
-  "r": 1
+  "r": 2
  },
  "le phare": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "Le Phare, Chambéry",
-  "r": 1
+  "r": 2
  },
  "lindner family tennis center": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Andrewc013",
    "l": "CC BY-SA 4.0",
@@ -848,10 +848,10 @@
   "home": null,
   "item": "Lindner Family Tennis Center",
   "name": "Lindner Family Tennis Center, Mason",
-  "r": 1
+  "r": 2
  },
  "lusail international circuit": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Box Repsol",
    "l": "CC BY 2.0",
@@ -863,10 +863,10 @@
   "home": null,
   "item": "Losail International Circuit",
   "name": "Lusail International Circuit",
-  "r": 1
+  "r": 2
  },
  "marina bay street circuit": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Dietmar Rabich",
    "l": "CC BY-SA 4.0",
@@ -878,18 +878,18 @@
   "home": null,
   "item": "Marina Bay Street Circuit",
   "name": "Marina Bay Street Circuit",
-  "r": 1
+  "r": 2
  },
  "max-schmeling-halle": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "Max-Schmeling-Halle, Berlin",
-  "r": 1
+  "r": 2
  },
  "melbourne park": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "annieb",
    "l": "CC BY-SA 2.0",
@@ -901,10 +901,10 @@
   "home": null,
   "item": "Melbourne Park",
   "name": "Melbourne Park, Melbourne",
-  "r": 1
+  "r": 2
  },
  "menora mivtachim arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Anatoli Axelrod",
    "l": "CC BY 3.0",
@@ -916,10 +916,10 @@
   "home": null,
   "item": "Menora Mivtachim Arena",
   "name": "Menora Mivtachim Arena, Tel Aviv",
-  "r": 1
+  "r": 2
  },
  "mey-generalbau-arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Forseti2012",
    "l": "CC BY-SA 3.0",
@@ -931,18 +931,18 @@
   "home": null,
   "item": "Mey-Generalbau-Arena",
   "name": "Mey-Generalbau-Arena, Balingen",
-  "r": 1
+  "r": 2
  },
  "mirza delibasic hall": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "Mirza Delibašić Hall, Sarajevo",
-  "r": 1
+  "r": 2
  },
  "mittelhessen-arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Arena Wetzlar",
    "l": "CC BY-SA 4.0",
@@ -954,10 +954,10 @@
   "home": null,
   "item": "Mittelhessen-Arena",
   "name": "Mittelhessen-Arena, Wetzlar",
-  "r": 1
+  "r": 2
  },
  "monte-carlo country club": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Domaina",
    "l": "CC BY-SA 3.0",
@@ -969,10 +969,10 @@
   "home": null,
   "item": "Monte Carlo Country Club",
   "name": "Monte-Carlo Country Club, Roquebrune-Cap-Martin",
-  "r": 1
+  "r": 2
  },
  "moraca sports center": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Desemeus",
    "l": "CC BY-SA 4.0",
@@ -984,10 +984,10 @@
   "home": null,
   "item": "Morača Sports Center",
   "name": "Morača Sports Center, Podgorica",
-  "r": 1
+  "r": 2
  },
  "movistar arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Luis García (Zaqarbal)",
    "l": "CC BY-SA 3.0 es",
@@ -999,10 +999,10 @@
   "home": null,
   "item": "Community of Madrid Sports Centre",
   "name": "Movistar Arena, Madrid",
-  "r": 1
+  "r": 2
  },
  "multiusos fontes do sar": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Jorjum",
    "l": "CC BY-SA 3.0",
@@ -1014,10 +1014,10 @@
   "home": null,
   "item": "Multiusos Fontes do Sar",
   "name": "Multiusos Fontes do Sar, Santiago de Compostela",
-  "r": 1
+  "r": 2
  },
  "national tennis center": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "N509FZ",
    "l": "CC BY-SA 4.0",
@@ -1029,10 +1029,10 @@
   "home": null,
   "item": "National Tennis Center, Beijing",
   "name": "National Tennis Center, Beijing",
-  "r": 1
+  "r": 2
  },
  "nrgi arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Bjørnhaug at da.wikipedia",
    "l": "GFDL",
@@ -1044,10 +1044,10 @@
   "home": null,
   "item": "NRGi Arena",
   "name": "NRGi Arena, Aarhus",
-  "r": 1
+  "r": 2
  },
  "optics valley international tennis center": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "User:Vmenkov",
    "l": "CC BY-SA 3.0",
@@ -1059,10 +1059,10 @@
   "home": null,
   "item": "Optics Valley International Tennis Center",
   "name": "Optics Valley International Tennis Center, Wuhan",
-  "r": 1
+  "r": 2
  },
  "orlen arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "This photo was taken by Przemysław JahrAutorem zdjęcia jest Przemysław JahrWykor",
    "l": "Public domain",
@@ -1074,10 +1074,10 @@
   "home": null,
   "item": "Orlen Arena",
   "name": "Orlen Arena, Płock",
-  "r": 1
+  "r": 2
  },
  "owl arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "User:Drahreg01",
    "l": "CC BY-SA 3.0",
@@ -1089,10 +1089,10 @@
   "home": null,
   "item": "Heristo Arena",
   "name": "OWL Arena, Halle",
-  "r": 1
+  "r": 2
  },
  "p.a.o.k. sports arena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Sergiogr (talk) Original uploader was Sergiogr at en.wikipedia",
    "l": "Public domain",
@@ -1104,10 +1104,10 @@
   "home": null,
   "item": "P.A.O.K. Sports Arena",
   "name": "P.A.O.K. Sports Arena, Thessaloniki",
-  "r": 1
+  "r": 2
  },
  "pabellon del parque": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Izaro BPdA",
    "l": "CC BY-SA 4.0",
@@ -1119,10 +1119,10 @@
   "home": null,
   "item": "Pabellón del Parque",
   "name": "Pabellón del Parque, Albacete",
-  "r": 1
+  "r": 2
  },
  "pabellon insular santiago martin": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "EduardoBL",
    "l": "CC BY-SA 4.0",
@@ -1134,10 +1134,10 @@
   "home": null,
   "item": "Pabellón Insular Santiago Martín",
   "name": "Pabellón Insular Santiago Martín, San Cristóbal de La Laguna",
-  "r": 1
+  "r": 2
  },
  "pabellon municipal de palencia": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Goldorak",
    "l": "CC BY-SA 3.0",
@@ -1149,10 +1149,10 @@
   "home": null,
   "item": "Pabellón Municipal de Palencia",
   "name": "Pabellón Municipal de Palencia",
-  "r": 1
+  "r": 2
  },
  "pabellon pedro ferrandiz": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Foundling",
    "l": "CC BY-SA 3.0",
@@ -1164,10 +1164,100 @@
   "home": null,
   "item": "Pabellón Pedro Ferrandiz",
   "name": "Pabellón Pedro Ferrandiz, Alicante",
-  "r": 1
+  "r": 2
+ },
+ "pais arena": {
+  "at": 1796590433,
+  "c": {
+   "a": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:JerusalemArenaApr172023_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/JerusalemArenaApr172023_01.jpg/1280px-JerusalemArenaApr172023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "JerusalemArenaApr172023 01.jpg",
+  "f": "JerusalemArenaApr172023 01.jpg",
+  "home": null,
+  "item": "Pais Arena",
+  "name": "Pais Arena, Jerusalem",
+  "r": 2
+ },
+ "palabarbuto": {
+  "at": 1796590433,
+  "c": {
+   "a": "Massimo Finizio",
+   "l": "CC BY 2.5",
+   "p": "https://commons.wikimedia.org/wiki/File:PalaBarbuto.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/PalaBarbuto.JPG/1280px-PalaBarbuto.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "PalaBarbuto.JPG",
+  "f": "PalaBarbuto.JPG",
+  "home": null,
+  "item": "PalaBarbuto",
+  "name": "PalaBarbuto, Naples",
+  "r": 2
+ },
+ "palabigi": {
+  "at": 1796590433,
+  "c": {
+   "a": "Sars03",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:PalaBigi_2003.JPG",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/f/f7/PalaBigi_2003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "PalaBigi 2003.JPG",
+  "f": "PalaBigi 2003.JPG",
+  "home": null,
+  "item": "PalaBigi",
+  "name": "PalaBigi, Reggio Emilia",
+  "r": 2
+ },
+ "palacio de deportes de granada": {
+  "at": 1796590433,
+  "c": {
+   "a": "Gerardogp",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Palacio_de_deportes_de_Granada.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Palacio_de_deportes_de_Granada.jpg/1280px-Palacio_de_deportes_de_Granada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Palacio de deportes de Granada.jpg",
+  "f": "Palacio de deportes de Granada.jpg",
+  "home": null,
+  "item": "Palacio de Deportes de Granada",
+  "name": "Palacio de Deportes de Granada",
+  "r": 2
+ },
+ "palacio de deportes de murcia": {
+  "at": 1796590433,
+  "c": {
+   "a": "Adrian.gonzalez4",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Elpozo_Murcia_calentando.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Elpozo_Murcia_calentando.jpg/1280px-Elpozo_Murcia_calentando.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Elpozo Murcia calentando.jpg",
+  "f": "Elpozo Murcia calentando.jpg",
+  "home": null,
+  "item": "Palacio de Deportes de Murcia",
+  "name": "Palacio de Deportes de Murcia",
+  "r": 2
+ },
+ "palacio de deportes de santander": {
+  "at": 1796590433,
+  "c": {
+   "a": "Josep Panadero",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Santander.Palacio.de.Deportes.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Santander.Palacio.de.Deportes.jpg/1280px-Santander.Palacio.de.Deportes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Santander.Palacio.de.Deportes.jpg",
+  "f": "Santander.Palacio.de.Deportes.jpg",
+  "home": null,
+  "item": "Palacio de Deportes de Santander",
+  "name": "Palacio de Deportes de Santander",
+  "r": 2
  },
  "palacio de los deportes de leon": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Rodelar",
    "l": "CC BY-SA 3.0",
@@ -1179,10 +1269,10 @@
   "home": null,
   "item": "Palacio de los Deportes de León",
   "name": "Palacio de los Deportes de León",
-  "r": 1
+  "r": 2
  },
  "palacio deportes jose maria martin carpena": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Munheko",
    "l": "CC BY-SA 3.0",
@@ -1194,10 +1284,10 @@
   "home": null,
   "item": "Palacio Deportes José María Martín Carpena",
   "name": "Palacio Deportes José María Martín Carpena, Málaga",
-  "r": 1
+  "r": 2
  },
  "palacio municipal de deportes de oviedo": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Asturkian",
    "l": "CC BY-SA 4.0",
@@ -1209,10 +1299,10 @@
   "home": null,
   "item": "Palacio Municipal de Deportes de Oviedo",
   "name": "Palacio Municipal de Deportes de Oviedo",
-  "r": 1
+  "r": 2
  },
  "palais des sports de beaulieu": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Arthur SATOUR",
    "l": "CC BY-SA 3.0",
@@ -1224,10 +1314,10 @@
   "home": null,
   "item": "Palais des Sports de Beaulieu",
   "name": "Palais des Sports de Beaulieu, Nantes",
-  "r": 1
+  "r": 2
  },
  "palamangano": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "InScienceWeTrust",
    "l": "CC BY-SA 4.0",
@@ -1239,18 +1329,18 @@
   "home": null,
   "item": "PalaUditore",
   "name": "PalaMangano, Scafati",
-  "r": 1
+  "r": 2
  },
  "palaolimpia": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "PalaOlimpia, Verona",
-  "r": 1
+  "r": 2
  },
  "palasport taliercio": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Rap57",
    "l": "CC BY-SA 4.0",
@@ -1262,10 +1352,10 @@
   "home": null,
   "item": "Torino Palasport Olimpico",
   "name": "Palasport Taliercio, Venice",
-  "r": 1
+  "r": 2
  },
  "palatrento": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "CristianNX",
    "l": "Public domain",
@@ -1277,18 +1367,18 @@
   "home": null,
   "item": "PalaTrento",
   "name": "PalaTrento",
-  "r": 1
+  "r": 2
  },
  "palatrieste": {
-  "at": 1796584566,
+  "at": 1796590433,
   "f": null,
   "home": null,
   "item": null,
   "name": "Palatrieste",
-  "r": 1
+  "r": 2
  },
  "palau blaugrana": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Sergi Larripa (User:SergiL)",
    "l": "CC BY-SA 3.0",
@@ -1300,7 +1390,7 @@
   "home": null,
   "item": "Palau Blaugrana",
   "name": "Palau Blaugrana, Barcelona",
-  "r": 1
+  "r": 2
  },
  "palau girona-fontajau": {
   "at": 1796584566,
@@ -1566,7 +1656,7 @@
   "r": 1
  },
  "polideportivo fernando martin": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Asturkian",
    "l": "CC BY-SA 3.0",
@@ -1578,10 +1668,10 @@
   "home": null,
   "item": "Polideportivo Fernando Martin",
   "name": "Polideportivo Fernando Martin, Fuenlabrada",
-  "r": 1
+  "r": 2
  },
  "polideportivo huerta del rey": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "Rastrojo (D•ES)",
    "l": "CC BY-SA 4.0",
@@ -1593,10 +1683,10 @@
   "home": null,
   "item": "Polideportivo Huerta del Rey",
   "name": "Polideportivo Huerta del Rey, Valladolid",
-  "r": 1
+  "r": 2
  },
  "polideportivo municipal jose antonio gasca": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "BmMalagaCostaDelSol",
    "l": "CC BY 4.0",
@@ -1608,10 +1698,10 @@
   "home": null,
   "item": "Polideportivo Municipal Jose Antonio Gasca",
   "name": "Polideportivo Municipal Jose Antonio Gasca, San Sebastián",
-  "r": 1
+  "r": 2
  },
  "poliesportiu d'andorra": {
-  "at": 1796584566,
+  "at": 1796590433,
   "c": {
    "a": "19Tarrestnom65",
    "l": "CC BY-SA 4.0",
@@ -1623,6 +1713,415 @@
   "home": null,
   "item": "Poliesportiu Juan Antonio Samaranch",
   "name": "Poliesportiu d'Andorra, Andorra la Vella",
-  "r": 1
+  "r": 2
+ },
+ "principe felipe arena": {
+  "at": 1796590433,
+  "c": {
+   "a": "\"José Manuel de Buen\"",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:FinalEHF2007.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/4/48/FinalEHF2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "FinalEHF2007.jpg",
+  "f": "FinalEHF2007.jpg",
+  "home": null,
+  "item": "Príncipe Felipe Arena",
+  "name": "Príncipe Felipe Arena, Zaragoza",
+  "r": 2
+ },
+ "psd bank nurnberg arena": {
+  "at": 1796590433,
+  "c": {
+   "a": "Витольд Муратов",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B4%D1%8F%D0%BD%D0%B0%D1%8F_%D0%B0%D1%80%D0%B5%D0%BD%D0%B0.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%D0%9B%D0%B5%D0%B4%D1%8F%D0%BD%D0%B0%D1%8F_%D0%B0%D1%80%D0%B5%D0%BD%D0%B0.jpg/1280px-%D0%9B%D0%B5%D0%B4%D1%8F%D0%BD%D0%B0%D1%8F_%D0%B0%D1%80%D0%B5%D0%BD%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Ледяная арена.jpg",
+  "f": "Ледяная арена.jpg",
+  "home": null,
+  "item": "PSD Bank Nürnberg ARENA",
+  "name": "PSD Bank Nürnberg ARENA, Bavaria",
+  "r": 2
+ },
+ "qizhong forest sports city arena": {
+  "at": 1796590433,
+  "c": {
+   "a": "Curt Smith from Bellevue, WA, USA",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Qizhong_Stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Qizhong_Stadium.jpg/1280px-Qizhong_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Qizhong Stadium.jpg",
+  "f": "Qizhong Stadium.jpg",
+  "home": null,
+  "item": "Qizhong Forest Sports City Arena",
+  "name": "Qizhong Forest Sports City Arena, Shanghai",
+  "r": 2
+ },
+ "queen's club": {
+  "at": 1796590433,
+  "c": {
+   "a": "Daniel Cooper",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2025_Queens_Tennis.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2025_Queens_Tennis.jpg/1280px-2025_Queens_Tennis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "2025 Queens Tennis.jpg",
+  "f": "2025 Queens Tennis.jpg",
+  "home": null,
+  "item": "Queen's Club Championships",
+  "name": "Queen's Club, London",
+  "r": 2
+ },
+ "quijote arena": {
+  "at": 1796590433,
+  "c": {
+   "a": "No machine-readable author provided. Javier martin assumed (based on copyright c",
+   "l": "CC BY 2.5",
+   "p": "https://commons.wikimedia.org/wiki/File:QuijoteArena.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/e/e9/QuijoteArena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "QuijoteArena.jpg",
+  "f": "QuijoteArena.jpg",
+  "home": null,
+  "item": "Quijote Arena",
+  "name": "Quijote Arena, Ciudad Real",
+  "r": 2
+ },
+ "ratiopharm arena": {
+  "at": 1796590433,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Ratiopharm_arena_neu-ulm_2.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ratiopharm_arena_neu-ulm_2.jpg/1280px-Ratiopharm_arena_neu-ulm_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Ratiopharm arena neu-ulm 2.jpg",
+  "f": "Ratiopharm arena neu-ulm 2.jpg",
+  "home": null,
+  "item": "ratiopharm arena",
+  "name": "ratiopharm arena, Ulm",
+  "r": 2
+ },
+ "real club de tenis barcelona": {
+  "at": 1796590433,
+  "c": {
+   "a": "Gordons203",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:DSC_2561_copy.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/DSC_2561_copy.jpg/1280px-DSC_2561_copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "DSC 2561 copy.jpg",
+  "f": "DSC 2561 copy.jpg",
+  "home": null,
+  "item": "2023 Barcelona Open",
+  "name": "Real Club de Tenis Barcelona, Barcelona",
+  "r": 2
+ },
+ "roig arena": {
+  "at": 1796590433,
+  "c": {
+   "a": "M4THIelBromista",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Roig_Arena.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Roig_Arena.jpg/1280px-Roig_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Roig Arena.jpg",
+  "f": "Roig Arena.jpg",
+  "home": null,
+  "item": "Roig Arena",
+  "name": "Roig Arena, Valencia",
+  "r": 2
+ },
+ "rothenbach-halle": {
+  "at": 1796590433,
+  "f": null,
+  "home": null,
+  "item": null,
+  "name": "Rothenbach-Halle, Melsungen",
+  "r": 2
+ },
+ "sap arena": {
+  "at": 1796590433,
+  "c": {
+   "a": "Hubert Berberich (HubiB)",
+   "l": "CC BY 2.5",
+   "p": "https://commons.wikimedia.org/wiki/File:SAParenaPanoN.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/SAParenaPanoN.jpg/1280px-SAParenaPanoN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "SAParenaPanoN.jpg",
+  "f": "SAParenaPanoN.jpg",
+  "home": null,
+  "item": "SAP Arena",
+  "name": "SAP Arena, Mannheim",
+  "r": 2
+ },
+ "scharrena stuttgart": {
+  "at": 1796590433,
+  "c": {
+   "a": "Undeviginti",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Scharrena-11-05-24.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Scharrena-11-05-24.jpg/1280px-Scharrena-11-05-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Scharrena-11-05-24.jpg",
+  "f": "Scharrena-11-05-24.jpg",
+  "home": null,
+  "item": "Scharrena Stuttgart",
+  "name": "Scharrena Stuttgart, Waiblingen",
+  "r": 2
+ },
+ "schwalbe-arena": {
+  "at": 1796590433,
+  "c": {
+   "a": "Frank Vincentz",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Gummersbach_-_Heiner-Brand-Platz_%2B_Schwalbe-Arena_03_ies.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Gummersbach_-_Heiner-Brand-Platz_%2B_Schwalbe-Arena_03_ies.jpg/1280px-Gummersbach_-_Heiner-Brand-Platz_%2B_Schwalbe-Arena_03_ies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Gummersbach - Heiner-Brand-Platz + Schwalbe-Arena 03 ies.jpg",
+  "f": "Gummersbach - Heiner-Brand-Platz + Schwalbe-Arena 03 ies.jpg",
+  "home": null,
+  "item": "Schwalbe-Arena",
+  "name": "Schwalbe-Arena, Gummersbach",
+  "r": 2
+ },
+ "siauliai arena": {
+  "at": 1796590433,
+  "c": {
+   "a": "Original uploader was Lazdynas at lt.wikipedia",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:SiauliuArena.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/e/e4/SiauliuArena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "SiauliuArena.jpg",
+  "f": "SiauliuArena.jpg",
+  "home": null,
+  "item": "Šiauliai Arena",
+  "name": "Šiauliai Arena",
+  "r": 2
+ },
+ "silkeborg-hallerne": {
+  "at": 1796590433,
+  "f": null,
+  "home": null,
+  "item": null,
+  "name": "Silkeborg-Hallerne",
+  "r": 2
+ },
+ "sinan erdem dome": {
+  "at": 1796590433,
+  "f": null,
+  "home": null,
+  "item": null,
+  "name": "Sinan Erdem Dome, Istanbul",
+  "r": 2
+ },
+ "sobeys stadium": {
+  "at": 1796590433,
+  "c": {
+   "a": "Laslovarga",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Rexall_Centre_York_University_Toronto.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Rexall_Centre_York_University_Toronto.JPG/1280px-Rexall_Centre_York_University_Toronto.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Rexall Centre York University Toronto.JPG",
+  "f": "Rexall Centre York University Toronto.JPG",
+  "home": null,
+  "item": "Sobeys Stadium",
+  "name": "Sobeys Stadium, Toronto",
+  "r": 2
+ },
+ "sport pavillion granollers": {
+  "at": 1796590433,
+  "c": {
+   "a": "Kolding",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Palauesportgranollers.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Palauesportgranollers.JPG/1280px-Palauesportgranollers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Palauesportgranollers.JPG",
+  "f": "Palauesportgranollers.JPG",
+  "home": null,
+  "item": "Sport Pavillion Granollers",
+  "name": "Sport Pavillion Granollers",
+  "r": 2
+ },
+ "sportscenter herning": {
+  "at": 1796590433,
+  "f": null,
+  "home": null,
+  "item": null,
+  "name": "Sportscenter Herning, Herning Municipality",
+  "r": 2
+ },
+ "stade des flandres": {
+  "at": 1796590433,
+  "c": {
+   "a": "Pichasso",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Salle_Dewerdt.JPG",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/b/be/Salle_Dewerdt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Salle Dewerdt.JPG",
+  "f": "Salle Dewerdt.JPG",
+  "home": null,
+  "item": "Stade des Flandres",
+  "name": "Stade des Flandres, Dunkirk",
+  "r": 2
+ },
+ "stade pierre de coubertin": {
+  "at": 1796590433,
+  "f": "3369-Coubertin-LFB2010-11.jpg",
+  "home": null,
+  "item": "Stade Pierre de Coubertin",
+  "name": "Stade Pierre de Coubertin, Paris",
+  "r": 2
+ },
+ "stade roland garros": {
+  "at": 1796590433,
+  "f": "ND DN 2006FO.jpg",
+  "home": null,
+  "item": "Stade Roland Garros",
+  "name": "Stade Roland Garros, Paris",
+  "r": 2
+ },
+ "stadthalle rostock": {
+  "at": 1796590433,
+  "f": "Stadthalle Wien ca 1972.jpg",
+  "home": null,
+  "item": "Wiener Stadthalle",
+  "name": "Stadthalle Rostock",
+  "r": 2
+ },
+ "sud de france arena": {
+  "at": 1796590433,
+  "f": "Arena montpellier.jpg",
+  "home": null,
+  "item": "Sud de France Arena",
+  "name": "Sud de France Arena, Montpellier",
+  "r": 2
+ },
+ "suwag energie arena": {
+  "at": 1796590433,
+  "f": "Ballsporthalle1.jpg",
+  "home": null,
+  "item": "Süwag Energie Arena",
+  "name": "Süwag Energie Arena, Frankfurt",
+  "r": 2
+ },
+ "svyturys arena": {
+  "at": 1796590433,
+  "f": "ŠvyturioArenaKlp01.JPG",
+  "home": null,
+  "item": "Švyturys Arena",
+  "name": "Švyturys Arena, Prienai",
+  "r": 2
+ },
+ "swiss life hall": {
+  "at": 1796590433,
+  "f": "Swisslife Hall Hannover.jpg",
+  "home": null,
+  "item": "Swiss Life Hall",
+  "name": "Swiss Life Hall, Hanover",
+  "r": 2
+ },
+ "sydbank arena": {
+  "at": 1796590433,
+  "f": "VonsildSydbankArena.jpg",
+  "home": null,
+  "item": "Sydbank Arena",
+  "name": "Sydbank Arena, Kolding Municipality",
+  "r": 2
+ },
+ "sydbank arena odense": {
+  "at": 1796590433,
+  "f": "Odense Idrætspark 2015 Februar.png",
+  "home": null,
+  "item": "Sydbank Arena Odense",
+  "name": "Sydbank Arena Odense, Odense Municipality",
+  "r": 2
+ },
+ "telekom center athens": {
+  "at": 1796590433,
+  "f": "OAKA Basketball Arena 20250204 (3).jpg",
+  "home": null,
+  "item": "Telekom Center Athens",
+  "name": "Telekom Center Athens",
+  "r": 2
+ },
+ "tofas nilufer spor salonu": {
+  "at": 1796590433,
+  "f": "Tofassporsalonu.jpg",
+  "home": null,
+  "item": "Tofaş Nilüfer Spor Salonu",
+  "name": "Tofaş Nilüfer Spor Salonu, Bursa",
+  "r": 2
+ },
+ "ulker sports and event hall": {
+  "at": 1796590433,
+  "f": "Ülker Sports Arena- Fenerbahçe vs. Armani Milano.jpg",
+  "home": null,
+  "item": "Ülker Sports and Event Hall",
+  "name": "Ülker Sports and Event Hall, Ataşehir",
+  "r": 2
+ },
+ "usta billie jean king national tennis center": {
+  "at": 1796590433,
+  "f": "US Open Ground.JPG",
+  "home": null,
+  "item": "USTA Billie Jean King National Tennis Center",
+  "name": "USTA Billie Jean King National Tennis Center, New York",
+  "r": 2
+ },
+ "veszprem arena": {
+  "at": 1796590433,
+  "f": "Veszprem Arena front.jpeg",
+  "home": null,
+  "item": "Veszprém Aréna",
+  "name": "Veszprém Aréna",
+  "r": 2
+ },
+ "virtus arena": {
+  "at": 1796590433,
+  "f": "Virtus Arena 2019.jpg",
+  "home": null,
+  "item": "Virtus Arena",
+  "name": "Virtus Arena, Bologna",
+  "r": 2
+ },
+ "wunderino arena": {
+  "at": 1796590433,
+  "f": "Sparkassen Arena Kiel Suedansicht.JPG",
+  "home": null,
+  "item": "Wunderino Arena",
+  "name": "Wunderino Arena, Kiel",
+  "r": 2
+ },
+ "yas marina circuit": {
+  "at": 1796590433,
+  "f": "YasMarina1.jpeg",
+  "home": null,
+  "item": "Yas Marina Circuit",
+  "name": "Yas Marina Circuit",
+  "r": 2
+ },
+ "zalgiris arena": {
+  "at": 1796590433,
+  "f": "Žalgiris Arena interior 18 Aug 2011.jpg",
+  "home": null,
+  "item": "Žalgiris Arena",
+  "name": "Žalgiris Arena, Kaunas",
+  "r": 2
+ },
+ "zlatorog arena": {
+  "at": 1796590433,
+  "f": "Dvorana Zlatorog.JPG",
+  "home": null,
+  "item": "Zlatorog Arena",
+  "name": "Zlatorog Arena, Celje",
+  "r": 2
  }
 }
