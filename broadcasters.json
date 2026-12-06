@@ -1,7 +1,30 @@
 {
  "v": 1,
  "season": "2026/27",
- "about": "Who shows each competition in each country (ISO code). Written by hand from the rights holders' and the press's announcements; Spain, Mexico, Argentina, Colombia and Chile checked 6 Dec 2026. 'pay': where every match or most of them are; 'free': free-to-air, usually a few matches.",
+ "about": "Who shows each competition in each country (ISO code) or group ('groups': SA = Spanish-speaking South America, CA = Central America and the Caribbean). Written by hand from the rights holders' and the press's announcements; Spain, Mexico, South and Central America and the United States checked 6 Dec 2026. 'pay': where every match or most of them are; 'free': free-to-air, usually a few matches.",
+ "groups": {
+  "SA": [
+   "AR",
+   "BO",
+   "CL",
+   "CO",
+   "EC",
+   "PE",
+   "PY",
+   "UY",
+   "VE"
+  ],
+  "CA": [
+   "CR",
+   "PA",
+   "GT",
+   "HN",
+   "SV",
+   "NI",
+   "DO",
+   "PR"
+  ]
+ },
  "leagues": {
   "esp.1": {
    "ES": {
@@ -22,22 +45,26 @@
      "Canal 5 (1 partido por jornada)"
     ]
    },
-   "AR": {
+   "SA": {
     "pay": [
      "ESPN",
      "Disney+ Premium"
     ]
    },
-   "CO": {
+   "CA": {
     "pay": [
-     "ESPN",
-     "Disney+ Premium"
+     "Sky Sports",
+     "ViX",
+     "Tigo Sports"
     ]
    },
-   "CL": {
+   "US": {
     "pay": [
-     "ESPN",
-     "Disney+ Premium"
+     "ESPN+",
+     "ESPN Deportes"
+    ],
+    "free": [
+     "ABC (algunos partidos)"
     ]
    }
   },
@@ -66,6 +93,11 @@
     "pay": [
      "Sky Sports"
     ]
+   },
+   "US": {
+    "pay": [
+     "ESPN+"
+    ]
    }
   },
   "esp.super_cup": {
@@ -91,22 +123,22 @@
      "FOX"
     ]
    },
-   "AR": {
+   "SA": {
     "pay": [
      "ESPN",
      "Disney+ Premium"
     ]
    },
-   "CO": {
+   "CA": {
     "pay": [
      "ESPN",
      "Disney+ Premium"
     ]
    },
-   "CL": {
+   "US": {
     "pay": [
-     "ESPN",
-     "Disney+ Premium"
+     "TUDN · ViX (español)",
+     "Paramount+ (inglés)"
     ]
    }
   },
@@ -116,22 +148,22 @@
      "Movistar Plus+"
     ]
    },
-   "AR": {
+   "SA": {
     "pay": [
      "ESPN",
      "Disney+ Premium"
     ]
    },
-   "CO": {
+   "CA": {
     "pay": [
      "ESPN",
      "Disney+ Premium"
     ]
    },
-   "CL": {
+   "US": {
     "pay": [
-     "ESPN",
-     "Disney+ Premium"
+     "TUDN · ViX (español)",
+     "Paramount+ (inglés)"
     ]
    }
   },
@@ -141,19 +173,13 @@
      "Movistar Plus+"
     ]
    },
-   "AR": {
+   "SA": {
     "pay": [
      "ESPN",
      "Disney+ Premium"
     ]
    },
-   "CO": {
-    "pay": [
-     "ESPN",
-     "Disney+ Premium"
-    ]
-   },
-   "CL": {
+   "CA": {
     "pay": [
      "ESPN",
      "Disney+ Premium"
@@ -186,22 +212,23 @@
      "FOX One"
     ]
    },
-   "AR": {
+   "SA": {
     "pay": [
      "ESPN",
      "Disney+ Premium"
     ]
    },
-   "CO": {
+   "CA": {
     "pay": [
-     "ESPN",
-     "Disney+ Premium"
+     "FOX",
+     "HBO Max",
+     "TNT Sports"
     ]
    },
-   "CL": {
+   "US": {
     "pay": [
-     "ESPN",
-     "Disney+ Premium"
+     "Telemundo · Universo · Peacock (español)",
+     "NBC · USA Network · Peacock (inglés)"
     ]
    }
   },
@@ -209,6 +236,11 @@
    "ES": {
     "pay": [
      "DAZN"
+    ]
+   },
+   "US": {
+    "pay": [
+     "DAZN (español)"
     ]
    }
   },
@@ -223,22 +255,20 @@
      "FOX"
     ]
    },
-   "AR": {
+   "SA": {
     "pay": [
      "ESPN",
      "Disney+ Premium"
     ]
    },
-   "CO": {
+   "CA": {
     "pay": [
-     "ESPN",
-     "Disney+ Premium"
+     "FOX"
     ]
    },
-   "CL": {
+   "US": {
     "pay": [
-     "ESPN",
-     "Disney+ Premium"
+     "Telemundo · Peacock"
     ]
    }
   },
@@ -276,6 +306,23 @@
     "pay": [
      "ESPN Premium",
      "Disney+ Premium"
+    ]
+   },
+   "SA": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "CA": {
+    "pay": [
+     "ESPN",
+     "Disney+ Premium"
+    ]
+   },
+   "US": {
+    "pay": [
+     "Apple TV"
     ]
    }
   },
@@ -315,22 +362,20 @@
      "FOX"
     ]
    },
-   "AR": {
+   "SA": {
     "pay": [
      "ESPN",
      "Disney+ Premium"
     ]
    },
-   "CO": {
+   "CA": {
     "pay": [
-     "ESPN",
-     "Disney+ Premium"
+     "ESPN"
     ]
    },
-   "CL": {
+   "US": {
     "pay": [
-     "ESPN",
-     "Disney+ Premium"
+     "beIN Sports"
     ]
    }
   }
