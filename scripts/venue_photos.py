@@ -28,11 +28,12 @@ WIKIDATA = "https://www.wikidata.org/w/api.php?format=json&"
 COMMONS = "https://commons.wikimedia.org/w/api.php?format=json&"
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/"
 VERSION = 1
-RULE = 1
+RULE = 2
 RETRY_DAYS = 14
-MAX_LOOKUPS = 120
+MAX_LOOKUPS = 200
 WIDTH = 1280
 FOOTBALL = "Q2736"
+GENERIC = {"arena", "stadium", "estadio", "stadion", "stade", "stadio", "pavilion", "sports hall", "circuit", "venue"}
 
 SOCCER = ["esp.1", "esp.2", "esp.copa_del_rey", "eng.1", "ita.1", "ger.1", "fra.1", "por.1", "ned.1",
           "uefa.champions", "uefa.europa", "uefa.europa.conf"]
@@ -136,6 +137,9 @@ def by_name(venue_name):
             e = found.get(h["title"]) or {}
             desc = " ".join(d.get("value", "") for d in (e.get("descriptions") or {}).values())
             lab = label(e) or ""
+            # A bare word ("arena", "stadium") is a class, not a ground.
+            if len(lab) < 6 or plain(lab) in GENERIC:
+                continue
             if not PLACE.search(desc + " " + lab):
                 continue
             # A short name must be in the item's own name: "Metropolitano" alone finds many grounds.

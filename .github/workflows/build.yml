@@ -30,7 +30,7 @@ jobs:
         timeout-minutes: 8
       - run: python3 scripts/venue_photos.py
         continue-on-error: true
-        timeout-minutes: 8
+        timeout-minutes: 12
       - run: python3 scripts/cycling.py
         continue-on-error: true
         timeout-minutes: 15
