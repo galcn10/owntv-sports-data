@@ -61,18 +61,40 @@ def espn(url):
         return json.loads(r.read().decode("utf-8"))
 
 
+def espn_events(path, today):
+    """A competition's events from two months back to two months ahead. One wide request is what ESPN
+    refuses (HTTP 400) for some competitions, so it falls back to month-long slices, then to slices without
+    a limit — whichever answers first."""
+    fmt = lambda d: d.strftime("%Y%m%d")
+    wide = fmt(today - datetime.timedelta(days=60)) + "-" + fmt(today + datetime.timedelta(days=60))
+    slices = []
+    for i in range(-2, 2):
+        a = today + datetime.timedelta(days=30 * i)
+        slices.append(fmt(a) + "-" + fmt(a + datetime.timedelta(days=30)))
+    attempts = [[f"{ESPN}{path}/scoreboard?dates={wide}&limit=1000"],
+                [f"{ESPN}{path}/scoreboard?dates={d}&limit=500" for d in slices],
+                [f"{ESPN}{path}/scoreboard?dates={d}" for d in slices]]
+    for urls in attempts:
+        events, failed = [], False
+        for u in urls:
+            try:
+                events += espn(u).get("events", [])
+            except Exception as e:
+                print("espn failed:", u, e, file=sys.stderr)
+                failed = True
+                break
+            time.sleep(0.2)
+        if not failed:
+            return events
+    return []
+
+
 def espn_venues():
     """{key: (venue name, home club or None)} from ESPN's scoreboards."""
     today = datetime.date.today()
-    span = (today - datetime.timedelta(days=60)).strftime("%Y%m%d") + "-" + (today + datetime.timedelta(days=60)).strftime("%Y%m%d")
     out = {}
     for path in [f"soccer/{s}" for s in SOCCER] + RACING:
-        try:
-            doc = espn(f"{ESPN}{path}/scoreboard?dates={span}&limit=1000")
-        except Exception as e:
-            print("espn failed:", path, e, file=sys.stderr)
-            continue
-        for ev in doc.get("events", []):
+        for ev in espn_events(path, today):
             for c in ev.get("competitions", [])[:1]:
                 v = c.get("venue") or ev.get("circuit") or {}
                 name = (v.get("fullName") or "").strip()
@@ -86,7 +108,6 @@ def espn_venues():
                 key = fold(name)
                 if key not in out or (home and not out[key][1]):
                     out[key] = (name, home)
-            time.sleep(0.2)
     print(len(out), "venues from ESPN")
     return out
 
