@@ -71,22 +71,34 @@ def espn_events(path, today):
     for i in range(-2, 2):
         a = today + datetime.timedelta(days=30 * i)
         slices.append(fmt(a) + "-" + fmt(a + datetime.timedelta(days=30)))
+    days = [fmt(today + datetime.timedelta(days=i)) for i in range(-7, 8)]
     attempts = [[f"{ESPN}{path}/scoreboard?dates={wide}&limit=1000"],
                 [f"{ESPN}{path}/scoreboard?dates={d}&limit=500" for d in slices],
-                [f"{ESPN}{path}/scoreboard?dates={d}" for d in slices]]
-    for urls in attempts:
-        events, failed = [], False
+                [f"{ESPN}{path}/scoreboard"],
+                [f"{ESPN}{path}/scoreboard?dates={d}" for d in days]]
+    best = []
+    for n, urls in enumerate(attempts):
+        events, ok = [], 0
         for u in urls:
             try:
                 events += espn(u).get("events", [])
+                ok += 1
             except Exception as e:
-                print("espn failed:", u, e, file=sys.stderr)
-                failed = True
-                break
+                body = ""
+                try:
+                    body = e.read().decode("utf-8", "replace")[:160]
+                except Exception:
+                    pass
+                if n == len(attempts) - 1 or ok == 0:
+                    print("espn failed:", u, e, body, file=sys.stderr)
+                if ok == 0 and n < len(attempts) - 1:
+                    break
             time.sleep(0.2)
-        if not failed:
+        if ok == len(urls):
             return events
-    return []
+        if len(events) > len(best):
+            best = events
+    return best
 
 
 def espn_venues():
