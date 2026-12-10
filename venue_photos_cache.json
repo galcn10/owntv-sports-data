@@ -810,6 +810,21 @@
   "name": "Estadio La Cartuja",
   "r": 2
  },
+ "estadio martinez valero": {
+  "at": 1796897101,
+  "c": {
+   "a": "Wikimedia Commons",
+   "l": "GPL",
+   "p": "https://commons.wikimedia.org/wiki/File:Elche-Xerez.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Elche-Xerez.jpg/1280px-Elche-Xerez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Elche-Xerez.jpg",
+  "f": "Elche-Xerez.jpg",
+  "home": "Elche",
+  "item": "Estadio Manuel Martínez Valero",
+  "name": "Estadio Martínez Valero",
+  "r": 2
+ },
  "estadio ruta de la plata": {
   "at": 1796839147,
   "c": {
@@ -2343,6 +2358,21 @@
   "home": "Ipswich Town",
   "item": "Portman Road",
   "name": "Portman Road",
+  "r": 2
+ },
+ "power horse stadium": {
+  "at": 1796897101,
+  "c": {
+   "a": "JMAG 08",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:PowerHorseStadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/PowerHorseStadium.jpg/1280px-PowerHorseStadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "PowerHorseStadium.jpg",
+  "f": "PowerHorseStadium.jpg",
+  "home": "Almería",
+  "item": "Estadio de los Juegos Mediterraneos",
+  "name": "Power Horse Stadium",
   "r": 2
  },
  "principe felipe arena": {
