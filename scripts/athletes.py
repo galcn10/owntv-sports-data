@@ -33,7 +33,7 @@ def get(url, headers=None):
 
 def key(name):
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
-    return re.sub(r"[^a-z0-9 ]", " ", s).split() and " ".join(re.sub(r"[^a-z0-9 ]", " ", s).split())
+    return " ".join(re.sub(r"[^a-z0-9 ]", " ", s).split())
 
 
 def variants(name):
