@@ -720,6 +720,18 @@
   "name": "Estadio Cartagonova",
   "r": 2
  },
+ "estadio ciudad de malaga": {
+  "at": 1797000186,
+  "c": {
+   "a": "Hidalgismael",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estado_de_la_Rosaleda_(M%C3%A1laga_C.F.).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg/1280px-Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estado de la Rosaleda (Málaga C.F.).jpg",
+  "name": "estadio ciudad de malaga",
+  "r": 2
+ },
  "estadio coliseum": {
   "at": 1796839147,
   "c": {
@@ -748,6 +760,18 @@
   "home": "Benfica",
   "item": "Estádio da Luz",
   "name": "Estádio da Luz",
+  "r": 2
+ },
+ "estadio de la rosaleda": {
+  "at": 1797000186,
+  "c": {
+   "a": "Hidalgismael",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estado_de_la_Rosaleda_(M%C3%A1laga_C.F.).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg/1280px-Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estado de la Rosaleda (Málaga C.F.).jpg",
+  "name": "estadio de la rosaleda",
   "r": 2
  },
  "estadio de vallecas": {
@@ -810,6 +834,30 @@
   "name": "Estadio La Cartuja",
   "r": 2
  },
+ "estadio la rosaleda": {
+  "at": 1797000186,
+  "c": {
+   "a": "Hidalgismael",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estado_de_la_Rosaleda_(M%C3%A1laga_C.F.).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg/1280px-Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estado de la Rosaleda (Málaga C.F.).jpg",
+  "name": "estadio la rosaleda",
+  "r": 2
+ },
+ "estadio la rosaleda malaga": {
+  "at": 1797000186,
+  "c": {
+   "a": "Hidalgismael",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estado_de_la_Rosaleda_(M%C3%A1laga_C.F.).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg/1280px-Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estado de la Rosaleda (Málaga C.F.).jpg",
+  "name": "estadio la rosaleda malaga",
+  "r": 2
+ },
  "estadio martinez valero": {
   "at": 1796897101,
   "c": {
@@ -823,6 +871,18 @@
   "home": "Elche",
   "item": "Estadio Manuel Martínez Valero",
   "name": "Estadio Martínez Valero",
+  "r": 2
+ },
+ "estadio municipal la rosaleda": {
+  "at": 1797000186,
+  "c": {
+   "a": "Hidalgismael",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estado_de_la_Rosaleda_(M%C3%A1laga_C.F.).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg/1280px-Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estado de la Rosaleda (Málaga C.F.).jpg",
+  "name": "estadio municipal la rosaleda",
   "r": 2
  },
  "estadio ruta de la plata": {
@@ -1260,6 +1320,30 @@
   "home": null,
   "item": "Kristianstad Arena",
   "name": "Kristianstad Arena",
+  "r": 2
+ },
+ "la rosaleda": {
+  "at": 1797000186,
+  "c": {
+   "a": "Hidalgismael",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estado_de_la_Rosaleda_(M%C3%A1laga_C.F.).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg/1280px-Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estado de la Rosaleda (Málaga C.F.).jpg",
+  "name": "la rosaleda",
+  "r": 2
+ },
+ "la rosaleda stadium": {
+  "at": 1797000186,
+  "c": {
+   "a": "Hidalgismael",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estado_de_la_Rosaleda_(M%C3%A1laga_C.F.).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg/1280px-Estado_de_la_Rosaleda_%28M%C3%A1laga_C.F.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estado de la Rosaleda (Málaga C.F.).jpg",
+  "name": "la rosaleda stadium",
   "r": 2
  },
  "las vegas street circuit": {
