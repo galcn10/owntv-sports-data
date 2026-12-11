@@ -33,7 +33,7 @@ LEAGUES = {
 TENNIS = [
     (["next gen"], "PalaCalafiore, Reggio Calabria"),
     (["atp finals"], "Inalpi Arena, Turin"),
-    (["wta finals"], "King Saud University Indoor Arena, Riyadh"),
+    (["wta finals"], "Indian Wells Tennis Garden, California"),
     (["paris masters", "rolex paris"], "Paris La Défense Arena, Nanterre"),
     (["australian open"], "Melbourne Park, Melbourne"),
     (["roland garros", "french open"], "Stade Roland Garros, Paris"),
