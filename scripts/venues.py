@@ -31,7 +31,7 @@ LEAGUES = {
 
 # What the feed's tournament name may contain -> where it is played. Same order as tennis.py: the first match wins.
 TENNIS = [
-    (["next gen"], "King Abdullah Sports City, Jeddah"),
+    (["next gen"], "PalaCalafiore, Reggio Calabria"),
     (["atp finals"], "Inalpi Arena, Turin"),
     (["wta finals"], "King Saud University Indoor Arena, Riyadh"),
     (["paris masters", "rolex paris"], "Paris La Défense Arena, Nanterre"),
