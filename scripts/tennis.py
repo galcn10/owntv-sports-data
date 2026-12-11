@@ -95,7 +95,7 @@ def wikidata(names):
 
 
 # Raised when what the file holds changes, so the next run rebuilds it without waiting for the day to pass.
-VERSION = 4
+VERSION = 5
 # The logos are kept in this repository (logos/tennis/) and served from it: Wikimedia's own servers refuse
 # requests that do not name themselves, which is how an app's image loader asks.
 RAW = "https://raw.githubusercontent.com/carlosglcn/owntv-sports-data/main/logos/tennis/"
