@@ -20,7 +20,8 @@ ESPN_TENNIS = ["https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scorebo
 OCCUPATIONS = "wd:Q10833314 wd:Q2309784 wd:Q10842936 wd:Q3014296 wd:Q17165321 wd:Q378622 wd:Q2465611"
 RETRY_MS = 14 * 24 * 3600 * 1000
 CHUNK = 60
-VERSION = 1
+MAX_SEARCHES = 500
+VERSION = 2
 
 
 def get(url, headers=None):
@@ -127,13 +128,49 @@ def lookup(texts):
     return out
 
 
+SPORT = re.compile(r"tennis|cycl|rider|driver|snooker|racer|racing|rally|motorcycl|co-driver|dakar", re.I)
+WIKIDATA = "https://www.wikidata.org/w/api.php?format=json&"
+
+
+def search_one(name):
+    """Wikidata's own search folds accents ("Jodar" finds "Jódar") and reads every language's labels: for a name the
+    exact-label query missed, the top person with a picture whose description is of this kind of sport."""
+    try:
+        hits = json.loads(get(WIKIDATA + urllib.parse.urlencode(
+            dict(action="query", list="search", srlimit=5, srsearch=name + " haswbstatement:P18"))))["query"]["search"]
+        if not hits:
+            return None
+        ents = json.loads(get(WIKIDATA + urllib.parse.urlencode(
+            dict(action="wbgetentities", props="labels|aliases|descriptions|claims",
+                 ids="|".join(h["title"] for h in hits)))))["entities"]
+    except Exception as e:
+        print("search failed:", name, e, file=sys.stderr)
+        return None
+    want = key(name)
+    for h in hits:
+        e = ents.get(h["title"]) or {}
+        desc = " ".join(d.get("value", "") for d in (e.get("descriptions") or {}).values())
+        if not SPORT.search(desc):
+            continue
+        names = [l["value"] for l in (e.get("labels") or {}).values()]
+        for al in (e.get("aliases") or {}).values():
+            names += [a["value"] for a in al]
+        if want not in {key(n) for n in names}:
+            continue
+        for c in (e.get("claims") or {}).get("P18", []):
+            v = (c.get("mainsnak", {}).get("datavalue") or {}).get("value")
+            if v:
+                return "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(v.replace(" ", "_")) + "?width=400"
+    return None
+
+
 def main():
     try:
         old = json.load(open("athletes.json"))
     except Exception:
         old = {}
     photos = dict(old.get("photos", {}))
-    tried = dict(old.get("tried", {}))
+    tried = dict(old.get("tried", {})) if old.get("v") == VERSION else {}  # a new method: ask again
     now = int(time.time() * 1000)
     wanted = names_from_files() | tennis_names()
     todo = {}
@@ -148,8 +185,13 @@ def main():
     asked = sorted({v for n in todo for v in variants(n)})
     found = lookup(asked)
     hit = 0
+    misses = 0
     for name, k in todo.items():
         img = next((found[v] for v in variants(name) if v in found), None)
+        if not img and misses < MAX_SEARCHES:
+            misses += 1
+            img = next((i for i in (search_one(v) for v in variants(name)[-1:]) if i), None)
+            time.sleep(0.5)
         if img:
             photos[k] = img
             tried.pop(k, None)

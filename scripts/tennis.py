@@ -95,7 +95,7 @@ def wikidata(names):
 
 
 # Raised when what the file holds changes, so the next run rebuilds it without waiting for the day to pass.
-VERSION = 3
+VERSION = 4
 # The logos are kept in this repository (logos/tennis/) and served from it: Wikimedia's own servers refuse
 # requests that do not name themselves, which is how an app's image loader asks.
 RAW = "https://raw.githubusercontent.com/carlosglcn/owntv-sports-data/main/logos/tennis/"
@@ -186,6 +186,14 @@ def main():
     found = wikidata(sorted({n for _, n in missing if n} | {fold(n) for _, n in missing if n}))
     for pid, name in missing:
         img = found.get(fold(name))
+        if not img:
+            # Wikidata's search folds accents and reads every language's labels (Rafael Jódar, Ben Shelton).
+            try:
+                import athletes
+                img = athletes.search_one(name)
+            except Exception as e:
+                print("search fallback failed:", name, e, file=sys.stderr)
+            time.sleep(0.5)
         if img:
             photos[pid] = img
     doc = dict(v=VERSION, players=photos, tournaments=tournaments(old.get("tournaments")))
