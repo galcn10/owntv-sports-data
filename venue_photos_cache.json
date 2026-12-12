@@ -89,6 +89,21 @@
   "name": "All England Club, London",
   "r": 2
  },
+ "allianz riviera": {
+  "at": 1797071219,
+  "c": {
+   "a": "Mirasol",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Allianzcoupdenvoi.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Allianzcoupdenvoi.jpg/1280px-Allianzcoupdenvoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Allianzcoupdenvoi.jpg",
+  "f": "Allianzcoupdenvoi.jpg",
+  "home": "Nice",
+  "item": "Allianz Riviera",
+  "name": "Allianz Riviera",
+  "r": 2
+ },
  "almaty ortalyk stadium": {
   "at": 1796839147,
   "c": {
@@ -397,6 +412,21 @@
   "name": "BMW Park, Munich",
   "r": 2
  },
+ "borussia-park": {
+  "at": 1797071219,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:M%C3%B6nchengladbach_stadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/M%C3%B6nchengladbach_stadion.jpg/1280px-M%C3%B6nchengladbach_stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Mönchengladbach stadion.jpg",
+  "f": "Mönchengladbach stadion.jpg",
+  "home": "Borussia Mönchengladbach",
+  "item": "ista-Borussia-Park",
+  "name": "BORUSSIA-PARK",
+  "r": 2
+ },
  "brann stadium": {
   "at": 1796839147,
   "c": {
@@ -675,6 +705,21 @@
   "name": "Emirates Stadium",
   "r": 2
  },
+ "estadi ciutat de valencia": {
+  "at": 1797071219,
+  "c": {
+   "a": "Francesc Fort",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadi_Ciutat_de_Val%C3%A8ncia_-_nocturna.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Estadi_Ciutat_de_Val%C3%A8ncia_-_nocturna.jpg/1280px-Estadi_Ciutat_de_Val%C3%A8ncia_-_nocturna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadi Ciutat de València - nocturna.jpg",
+  "f": "Estadi Ciutat de València - nocturna.jpg",
+  "home": "Levante",
+  "item": "Estadi Ciutat de València",
+  "name": "Estadi Ciutat de València",
+  "r": 2
+ },
  "estadi de la faf d'encamp": {
   "at": 1796839147,
   "c": {
@@ -705,6 +750,36 @@
   "name": "Estadi Mallorca Son Moix, Palma",
   "r": 2
  },
+ "estadio antonio coimbra da mota": {
+  "at": 1797071219,
+  "c": {
+   "a": "Northside",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:20011019_CD_Estoril_Praia_(2).JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/20011019_CD_Estoril_Praia_%282%29.JPG/1280px-20011019_CD_Estoril_Praia_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "20011019 CD Estoril Praia (2).JPG",
+  "f": "20011019 CD Estoril Praia (2).JPG",
+  "home": "Estoril",
+  "item": "Estádio António Coimbra da Mota",
+  "name": "Estádio António Coimbra da Mota",
+  "r": 2
+ },
+ "estadio carlos tartiere": {
+  "at": 1797071219,
+  "c": {
+   "a": "rsg",
+   "l": "CC BY-SA 2.5 es",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Carlos_Tartiere_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Estadio_Carlos_Tartiere_01.jpg/1280px-Estadio_Carlos_Tartiere_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Carlos Tartiere 01.jpg",
+  "f": "Estadio Carlos Tartiere 01.jpg",
+  "home": "Real Oviedo",
+  "item": "Carlos Tartiere Stadium",
+  "name": "Estadio Carlos Tartiere",
+  "r": 2
+ },
  "estadio cartagonova": {
   "at": 1796839147,
   "c": {
@@ -718,6 +793,21 @@
   "home": "FC Cartagena",
   "item": "Estadio Cartagonova",
   "name": "Estadio Cartagonova",
+  "r": 2
+ },
+ "estadio cidade de barcelos": {
+  "at": 1797071219,
+  "c": {
+   "a": "JP Ribeiro",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Cidade_de_Barcelos.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Est%C3%A1dio_Cidade_de_Barcelos.jpg/1280px-Est%C3%A1dio_Cidade_de_Barcelos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio Cidade de Barcelos.jpg",
+  "f": "Estádio Cidade de Barcelos.jpg",
+  "home": "Gil Vicente",
+  "item": "Estádio Cidade de Barcelos",
+  "name": "Estádio Cidade de Barcelos",
   "r": 2
  },
  "estadio ciudad de malaga": {
@@ -762,6 +852,21 @@
   "name": "Estádio da Luz",
   "r": 2
  },
+ "estadio de la ceramica": {
+  "at": 1797071219,
+  "c": {
+   "a": "Oldelpaso",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:City_v_Villarreal.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/City_v_Villarreal.jpg/1280px-City_v_Villarreal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "City v Villarreal.jpg",
+  "f": "City v Villarreal.jpg",
+  "home": "Villarreal",
+  "item": "Estadio de la Cerámica",
+  "name": "Estadio de la Cerámica",
+  "r": 2
+ },
  "estadio de la rosaleda": {
   "at": 1797000186,
   "c": {
@@ -804,6 +909,21 @@
   "name": "Estádio do Fontelo",
   "r": 2
  },
+ "estadio do maritimo": {
+  "at": 1797071219,
+  "c": {
+   "a": "Pedro Miguel Monteiro",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1diodosBarreirosCentral.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Est%C3%A1diodosBarreirosCentral.jpg/1280px-Est%C3%A1diodosBarreirosCentral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "EstádiodosBarreirosCentral.jpg",
+  "f": "EstádiodosBarreirosCentral.jpg",
+  "home": "Maritimo",
+  "item": "Estádio do Marítimo",
+  "name": "Estádio do Marítimo",
+  "r": 2
+ },
  "estadio el mauli": {
   "at": 1796839147,
   "c": {
@@ -817,6 +937,21 @@
   "home": "Antequera CF",
   "item": "Estadio El Campín",
   "name": "Estadio El Maulí",
+  "r": 2
+ },
+ "estadio gran canaria": {
+  "at": 1797071219,
+  "c": {
+   "a": "Beta15",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_de_Gran_Canaria_7-1-2017.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Estadio_de_Gran_Canaria_7-1-2017.jpg/1280px-Estadio_de_Gran_Canaria_7-1-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio de Gran Canaria 7-1-2017.jpg",
+  "f": "Estadio de Gran Canaria 7-1-2017.jpg",
+  "home": "Las Palmas",
+  "item": "Gran Canaria Stadium",
+  "name": "Estadio Gran Canaria",
   "r": 2
  },
  "estadio la cartuja": {
@@ -871,6 +1006,21 @@
   "home": "Elche",
   "item": "Estadio Manuel Martínez Valero",
   "name": "Estadio Martínez Valero",
+  "r": 2
+ },
+ "estadio municipal de butarque": {
+  "at": 1797071219,
+  "c": {
+   "a": "MisterCrujiente",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Butarque_2009.png",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/0/04/Estadio_Butarque_2009.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Estadio Butarque 2009.png",
+  "f": "Estadio Butarque 2009.png",
+  "home": "Leganés",
+  "item": "Estadio Municipal de Butarque",
+  "name": "Estadio Municipal de Butarque",
   "r": 2
  },
  "estadio municipal la rosaleda": {
@@ -1058,6 +1208,21 @@
   "name": "Giulesti Stadium",
   "r": 2
  },
+ "giuseppe sinigaglia": {
+  "at": 1797071219,
+  "c": {
+   "a": "Vale93b",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Sinigaglia_Como_16-07-2025.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Stadio_Sinigaglia_Como_16-07-2025.jpg/1280px-Stadio_Sinigaglia_Como_16-07-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Sinigaglia Como 16-07-2025.jpg",
+  "f": "Stadio Sinigaglia Como 16-07-2025.jpg",
+  "home": "Como",
+  "item": "Stadio Giuseppe Sinigaglia",
+  "name": "Giuseppe Sinigaglia",
+  "r": 2
+ },
  "grakjær arena": {
   "at": 1796590433,
   "c": {
@@ -1154,6 +1319,21 @@
   "home": null,
   "item": "Hlíðarendi",
   "name": "Hlíðarendi",
+  "r": 2
+ },
+ "home deluxe arena": {
+  "at": 1797071219,
+  "c": {
+   "a": "Ungry Young Man from Vienna, Austria",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Benteler-Arena_(17107125877).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Benteler-Arena_%2817107125877%29.jpg/1280px-Benteler-Arena_%2817107125877%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Benteler-Arena (17107125877).jpg",
+  "f": "Benteler-Arena (17107125877).jpg",
+  "home": "SC Paderborn 07",
+  "item": "Home Deluxe Arena",
+  "name": "Home Deluxe Arena",
   "r": 2
  },
  "horia demian sports hall": {
@@ -1700,6 +1880,21 @@
   "name": "Nuevo Estadio de Los Cármenes",
   "r": 2
  },
+ "nuevo mirandilla": {
+  "at": 1797071219,
+  "c": {
+   "a": "No machine-readable author provided. Jecanre assumed (based on copyright claims)",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:EstadioCarranza1.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/EstadioCarranza1.jpg/1280px-EstadioCarranza1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "EstadioCarranza1.jpg",
+  "f": "EstadioCarranza1.jpg",
+  "home": "Cádiz",
+  "item": "Estadio Nuevo Mirandilla",
+  "name": "Nuevo Mirandilla",
+  "r": 2
+ },
  "olympia": {
   "at": 1796839147,
   "c": {
@@ -2167,6 +2362,21 @@
   "name": "Papara Park",
   "r": 2
  },
+ "parc des princes": {
+  "at": 1797071219,
+  "c": {
+   "a": "Валерий Дед",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Paris_Parc_des_Princes_1.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Paris_Parc_des_Princes_1.jpg/1280px-Paris_Parc_des_Princes_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Paris Parc des Princes 1.jpg",
+  "f": "Paris Parc des Princes 1.jpg",
+  "home": "Paris Saint-Germain",
+  "item": "Parc des Princes",
+  "name": "Parc des Princes",
+  "r": 2
+ },
  "paris la defense arena": {
   "at": 1796609556,
   "c": {
@@ -2617,6 +2827,21 @@
   "name": "Red Bull Arena Salzburg",
   "r": 2
  },
+ "rheinenergiestadion": {
+  "at": 1797071219,
+  "c": {
+   "a": "Maximilian Zarbl",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:FIFA_WM06_Stadion_Koeln.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/FIFA_WM06_Stadion_Koeln.jpg/1280px-FIFA_WM06_Stadion_Koeln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "FIFA WM06 Stadion Koeln.jpg",
+  "f": "FIFA WM06 Stadion Koeln.jpg",
+  "home": "FC Cologne",
+  "item": "RheinEnergie Stadion",
+  "name": "RheinEnergieStadion",
+  "r": 2
+ },
  "roazhon park": {
   "at": 1796839147,
   "c": {
@@ -2859,6 +3084,36 @@
   "name": "Stade des Flandres, Dunkirk",
   "r": 2
  },
+ "stade francis-le ble": {
+  "at": 1797071219,
+  "c": {
+   "a": "Piotr Kozlowski",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Football_stadium_in_Brest_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Football_stadium_in_Brest_-_panoramio.jpg/1280px-Football_stadium_in_Brest_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Football stadium in Brest - panoramio.jpg",
+  "f": "Football stadium in Brest - panoramio.jpg",
+  "home": "Brest",
+  "item": "Regional Sport Complex Brestsky",
+  "name": "Stade Francis-Le Blé",
+  "r": 2
+ },
+ "stade oceane": {
+  "at": 1797071219,
+  "c": {
+   "a": "Darthvadrouw",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:StadeFranceNationsLeague2018.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/StadeFranceNationsLeague2018.jpg/1280px-StadeFranceNationsLeague2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "StadeFranceNationsLeague2018.jpg",
+  "f": "StadeFranceNationsLeague2018.jpg",
+  "home": "Le Havre AC",
+  "item": "Stade de France",
+  "name": "Stade Océane",
+  "r": 2
+ },
  "stade pierre de coubertin": {
   "at": 1796590433,
   "c": {
@@ -2872,6 +3127,21 @@
   "home": null,
   "item": "Stade Pierre de Coubertin",
   "name": "Stade Pierre de Coubertin, Paris",
+  "r": 2
+ },
+ "stade raymond kopa": {
+  "at": 1797071219,
+  "c": {
+   "a": "M. Mouchoir",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Jean_Bouin_Angers_2.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Stade_Jean_Bouin_Angers_2.JPG/1280px-Stade_Jean_Bouin_Angers_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Jean Bouin Angers 2.JPG",
+  "f": "Stade Jean Bouin Angers 2.JPG",
+  "home": "Angers",
+  "item": "Stade Raymond Kopa",
+  "name": "Stade Raymond Kopa",
   "r": 2
  },
  "stade roland garros": {
@@ -3174,6 +3444,21 @@
   "name": "Ülker Sports and Event Hall, Ataşehir",
   "r": 2
  },
+ "unipol domus": {
+  "at": 1797071219,
+  "c": {
+   "a": "Sandrino 14",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Unipol_Domus_from_Distinti_2026.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Unipol_Domus_from_Distinti_2026.jpg/1280px-Unipol_Domus_from_Distinti_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Unipol Domus from Distinti 2026.jpg",
+  "f": "Unipol Domus from Distinti 2026.jpg",
+  "home": "Cagliari",
+  "item": "Unipol Domus",
+  "name": "Unipol Domus",
+  "r": 2
+ },
  "usta billie jean king national tennis center": {
   "at": 1796590433,
   "c": {
@@ -3232,6 +3517,21 @@
   "home": null,
   "item": "Veszprém Aréna",
   "name": "Veszprém Aréna",
+  "r": 2
+ },
+ "via del mare": {
+  "at": 1797071219,
+  "c": {
+   "a": "ParisTaras",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Via_del_Mare_-_Lecce.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Stadio_Via_del_Mare_-_Lecce.jpg/1280px-Stadio_Via_del_Mare_-_Lecce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Via del Mare - Lecce.jpg",
+  "f": "Stadio Via del Mare - Lecce.jpg",
+  "home": "Lecce",
+  "item": "Stadio Via del Mare",
+  "name": "Via Del Mare",
   "r": 2
  },
  "virtus arena": {
