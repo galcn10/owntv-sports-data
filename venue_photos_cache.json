@@ -607,6 +607,21 @@
   "name": "Copper Box Arena, London",
   "r": 2
  },
+ "coventry building society arena": {
+  "at": 1797177621,
+  "c": {
+   "a": "Julieanne Savage",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Ricoh_Arena_-_geograph.org.uk_-_901396.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Ricoh_Arena_-_geograph.org.uk_-_901396.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Ricoh Arena - geograph.org.uk - 901396.jpg",
+  "f": "Ricoh Arena - geograph.org.uk - 901396.jpg",
+  "home": "Coventry City",
+  "item": "Coventry Building Society Arena",
+  "name": "Coventry Building Society Arena",
+  "r": 2
+ },
  "craven cottage": {
   "at": 1796839147,
   "c": {
@@ -703,6 +718,21 @@
   "home": "Arsenal",
   "item": "Emirates Stadium",
   "name": "Emirates Stadium",
+  "r": 2
+ },
+ "ennio tardini": {
+  "at": 1797177621,
+  "c": {
+   "a": "Brodolò1",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Ennio_Tardini_2026.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Stadio_Ennio_Tardini_2026.jpg/1280px-Stadio_Ennio_Tardini_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Ennio Tardini 2026.jpg",
+  "f": "Stadio Ennio Tardini 2026.jpg",
+  "home": "Parma",
+  "item": "Stadio Ennio Tardini",
+  "name": "Ennio Tardini",
   "r": 2
  },
  "estadi ciutat de valencia": {
@@ -837,6 +867,36 @@
   "name": "Estadio Coliseum",
   "r": 2
  },
+ "estadio comendador joaquim de almeida freitas": {
+  "at": 1797177621,
+  "c": {
+   "a": "Bohemio09",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Haupttrib%C3%BCne_-_Est%C3%A1dio_Comendador_Joaquim_de_Almeida_Freitas.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Blick_auf_die_Haupttrib%C3%BCne_-_Est%C3%A1dio_Comendador_Joaquim_de_Almeida_Freitas.jpg/1280px-Blick_auf_die_Haupttrib%C3%BCne_-_Est%C3%A1dio_Comendador_Joaquim_de_Almeida_Freitas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Blick auf die Haupttribüne - Estádio Comendador Joaquim de Almeida Freitas.jpg",
+  "f": "Blick auf die Haupttribüne - Estádio Comendador Joaquim de Almeida Freitas.jpg",
+  "home": "Moreirense",
+  "item": "Parque de Jogos Comendador Joaquim de Almeida Freitas",
+  "name": "Estádio Comendador Joaquim de Almeida Freitas",
+  "r": 2
+ },
+ "estadio d. afonso henriques": {
+  "at": 1797177621,
+  "c": {
+   "a": "Estádio_do_Vitória_de_Guimarães_visto_da_torre_central_do_Castelo_de_Guimarães_0",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Vit%C3%B3ria_de_Guimar%C3%A3es_visto_da_torre_central_do_Castelo_de_Guimar%C3%A3es_03.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Est%C3%A1dio_do_Vit%C3%B3ria_de_Guimar%C3%A3es_visto_da_torre_central_do_Castelo_de_Guimar%C3%A3es_03.JPG/1280px-Est%C3%A1dio_do_Vit%C3%B3ria_de_Guimar%C3%A3es_visto_da_torre_central_do_Castelo_de_Guimar%C3%A3es_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio do Vitória de Guimarães visto da torre central do Castelo de Guimarães 03.JPG",
+  "f": "Estádio do Vitória de Guimarães visto da torre central do Castelo de Guimarães 03.JPG",
+  "home": "Vitória de Guimaraes",
+  "item": "Estádio D. Afonso Henriques",
+  "name": "Estádio D. Afonso Henriques",
+  "r": 2
+ },
  "estadio da luz": {
   "at": 1796839147,
   "c": {
@@ -892,6 +952,21 @@
   "home": "Rayo Vallecano",
   "item": "Campo de Fútbol de Vallecas",
   "name": "Estadio de Vallecas",
+  "r": 2
+ },
+ "estadio do dragao": {
+  "at": 1797177621,
+  "c": {
+   "a": "Edgar Jiménez from Porto, Portugal",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Drag%C3%A3o_(8468978586).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Est%C3%A1dio_do_Drag%C3%A3o_%288468978586%29.jpg/1280px-Est%C3%A1dio_do_Drag%C3%A3o_%288468978586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio do Dragão (8468978586).jpg",
+  "f": "Estádio do Dragão (8468978586).jpg",
+  "home": "FC Porto",
+  "item": "Estádio do Dragão",
+  "name": "Estádio do Dragão",
   "r": 2
  },
  "estadio do fontelo": {
@@ -952,6 +1027,21 @@
   "home": "Las Palmas",
   "item": "Gran Canaria Stadium",
   "name": "Estadio Gran Canaria",
+  "r": 2
+ },
+ "estadio jose zorrilla": {
+  "at": 1797177621,
+  "c": {
+   "a": "Rastrojo",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Jos%C3%A9_Zorrilla_de_Valladolid_(noviembre_de_2019).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Estadio_Jos%C3%A9_Zorrilla_de_Valladolid_%28noviembre_de_2019%29.jpg/1280px-Estadio_Jos%C3%A9_Zorrilla_de_Valladolid_%28noviembre_de_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio José Zorrilla de Valladolid (noviembre de 2019).jpg",
+  "f": "Estadio José Zorrilla de Valladolid (noviembre de 2019).jpg",
+  "home": "Real Valladolid",
+  "item": "Estadio Nuevo José Zorrilla",
+  "name": "Estadio José Zorrilla",
   "r": 2
  },
  "estadio la cartuja": {
@@ -1023,6 +1113,21 @@
   "name": "Estadio Municipal de Butarque",
   "r": 2
  },
+ "estadio municipal de rio maior": {
+  "at": 1797177621,
+  "c": {
+   "a": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Rio_Maior.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/8/85/Rio_Maior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Rio Maior.jpg",
+  "f": "Rio Maior.jpg",
+  "home": "Casa Pia",
+  "item": "Estádio Municipal de Rio Maior",
+  "name": "Estádio Municipal de Rio Maior",
+  "r": 2
+ },
  "estadio municipal la rosaleda": {
   "at": 1797000186,
   "c": {
@@ -1033,6 +1138,21 @@
   },
   "cf": "Estado de la Rosaleda (Málaga C.F.).jpg",
   "name": "estadio municipal la rosaleda",
+  "r": 2
+ },
+ "estadio municipal nuevo el arcangel": {
+  "at": 1797177621,
+  "c": {
+   "a": "Miguelazo84",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:ArcangelCordoba2Lega3.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/ArcangelCordoba2Lega3.jpg/1280px-ArcangelCordoba2Lega3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "ArcangelCordoba2Lega3.jpg",
+  "f": "ArcangelCordoba2Lega3.jpg",
+  "home": "Córdoba",
+  "item": "Estadio Nuevo Arcángel",
+  "name": "Estadio Municipal Nuevo El Arcángel",
   "r": 2
  },
  "estadio ruta de la plata": {
@@ -1063,6 +1183,21 @@
   "home": "Manchester City",
   "item": "Etihad Stadium",
   "name": "Etihad Stadium",
+  "r": 2
+ },
+ "euroborg": {
+  "at": 1797177621,
+  "c": {
+   "a": "Kevster at Dutch Wikipedia",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Euroborg.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Euroborg.jpg/1280px-Euroborg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Euroborg.jpg",
+  "f": "Euroborg.jpg",
+  "home": "FC Groningen",
+  "item": "Euroborg",
+  "name": "Euroborg",
   "r": 2
  },
  "europa point stadium": {
@@ -1411,6 +1546,21 @@
   "name": "Indian Wells Tennis Garden, California",
   "r": 2
  },
+ "ipurua": {
+  "at": 1797177621,
+  "c": {
+   "a": "Miguelazo84",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Eibar1-0Lega20183.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Eibar1-0Lega20183.jpg/1280px-Eibar1-0Lega20183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Eibar1-0Lega20183.jpg",
+  "f": "Eibar1-0Lega20183.jpg",
+  "home": "Eibar",
+  "item": "Ipurúa Municipal Stadium",
+  "name": "Ipurua",
+  "r": 2
+ },
  "jane sandanski arena": {
   "at": 1796590433,
   "c": {
@@ -1424,6 +1574,21 @@
   "home": null,
   "item": "Jane Sandanski Arena",
   "name": "Jane Sandanski Arena, Skopje",
+  "r": 2
+ },
+ "johan cruijff arena": {
+  "at": 1797177621,
+  "c": {
+   "a": "Alf van Beem",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Arena,_Ajax_stadion,_Amsterdam.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Arena%2C_Ajax_stadion%2C_Amsterdam.JPG/1280px-Arena%2C_Ajax_stadion%2C_Amsterdam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Arena, Ajax stadion, Amsterdam.JPG",
+  "f": "Arena, Ajax stadion, Amsterdam.JPG",
+  "home": "Ajax Amsterdam",
+  "item": "Johan Cruyff Arena",
+  "name": "Johan Cruijff Arena",
   "r": 2
  },
  "kalnapilio arena": {
@@ -1485,6 +1650,21 @@
   "home": null,
   "item": "Kolstad Arena",
   "name": "Kolstad Arena",
+  "r": 2
+ },
+ "koning willem ii stadion": {
+  "at": 1797177621,
+  "c": {
+   "a": "Maarten van Esch",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Willem_II_stadion.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Willem_II_stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Willem II stadion.jpg",
+  "f": "Willem II stadion.jpg",
+  "home": "Willem II",
+  "item": "Koning Willem II Stadion",
+  "name": "Koning Willem II Stadion",
   "r": 2
  },
  "kristianstad arena": {
@@ -1660,6 +1840,21 @@
   "home": null,
   "item": "Menora Mivtachim Arena",
   "name": "Menora Mivtachim Arena, Tel Aviv",
+  "r": 2
+ },
+ "mewa arena": {
+  "at": 1797177621,
+  "c": {
+   "a": "Steffen Prößdorf",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2019-06-11_Fu%C3%9Fball,_M%C3%A4nner,_L%C3%A4nderspiel,_Deutschland-Estland_StP_2019_LR10_by_Stepro.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2019_LR10_by_Stepro.jpg/1280px-2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2019_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2019 LR10 by Stepro.jpg",
+  "f": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2019 LR10 by Stepro.jpg",
+  "home": "Mainz",
+  "item": "Mewa Arena",
+  "name": "MEWA ARENA",
   "r": 2
  },
  "mey-generalbau-arena": {
@@ -1893,6 +2088,21 @@
   "home": "Cádiz",
   "item": "Estadio Nuevo Mirandilla",
   "name": "Nuevo Mirandilla",
+  "r": 2
+ },
+ "olimpico": {
+  "at": 1797177621,
+  "c": {
+   "a": "ildirettore",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_(Roma,_ITA).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Stadio_Olimpico_%28Roma%2C_ITA%29.jpg/1280px-Stadio_Olimpico_%28Roma%2C_ITA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Olimpico (Roma, ITA).jpg",
+  "f": "Stadio Olimpico (Roma, ITA).jpg",
+  "home": "Lazio",
+  "item": "Stadio Olimpico",
+  "name": "Olimpico",
   "r": 2
  },
  "olympia": {
@@ -2677,6 +2887,21 @@
   "name": "Power Horse Stadium",
   "r": 2
  },
+ "prezero arena": {
+  "at": 1797177621,
+  "c": {
+   "a": "Photographs by Radosław Drożdżewski (User:Zwiadowca21)",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Sinsheim_-_Rhein-Neckar-Arena_-_blick_von_der_Burg_Steinsberg_2016-03-28_17-08-31.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sinsheim_-_Rhein-Neckar-Arena_-_blick_von_der_Burg_Steinsberg_2016-03-28_17-08-31.JPG/1280px-Sinsheim_-_Rhein-Neckar-Arena_-_blick_von_der_Burg_Steinsberg_2016-03-28_17-08-31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Sinsheim - Rhein-Neckar-Arena - blick von der Burg Steinsberg 2016-03-28 17-08-31.JPG",
+  "f": "Sinsheim - Rhein-Neckar-Arena - blick von der Burg Steinsberg 2016-03-28 17-08-31.JPG",
+  "home": "TSG Hoffenheim",
+  "item": "SNP Arena",
+  "name": "PreZero Arena",
+  "r": 2
+ },
  "principe felipe arena": {
   "at": 1796590433,
   "c": {
@@ -2842,6 +3067,36 @@
   "name": "RheinEnergieStadion",
   "r": 2
  },
+ "riazor": {
+  "at": 1797177621,
+  "c": {
+   "a": "Albert galiza",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_de_Riazor.A_Corunha.Galiza.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Estadio_de_Riazor.A_Corunha.Galiza.jpg/1280px-Estadio_de_Riazor.A_Corunha.Galiza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio de Riazor.A Corunha.Galiza.jpg",
+  "f": "Estadio de Riazor.A Corunha.Galiza.jpg",
+  "home": "Deportivo",
+  "item": "Estadio Municipal de Abanca Riazor",
+  "name": "Riazor",
+  "r": 2
+ },
+ "riyadh air metropolitano": {
+  "at": 1797177621,
+  "c": {
+   "a": "Fernandopascullo",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Wanda-Metropolitano.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Wanda-Metropolitano.jpg/1280px-Wanda-Metropolitano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Wanda-Metropolitano.jpg",
+  "f": "Wanda-Metropolitano.jpg",
+  "home": "Atlético Madrid",
+  "item": "Metropolitano Stadium",
+  "name": "Riyadh Air Metropolitano",
+  "r": 2
+ },
  "roazhon park": {
   "at": 1796839147,
   "c": {
@@ -2895,6 +3150,21 @@
   "name": "San Siro",
   "r": 2
  },
+ "santiago bernabeu": {
+  "at": 1797177621,
+  "c": {
+   "a": "Zoser",
+   "l": "CC BY 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Santiago Bernabéu Madrid.jpg",
+  "f": "Estadio Santiago Bernabéu Madrid.jpg",
+  "home": "Real Madrid",
+  "item": "Bernabéu",
+  "name": "Santiago Bernabéu",
+  "r": 2
+ },
  "sap arena": {
   "at": 1796590433,
   "c": {
@@ -2938,6 +3208,21 @@
   "home": null,
   "item": "Schwalbe-Arena",
   "name": "Schwalbe-Arena, Gummersbach",
+  "r": 2
+ },
+ "selhurst park": {
+  "at": 1797177621,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG/1280px-London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "London Selhurst Park crystal palace stadium aerialview.JPG",
+  "f": "London Selhurst Park crystal palace stadium aerialview.JPG",
+  "home": "Crystal Palace",
+  "item": "Selhurst Park",
+  "name": "Selhurst Park",
   "r": 2
  },
  "siauliai arena": {
@@ -3084,6 +3369,21 @@
   "name": "Stade des Flandres, Dunkirk",
   "r": 2
  },
+ "stade du moustoir - yves allainmat": {
+  "at": 1797177621,
+  "c": {
+   "a": "NORMOTE",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_du_Moustoir.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Stade_du_Moustoir.jpg/1280px-Stade_du_Moustoir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade du Moustoir.jpg",
+  "f": "Stade du Moustoir.jpg",
+  "home": "Lorient",
+  "item": "Stade du Moustoir",
+  "name": "Stade du Moustoir - Yves Allainmat",
+  "r": 2
+ },
  "stade francis-le ble": {
   "at": 1797071219,
   "c": {
@@ -3174,6 +3474,21 @@
   "name": "Stade Vélodrome",
   "r": 2
  },
+ "stadio diego armando maradona": {
+  "at": 1797177621,
+  "c": {
+   "a": "Gaetano Capaldo",
+   "l": "CC BY 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Maradona_Serie_A.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Stadio_Maradona_Serie_A.jpg/1280px-Stadio_Maradona_Serie_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Maradona Serie A.jpg",
+  "f": "Stadio Maradona Serie A.jpg",
+  "home": "Napoli",
+  "item": "Stadio Diego Armando Maradona",
+  "name": "Stadio Diego Armando Maradona",
+  "r": 2
+ },
  "stadio friuli": {
   "at": 1796839147,
   "c": {
@@ -3247,6 +3562,21 @@
   "home": "NK Celje",
   "item": "Stadion Z'dežele",
   "name": "Stadion Z'dezele",
+  "r": 2
+ },
+ "stadium of light": {
+  "at": 1797177621,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Sunderland_stadium_of_light.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sunderland_stadium_of_light.jpg/1280px-Sunderland_stadium_of_light.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Sunderland stadium of light.jpg",
+  "f": "Sunderland stadium of light.jpg",
+  "home": "Sunderland",
+  "item": "Stadium of Light",
+  "name": "Stadium of Light",
   "r": 2
  },
  "stadthalle rostock": {
@@ -3577,6 +3907,21 @@
   "home": "Hamburg SV",
   "item": "Volksparkstadion",
   "name": "Volksparkstadion",
+  "r": 2
+ },
+ "weserstadion": {
+  "at": 1797177621,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Germany_bremen_stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Germany_bremen_stadium.jpg/1280px-Germany_bremen_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Germany bremen stadium.jpg",
+  "f": "Germany bremen stadium.jpg",
+  "home": "Werder Bremen",
+  "item": "Weserstadion",
+  "name": "Weserstadion",
   "r": 2
  },
  "wunderino arena": {
