@@ -94,8 +94,45 @@ def wikidata(names):
     return out
 
 
+ATP_RANKING = "https://www.atptour.com/en/rankings/singles?rankRange=0-500"
+ATP_HEADSHOT = "https://www.atptour.com/-/media/alias/player-headshot/%s"
+BROWSER = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+           "Accept-Language": "en"}
+
+
+def atp_photos():
+    """name (folded, as ESPN spells it) -> the player's photo on atptour.com, for the top 500 of its ranking.
+    The ranking page links each player as /en/players/<slug>/<code>/overview; the photo is at a fixed address by
+    that 4-character code. Empty when the page cannot be read or changes shape: ESPN and Wikidata still serve."""
+    import re
+    try:
+        st, body = get(ATP_RANKING, BROWSER)
+        page = body.decode("utf-8", "ignore")
+    except Exception as e:
+        print("atp ranking failed:", e, file=sys.stderr)
+        return {}
+    out = {}
+    for slug, code in re.findall(r"/en/players/([a-z0-9-]+)/([a-z0-9]{4})/overview", page):
+        out.setdefault(fold(slug.replace("-", " ")), code)
+    print("atp ranking players:", len(out))
+    return out
+
+
+def atp_photo(codes, name):
+    """The ATP photo of that player when the ranking lists him and the picture answers, else None."""
+    code = codes.get(fold(name).replace("-", " ").replace("'", ""))
+    if not code:
+        return None
+    url = ATP_HEADSHOT % code
+    try:
+        st, body = get(url, BROWSER)
+        return url if st == 200 and len(body) > 2000 else None
+    except Exception:
+        return None
+
+
 # Raised when what the file holds changes, so the next run rebuilds it without waiting for the day to pass.
-VERSION = 5
+VERSION = 6
 # The logos are kept in this repository (logos/tennis/) and served from it: Wikimedia's own servers refuse
 # requests that do not name themselves, which is how an app's image loader asks.
 RAW = "https://raw.githubusercontent.com/carlosglcn/owntv-sports-data/main/logos/tennis/"
@@ -183,9 +220,10 @@ def main():
             photos[pid] = HEADSHOT % pid
         else:
             missing.append((pid, name))
+    codes = atp_photos() if missing else {}
     found = wikidata(sorted({n for _, n in missing if n} | {fold(n) for _, n in missing if n}))
     for pid, name in missing:
-        img = found.get(fold(name))
+        img = found.get(fold(name)) or atp_photo(codes, name)
         if not img:
             # Wikidata's search folds accents and reads every language's labels (Rafael Jódar, Ben Shelton).
             try:
