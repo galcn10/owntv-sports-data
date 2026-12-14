@@ -119,6 +119,21 @@
   "name": "Allianz Riviera",
   "r": 2
  },
+ "allianz stadium": {
+  "at": 1797292711,
+  "c": {
+   "a": "forzaq8 from kuwait, kuwait",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Juventus_v_Real_Madrid,_Champions_League,_Stadium,_Turin,_2013.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Juventus_v_Real_Madrid%2C_Champions_League%2C_Stadium%2C_Turin%2C_2013.jpg/1280px-Juventus_v_Real_Madrid%2C_Champions_League%2C_Stadium%2C_Turin%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Juventus v Real Madrid, Champions League, Stadium, Turin, 2013.jpg",
+  "f": "Juventus v Real Madrid, Champions League, Stadium, Turin, 2013.jpg",
+  "home": "Juventus",
+  "item": "Juventus Stadium",
+  "name": "Allianz Stadium",
+  "r": 2
+ },
  "almaty ortalyk stadium": {
   "at": 1796839147,
   "c": {
@@ -1243,6 +1258,21 @@
   "home": "Córdoba",
   "item": "Estadio Nuevo Arcángel",
   "name": "Estadio Municipal Nuevo El Arcángel",
+  "r": 2
+ },
+ "estadio municipal nuevo pepico amat": {
+  "at": 1797292711,
+  "c": {
+   "a": "FoxR",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Nuevo_Pepico_Amat_Elda.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Nuevo_Pepico_Amat_Elda.JPG/1280px-Nuevo_Pepico_Amat_Elda.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Nuevo Pepico Amat Elda.JPG",
+  "f": "Nuevo Pepico Amat Elda.JPG",
+  "home": "Eldense",
+  "item": "Estadio Municipal Nuevo Pepico Amat",
+  "name": "Estadio Municipal Nuevo Pepico Amat",
   "r": 2
  },
  "estadio ruta de la plata": {
@@ -3172,6 +3202,21 @@
   "name": "ratiopharm arena, Ulm",
   "r": 2
  },
+ "rcde stadium": {
+  "at": 1797292711,
+  "c": {
+   "a": "RCD Espanyol de Barcelona",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stage_Front_Stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Stage_Front_Stadium.jpg/1280px-Stage_Front_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stage Front Stadium.jpg",
+  "f": "Stage Front Stadium.jpg",
+  "home": "Espanyol",
+  "item": "RCDE Stadium",
+  "name": "RCDE Stadium",
+  "r": 2
+ },
  "real club de tenis barcelona": {
   "at": 1796590433,
   "c": {
@@ -3967,6 +4012,21 @@
   "home": null,
   "item": "Telekom Center Athens",
   "name": "Telekom Center Athens",
+  "r": 2
+ },
+ "the mkm stadium": {
+  "at": 1797292711,
+  "c": {
+   "a": "Paul",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:KC_South_Stand.JPG",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/9/90/KC_South_Stand.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "KC South Stand.JPG",
+  "f": "KC South Stand.JPG",
+  "home": "Hull City",
+  "item": "MKM Stadium",
+  "name": "The MKM Stadium",
   "r": 2
  },
  "tofas nilufer spor salonu": {
