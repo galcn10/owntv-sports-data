@@ -44,6 +44,21 @@
   "name": "AFAS Stadion",
   "r": 2
  },
+ "ail arena": {
+  "at": 1797228274,
+  "c": {
+   "a": "Alf van Beem",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Arena,_Ajax_stadion,_Amsterdam.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Arena%2C_Ajax_stadion%2C_Amsterdam.JPG/1280px-Arena%2C_Ajax_stadion%2C_Amsterdam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Arena, Ajax stadion, Amsterdam.JPG",
+  "f": "Arena, Ajax stadion, Amsterdam.JPG",
+  "home": "FC Lugano",
+  "item": "Johan Cruyff Arena",
+  "name": "AIL Arena",
+  "r": 2
+ },
  "air albania stadium": {
   "at": 1796839147,
   "c": {
@@ -117,6 +132,21 @@
   "home": "Kairat Almaty",
   "item": "Almaty Central Stadium",
   "name": "Almaty Ortalyk Stadium",
+  "r": 2
+ },
+ "alphamega stadium": {
+  "at": 1797228274,
+  "c": {
+   "a": "SArtem14",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Pafos_FC_-_Aris_Limassol_FC_25.02.2022.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Pafos_FC_-_Aris_Limassol_FC_25.02.2022.jpg/1280px-Pafos_FC_-_Aris_Limassol_FC_25.02.2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Pafos FC - Aris Limassol FC 25.02.2022.jpg",
+  "f": "Pafos FC - Aris Limassol FC 25.02.2022.jpg",
+  "home": "Pafos",
+  "item": "Pafiako Stadium",
+  "name": "Alphamega Stadium",
   "r": 2
  },
  "alsterdorfer sporthalle": {
@@ -262,6 +292,21 @@
   "name": "Astroballe, Villeurbanne",
   "r": 2
  },
+ "athens olympic stadium": {
+  "at": 1797228274,
+  "c": {
+   "a": "Sportingn",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Leoforos1.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Leoforos1.JPG/1280px-Leoforos1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Leoforos1.JPG",
+  "f": "Leoforos1.JPG",
+  "home": "Panathinaikos",
+  "item": "Apostolos Nikolaidis Stadium",
+  "name": "Athens Olympic Stadium",
+  "r": 2
+ },
  "autodromo hermanos rodriguez": {
   "at": 1796590433,
   "c": {
@@ -305,6 +350,21 @@
   "home": null,
   "item": "Aviation Club Tennis Centre",
   "name": "Aviation Club Tennis Centre, Dubai",
+  "r": 2
+ },
+ "balgarska armia stadium": {
+  "at": 1797228274,
+  "c": {
+   "a": "Wiöldcard",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Balgarska_Armija_2017.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Balgarska_Armija_2017.jpg/1280px-Balgarska_Armija_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Balgarska Armija 2017.jpg",
+  "f": "Balgarska Armija 2017.jpg",
+  "home": "CSKA Sofia",
+  "item": "Balgarska Armia Stadium",
+  "name": "Balgarska Armia Stadium",
   "r": 2
  },
  "basketball development center": {
@@ -650,6 +710,21 @@
   "home": "Sint-Truidense",
   "item": "Stayen",
   "name": "Daio Wasabi Stayen Stadium",
+  "r": 2
+ },
+ "de grolsch veste": {
+  "at": 1797228274,
+  "c": {
+   "a": "Mark92 at nl.wikipedia",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Grolsch_Veste_wedstrijd.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Grolsch_Veste_wedstrijd.JPG/1280px-Grolsch_Veste_wedstrijd.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Grolsch Veste wedstrijd.JPG",
+  "f": "Grolsch Veste wedstrijd.JPG",
+  "home": "FC Twente",
+  "item": "De Grolsch Veste",
+  "name": "De Grolsch Veste",
   "r": 2
  },
  "dragao arena": {
@@ -1098,6 +1173,21 @@
   "name": "Estadio Martínez Valero",
   "r": 2
  },
+ "estadio municipal de braga": {
+  "at": 1797228274,
+  "c": {
+   "a": "Manuel Anastácio uploaded 2004-08-17",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Braga.JPG",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/8/82/Estadio_Braga.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Estadio Braga.JPG",
+  "f": "Estadio Braga.JPG",
+  "home": "Braga",
+  "item": "Estádio Municipal de Braga",
+  "name": "Estádio Municipal de Braga",
+  "r": 2
+ },
  "estadio municipal de butarque": {
   "at": 1797071219,
   "c": {
@@ -1320,6 +1410,21 @@
   "name": "GETEC Arena, Magdeburg",
   "r": 2
  },
+ "ghelamco arena": {
+  "at": 1797228274,
+  "c": {
+   "a": "Paul Hermans",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Gentbruggeottenstadion_16072009.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Gentbruggeottenstadion_16072009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Gentbruggeottenstadion 16072009.jpg",
+  "f": "Gentbruggeottenstadion 16072009.jpg",
+  "home": "KAA Gent",
+  "item": "Jules Ottenstadion",
+  "name": "Ghelamco Arena",
+  "r": 2
+ },
  "gigantium": {
   "at": 1796590433,
   "f": null,
@@ -1356,6 +1461,21 @@
   "home": "Como",
   "item": "Stadio Giuseppe Sinigaglia",
   "name": "Giuseppe Sinigaglia",
+  "r": 2
+ },
+ "gradski stadion banja luka": {
+  "at": 1797228274,
+  "c": {
+   "a": "NektarBL",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Gradski_stadion_Banja_Luka,_Septembre_2012.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gradski_stadion_Banja_Luka%2C_Septembre_2012.jpg/1280px-Gradski_stadion_Banja_Luka%2C_Septembre_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Gradski stadion Banja Luka, Septembre 2012.jpg",
+  "f": "Gradski stadion Banja Luka, Septembre 2012.jpg",
+  "home": "Borac Banja Luka",
+  "item": "Gradski stadion",
+  "name": "Gradski Stadion Banja Luka",
   "r": 2
  },
  "grakjær arena": {
@@ -1812,6 +1932,21 @@
   "name": "Max-Schmeling-Halle, Berlin",
   "r": 2
  },
+ "mch arena": {
+  "at": 1797228274,
+  "c": {
+   "a": "EUpdates",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:MCH_Arena_Herning.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/MCH_Arena_Herning.JPG/1280px-MCH_Arena_Herning.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "MCH Arena Herning.JPG",
+  "f": "MCH Arena Herning.JPG",
+  "home": "FC Midtjylland",
+  "item": "MCH Arena",
+  "name": "MCH Arena",
+  "r": 2
+ },
  "melbourne park": {
   "at": 1796590433,
   "c": {
@@ -2028,6 +2163,21 @@
   "home": null,
   "item": "National Tennis Center, Beijing",
   "name": "National Tennis Center, Beijing",
+  "r": 2
+ },
+ "new balance arena": {
+  "at": 1797228274,
+  "c": {
+   "a": "Vincenzo.togni",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:The_outside_of_the_Gewiss_Stadium_in_2020.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_outside_of_the_Gewiss_Stadium_in_2020.jpg/1280px-The_outside_of_the_Gewiss_Stadium_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "The outside of the Gewiss Stadium in 2020.jpg",
+  "f": "The outside of the Gewiss Stadium in 2020.jpg",
+  "home": "Atalanta",
+  "item": "Stadio Atleti Azzurri d'Italia",
+  "name": "New Balance Arena",
   "r": 2
  },
  "nou estadi castalia": {
@@ -2992,6 +3142,21 @@
   "name": "Raiffeisen Arena (Linz)",
   "r": 2
  },
+ "rajko mitic stadium": {
+  "at": 1797228274,
+  "c": {
+   "a": "Isimic",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Zvezda_stadion.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/7/70/Zvezda_stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Zvezda stadion.jpg",
+  "f": "Zvezda stadion.jpg",
+  "home": "Red Star Belgrade",
+  "item": "Rajko Mitić Stadium",
+  "name": "Rajko Mitic Stadium",
+  "r": 2
+ },
  "ratiopharm arena": {
   "at": 1796590433,
   "c": {
@@ -3082,6 +3247,21 @@
   "name": "Riazor",
   "r": 2
  },
+ "right to dream park": {
+  "at": 1797228274,
+  "c": {
+   "a": "Валерий Дед",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Farum_Farum_Park_1.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/7/70/Farum_Farum_Park_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Farum Farum Park 1.jpg",
+  "f": "Farum Farum Park 1.jpg",
+  "home": "FC Nordsjælland",
+  "item": "Right to Dream Park",
+  "name": "Right to Dream Park",
+  "r": 2
+ },
  "riyadh air metropolitano": {
   "at": 1797177621,
   "c": {
@@ -3133,6 +3313,21 @@
   "home": null,
   "item": null,
   "name": "Rothenbach-Halle, Melsungen",
+  "r": 2
+ },
+ "s. darius and s. gireno stadium": {
+  "at": 1797228274,
+  "c": {
+   "a": "Augustas Didžgalvis",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Kauno_stadionas_by_Augustas_Didzgalvis.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kauno_stadionas_by_Augustas_Didzgalvis.jpg/1280px-Kauno_stadionas_by_Augustas_Didzgalvis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Kauno stadionas by Augustas Didzgalvis.jpg",
+  "f": "Kauno stadionas by Augustas Didzgalvis.jpg",
+  "home": "Kauno Zalgiris",
+  "item": "Darius and Girėnas Stadium",
+  "name": "S. Darius and S. Gireno Stadium",
   "r": 2
  },
  "san siro": {
@@ -3399,6 +3594,21 @@
   "name": "Stade Francis-Le Blé",
   "r": 2
  },
+ "stade louis ii": {
+  "at": 1797228274,
+  "c": {
+   "a": "Валерий Дед",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Monaco_Stade_Louis-II_1.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Monaco_Stade_Louis-II_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Monaco Stade Louis-II 1.jpg",
+  "f": "Monaco Stade Louis-II 1.jpg",
+  "home": "AS Monaco",
+  "item": "Stade Louis II",
+  "name": "Stade Louis II",
+  "r": 2
+ },
  "stade oceane": {
   "at": 1797071219,
   "c": {
@@ -3549,6 +3759,21 @@
   "name": "Stadion Poljud",
   "r": 2
  },
+ "stadion strelnice": {
+  "at": 1797228274,
+  "c": {
+   "a": "EL Loko",
+   "l": "CC BY 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadion_St%C5%99elnice_6633.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Stadion_St%C5%99elnice_6633.jpg/1280px-Stadion_St%C5%99elnice_6633.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadion Střelnice 6633.jpg",
+  "f": "Stadion Střelnice 6633.jpg",
+  "home": "Jablonec",
+  "item": "Chance Arena",
+  "name": "Stadion Strelnice",
+  "r": 2
+ },
  "stadion z'dezele": {
   "at": 1796839147,
   "c": {
@@ -3562,6 +3787,21 @@
   "home": "NK Celje",
   "item": "Stadion Z'dežele",
   "name": "Stadion Z'dezele",
+  "r": 2
+ },
+ "stadionul ion oblemenco": {
+  "at": 1797228274,
+  "c": {
+   "a": "Rowley",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:OblemencoNewStadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/OblemencoNewStadium.jpg/1280px-OblemencoNewStadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "OblemencoNewStadium.jpg",
+  "f": "OblemencoNewStadium.jpg",
+  "home": "Universitatea Craiova",
+  "item": "Stadionul Ion Oblemenco",
+  "name": "Stadionul Ion Oblemenco",
   "r": 2
  },
  "stadium of light": {
