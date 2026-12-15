@@ -1,4 +1,19 @@
 {
+ "711 stadion": {
+  "at": 1797354758,
+  "c": {
+   "a": "IPimages.nl",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:02_juni_2025_IP_Images_-Telstar-01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/02_juni_2025_IP_Images_-Telstar-01.jpg/1280px-02_juni_2025_IP_Images_-Telstar-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "02 juni 2025 IP Images -Telstar-01.jpg",
+  "f": "02 juni 2025 IP Images -Telstar-01.jpg",
+  "home": "Telstar",
+  "item": "BUKO Stadion",
+  "name": "711 Stadion",
+  "r": 2
+ },
  "abe lenstra stadion": {
   "at": 1796839147,
   "c": {
@@ -102,6 +117,21 @@
   "home": null,
   "item": "All England Lawn Tennis and Croquet Club",
   "name": "All England Club, London",
+  "r": 2
+ },
+ "allianz arena": {
+  "at": 1797354758,
+  "c": {
+   "a": "Maximilian Dörrbecker (Chumwa)",
+   "l": "CC BY-SA 2.5",
+   "p": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Allianz-Arena_(Luftbild).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/M%C3%BCnchen_-_Allianz-Arena_%28Luftbild%29.jpg/1280px-M%C3%BCnchen_-_Allianz-Arena_%28Luftbild%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "München - Allianz-Arena (Luftbild).jpg",
+  "f": "München - Allianz-Arena (Luftbild).jpg",
+  "home": "Bayern Munich",
+  "item": "Allianz Arena",
+  "name": "Allianz Arena",
   "r": 2
  },
  "allianz riviera": {
@@ -3727,6 +3757,21 @@
   "home": "Marseille",
   "item": "Stade Vélodrome",
   "name": "Stade Vélodrome",
+  "r": 2
+ },
+ "stadio benito stirpe": {
+  "at": 1797354758,
+  "c": {
+   "a": "Simone Perciballi",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Benito_Stirpe_panoramica_Frosinone_Foggia.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Benito_Stirpe_panoramica_Frosinone_Foggia.JPG/1280px-Benito_Stirpe_panoramica_Frosinone_Foggia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Benito Stirpe panoramica Frosinone Foggia.JPG",
+  "f": "Benito Stirpe panoramica Frosinone Foggia.JPG",
+  "home": "Frosinone",
+  "item": "Benito Stirpe Stadium",
+  "name": "Stadio Benito Stirpe",
   "r": 2
  },
  "stadio diego armando maradona": {
