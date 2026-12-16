@@ -577,6 +577,21 @@
   "name": "Camp Municipal de Futbol Nou Sardenya",
   "r": 2
  },
+ "camp nou municipal": {
+  "at": 1797446601,
+  "c": {
+   "a": "NilFoGa",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Camp_Reus.png",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/3/35/Camp_Reus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Camp Reus.png",
+  "f": "Camp Reus.png",
+  "home": "Reus FC Reddis",
+  "item": "Estadi Municipal de Reus",
+  "name": "Camp Nou Municipal",
+  "r": 2
+ },
  "centennial hall": {
   "at": 1796590433,
   "c": {
@@ -605,6 +620,21 @@
   "home": "AGF",
   "item": "Ceres Park & Arena",
   "name": "Cepheus Park Randers",
+  "r": 2
+ },
+ "cerro del espino": {
+  "at": 1797446601,
+  "c": {
+   "a": "Medios del C.F. Rayo Majadahonda, S.A.D.",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:CerrodelEspino19.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/8/84/CerrodelEspino19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "CerrodelEspino19.jpg",
+  "f": "CerrodelEspino19.jpg",
+  "home": "Rayo Majadahonda",
+  "item": "Estadio Cerro del Espino",
+  "name": "Cerro del Espino",
   "r": 2
  },
  "chemnitz arena": {
@@ -945,6 +975,21 @@
   "name": "Estadi Mallorca Son Moix, Palma",
   "r": 2
  },
+ "estadi montilivi": {
+  "at": 1797446601,
+  "c": {
+   "a": "Jmsolerb",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Montilivi280611.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Montilivi280611.jpg/1280px-Montilivi280611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Montilivi280611.jpg",
+  "f": "Montilivi280611.jpg",
+  "home": "Girona",
+  "item": "Montilivi Stadium",
+  "name": "Estadi Montilivi",
+  "r": 2
+ },
  "estadi municipal de la nova creu alta": {
   "at": 1797408263,
   "c": {
@@ -1105,6 +1150,21 @@
   "home": "Benfica",
   "item": "Estádio da Luz",
   "name": "Estádio da Luz",
+  "r": 2
+ },
+ "estadio de a lomba": {
+  "at": 1797446601,
+  "c": {
+   "a": "Estevoaei",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Arosa_SC_-_CD_M%C3%B3stoles_URJC_no_estadio_da_Lomba.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Arosa_SC_-_CD_M%C3%B3stoles_URJC_no_estadio_da_Lomba.jpg/1280px-Arosa_SC_-_CD_M%C3%B3stoles_URJC_no_estadio_da_Lomba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Arosa SC - CD Móstoles URJC no estadio da Lomba.jpg",
+  "f": "Arosa SC - CD Móstoles URJC no estadio da Lomba.jpg",
+  "home": "Arosa",
+  "item": "estadio de A Lomba",
+  "name": "Estadio de A Lomba",
   "r": 2
  },
  "estadio de la ceramica": {
@@ -1291,6 +1351,21 @@
   "home": "Elche",
   "item": "Estadio Manuel Martínez Valero",
   "name": "Estadio Martínez Valero",
+  "r": 2
+ },
+ "estadio municipal de anduva": {
+  "at": 1797446601,
+  "c": {
+   "a": "Asturkian",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:General_Anduva.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/General_Anduva.jpg/1280px-General_Anduva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "General Anduva.jpg",
+  "f": "General Anduva.jpg",
+  "home": "Mirandés",
+  "item": "Estadio Municipal de Anduva",
+  "name": "Estadio Municipal de Anduva",
   "r": 2
  },
  "estadio municipal de arouca": {
@@ -2343,6 +2418,21 @@
   "home": "Lech Poznan",
   "item": "Enea Stadion",
   "name": "Municipal Stadium-Poznan",
+  "r": 2
+ },
+ "narcis sala": {
+  "at": 1797446601,
+  "c": {
+   "a": "Pure-football",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadinarcissala_2.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Estadinarcissala_2.jpg/1280px-Estadinarcissala_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadinarcissala 2.jpg",
+  "f": "Estadinarcissala 2.jpg",
+  "home": "Sant Andreu",
+  "item": "Camp Municipal Narcís Sala",
+  "name": "Narcís Sala",
   "r": 2
  },
  "narodny futbalovy stadion": {
