@@ -697,6 +697,21 @@
   "name": "Community of Madrid Sports Centre",
   "r": 2
  },
+ "complexo desportivo fc alverca": {
+  "at": 1797408263,
+  "c": {
+   "a": "UmanoK",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Complexo_Desportivo_da_Ribeira_Brava.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Complexo_Desportivo_da_Ribeira_Brava.jpg/1280px-Complexo_Desportivo_da_Ribeira_Brava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Complexo Desportivo da Ribeira Brava.jpg",
+  "f": "Complexo Desportivo da Ribeira Brava.jpg",
+  "home": "Alverca",
+  "item": "Centro Desportivo da Madeira",
+  "name": "Complexo Desportivo FC Alverca",
+  "r": 2
+ },
  "copper box arena": {
   "at": 1796590433,
   "c": {
@@ -802,6 +817,21 @@
   "name": "Ekinox, Bourg-en-Bresse",
   "r": 2
  },
+ "el sadar": {
+  "at": 1797408263,
+  "c": {
+   "a": "Visma17",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_El_Sadar.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Estadio_El_Sadar.jpg/1280px-Estadio_El_Sadar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio El Sadar.jpg",
+  "f": "Estadio El Sadar.jpg",
+  "home": "Osasuna",
+  "item": "El Sadar Stadium",
+  "name": "El Sadar",
+  "r": 2
+ },
  "elek gyula arena": {
   "at": 1796590433,
   "c": {
@@ -815,6 +845,21 @@
   "home": null,
   "item": "Elek Gyula Aréna",
   "name": "Elek Gyula Aréna, Budapest",
+  "r": 2
+ },
+ "elland road": {
+  "at": 1797408263,
+  "c": {
+   "a": "Lufc83",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Elland_Road_Stadium_panoramic_view_from_its_southeastearn_corner.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Elland_Road_Stadium_panoramic_view_from_its_southeastearn_corner.jpg/1280px-Elland_Road_Stadium_panoramic_view_from_its_southeastearn_corner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Elland Road Stadium panoramic view from its southeastearn corner.jpg",
+  "f": "Elland Road Stadium panoramic view from its southeastearn corner.jpg",
+  "home": "Leeds United",
+  "item": "Elland Road",
+  "name": "Elland Road",
   "r": 2
  },
  "elverumshallen": {
@@ -898,6 +943,36 @@
   "home": null,
   "item": "Estadi Mallorca Son Moix",
   "name": "Estadi Mallorca Son Moix, Palma",
+  "r": 2
+ },
+ "estadi municipal de la nova creu alta": {
+  "at": 1797408263,
+  "c": {
+   "a": "Pure-football",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadinovacreualta_2.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Estadinovacreualta_2.jpg/1280px-Estadinovacreualta_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadinovacreualta 2.jpg",
+  "f": "Estadinovacreualta 2.jpg",
+  "home": "CD Sabadell",
+  "item": "Estadi de la Nova Creu Alta",
+  "name": "Estadi Municipal de la Nova Creu Alta",
+  "r": 2
+ },
+ "estadio alfonso murube": {
+  "at": 1797408263,
+  "c": {
+   "a": "Football Stadiums",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:6092c97fa861df960efb2efd_Estadio-Murube-1.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/6092c97fa861df960efb2efd_Estadio-Murube-1.jpg/1280px-6092c97fa861df960efb2efd_Estadio-Murube-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "6092c97fa861df960efb2efd Estadio-Murube-1.jpg",
+  "f": "6092c97fa861df960efb2efd Estadio-Murube-1.jpg",
+  "home": "Ceuta",
+  "item": "Estadio Alfonso Murube",
+  "name": "Estadio Alfonso Murube",
   "r": 2
  },
  "estadio antonio coimbra da mota": {
@@ -1218,6 +1293,21 @@
   "name": "Estadio Martínez Valero",
   "r": 2
  },
+ "estadio municipal de arouca": {
+  "at": 1797408263,
+  "c": {
+   "a": "JP Ribeiro",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Municipal_de_Arouca.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Est%C3%A1dio_Municipal_de_Arouca.jpg/1280px-Est%C3%A1dio_Municipal_de_Arouca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio Municipal de Arouca.jpg",
+  "f": "Estádio Municipal de Arouca.jpg",
+  "home": "Arouca",
+  "item": "Estádio Municipal de Arouca",
+  "name": "Estádio Municipal de Arouca",
+  "r": 2
+ },
  "estadio municipal de braga": {
   "at": 1797228274,
   "c": {
@@ -1246,6 +1336,21 @@
   "home": "Leganés",
   "item": "Estadio Municipal de Butarque",
   "name": "Estadio Municipal de Butarque",
+  "r": 2
+ },
+ "estadio municipal de el plantio": {
+  "at": 1797408263,
+  "c": {
+   "a": "Asturkian",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Burgos-Oviedo.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Burgos-Oviedo.jpg/1280px-Burgos-Oviedo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Burgos-Oviedo.jpg",
+  "f": "Burgos-Oviedo.jpg",
+  "home": "Burgos",
+  "item": "Estadio El Plantío",
+  "name": "Estadio Municipal de El Plantío",
   "r": 2
  },
  "estadio municipal de rio maior": {
@@ -1598,6 +1703,21 @@
   "name": "GSP Stadium",
   "r": 2
  },
+ "gtech community stadium": {
+  "at": 1797408263,
+  "c": {
+   "a": "Photo: Andreas Praefcke",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Griffin_Park_aerial_2011.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Griffin_Park_aerial_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Griffin Park aerial 2011.jpg",
+  "f": "Griffin Park aerial 2011.jpg",
+  "home": "Brentford",
+  "item": "Griffin Park",
+  "name": "Gtech Community Stadium",
+  "r": 2
+ },
  "hall of the legions": {
   "at": 1796590433,
   "f": null,
@@ -1724,6 +1844,21 @@
   "home": null,
   "item": "Indian Wells Tennis Garden",
   "name": "Indian Wells Tennis Garden, California",
+  "r": 2
+ },
+ "instalaciones de zubieta": {
+  "at": 1797408263,
+  "c": {
+   "a": "Bhgh543bgf",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Anoeta_00,_Donostia,_Gipuzkoa,_Euskal_Herria.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Anoeta_00%2C_Donostia%2C_Gipuzkoa%2C_Euskal_Herria.jpg/1280px-Anoeta_00%2C_Donostia%2C_Gipuzkoa%2C_Euskal_Herria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Anoeta 00, Donostia, Gipuzkoa, Euskal Herria.jpg",
+  "f": "Anoeta 00, Donostia, Gipuzkoa, Euskal Herria.jpg",
+  "home": "Real Sociedad II",
+  "item": "Anoeta Stadium",
+  "name": "Instalaciones de Zubieta",
   "r": 2
  },
  "ipurua": {
@@ -2035,6 +2170,21 @@
   "home": null,
   "item": "Menora Mivtachim Arena",
   "name": "Menora Mivtachim Arena, Tel Aviv",
+  "r": 2
+ },
+ "mestalla stadium": {
+  "at": 1797408263,
+  "c": {
+   "a": "Valencia CF",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:CAMP_DE_MESTALLA_GRADA_DE_LA_MAR_2014.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/CAMP_DE_MESTALLA_GRADA_DE_LA_MAR_2014.JPG/1280px-CAMP_DE_MESTALLA_GRADA_DE_LA_MAR_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "CAMP DE MESTALLA GRADA DE LA MAR 2014.JPG",
+  "f": "CAMP DE MESTALLA GRADA DE LA MAR 2014.JPG",
+  "home": "Valencia",
+  "item": "Mestalla Stadium",
+  "name": "Mestalla Stadium",
   "r": 2
  },
  "mewa arena": {
@@ -3217,6 +3367,21 @@
   "name": "Rajko Mitic Stadium",
   "r": 2
  },
+ "ramon sanchez pizjuan stadium": {
+  "at": 1797408263,
+  "c": {
+   "a": "Niels98",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2022-10-25_1_Estadio_Ram%C3%B3n_S%C3%A1nchez_Pizju%C3%A1n_(Sevilla_FC).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2022-10-25_1_Estadio_Ram%C3%B3n_S%C3%A1nchez_Pizju%C3%A1n_%28Sevilla_FC%29.jpg/1280px-2022-10-25_1_Estadio_Ram%C3%B3n_S%C3%A1nchez_Pizju%C3%A1n_%28Sevilla_FC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "2022-10-25 1 Estadio Ramón Sánchez Pizjuán (Sevilla FC).jpg",
+  "f": "2022-10-25 1 Estadio Ramón Sánchez Pizjuán (Sevilla FC).jpg",
+  "home": "Sevilla",
+  "item": "Ramón Sánchez Pizjuán Stadium",
+  "name": "Ramón Sánchez Pizjuán Stadium",
+  "r": 2
+ },
  "ratiopharm arena": {
   "at": 1796590433,
   "c": {
@@ -3592,6 +3757,21 @@
   "home": null,
   "item": null,
   "name": "Sportscenter Herning, Herning Municipality",
+  "r": 2
+ },
+ "spotify camp nou": {
+  "at": 1797408263,
+  "c": {
+   "a": "Oh-Barcelona.com from Barcelona, Spain",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Camp_Nou_aerial_%28cropped%29.jpg/1280px-Camp_Nou_aerial_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Camp Nou aerial (cropped).jpg",
+  "f": "Camp Nou aerial (cropped).jpg",
+  "home": "Barcelona",
+  "item": "Camp Nou",
+  "name": "Spotify Camp Nou",
   "r": 2
  },
  "stade bollaert-delelis": {
