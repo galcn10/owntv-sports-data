@@ -4224,6 +4224,21 @@
   "name": "Stadthalle Rostock",
   "r": 2
  },
+ "stamford bridge": {
+  "at": 1797546630,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/London_Stamford_Bridge.jpg/1280px-London_Stamford_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "London Stamford Bridge.jpg",
+  "f": "London Stamford Bridge.jpg",
+  "home": "Chelsea",
+  "item": "Stamford Bridge",
+  "name": "Stamford Bridge",
+  "r": 2
+ },
  "stockhorn arena": {
   "at": 1796839147,
   "c": {
@@ -4357,6 +4372,21 @@
   "home": null,
   "item": "Telekom Center Athens",
   "name": "Telekom Center Athens",
+  "r": 2
+ },
+ "the city ground": {
+  "at": 1797546630,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Nottingham_the_city_ground_stadium_forest.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Nottingham_the_city_ground_stadium_forest.jpg/1280px-Nottingham_the_city_ground_stadium_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Nottingham the city ground stadium forest.jpg",
+  "f": "Nottingham the city ground stadium forest.jpg",
+  "home": "Nottingham Forest",
+  "item": "City Ground",
+  "name": "The City Ground",
   "r": 2
  },
  "the mkm stadium": {
