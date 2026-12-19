@@ -1,0 +1,26 @@
+name: venue-photos-find
+# On demand only: proposes candidate photos for the venues blanked in venue_photos_manual.json.
+# It writes venue_photos_proposed.json and nothing the app reads — a person still chooses.
+on:
+  workflow_dispatch:
+    inputs:
+      keys:
+        description: Venue keys to look up, space separated. Empty = every key blanked by hand.
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: venue-photos-find
+  cancel-in-progress: false
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/venue_photos_find.py ${{ inputs.keys }}
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add venue_photos_proposed.json
+          git diff --cached --quiet || { git commit -qm "Candidate venue photos"; git pull -q --rebase; git push; }
