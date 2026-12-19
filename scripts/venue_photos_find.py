@@ -14,7 +14,7 @@ So this takes the other road: Commons itself, by category and by file search, an
 the file's own title or categories name the venue. A photo whose only link to the venue is the city is dropped —
 that is exactly the kind of near-miss that put a Valencia sports hall under Andorra's.
 
-  {"<key>": {"name": "<venue as venues.json spells it>",
+  {"<key>": {"name": "<venue as the data spells it>",
              "candidates": [{"f": "<file name>", "p": "<page>", "a": "<author>", "l": "<licence>",
                              "cats": ["<the file's categories>"]}]}}
 """
@@ -118,7 +118,20 @@ def main():
         if t.get("venue"):
             names.setdefault(plain(t["venue"].split(",")[0].strip()), t["venue"].split(",")[0].strip())
 
-    asked = sys.argv[1:] or [k for k, v in manual.items() if v == ""]
+    # Names given on the command line win; they may be venues that are in no file yet (a football ground ESPN
+    # named during a build, say), so they are taken as written and folded into their own key.
+    given = {plain(a): a for a in sys.argv[1:]}
+    if given:
+        names.update(given)
+        asked = list(given)
+    else:
+        # Everything with no picture: the keys blanked by hand, and every venue the data knows that the photo
+        # file has nothing for. venue_photos.py retries those through Wikidata and keeps missing them — the
+        # handball halls and the smaller grounds especially — so Commons is worth a second, different try.
+        photos = load("venue_photos.json", {}).get("photos", {})
+        asked = [k for k, v in manual.items() if v == ""]
+        asked += [k for k in names if k not in photos and k not in manual]
+
     out = {}
     for key in asked:
         name = names.get(key, key)
