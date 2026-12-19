@@ -120,7 +120,9 @@ def main():
 
     # Names given on the command line win; they may be venues that are in no file yet (a football ground ESPN
     # named during a build, say), so they are taken as written and folded into their own key.
-    given = {plain(a): a for a in sys.argv[1:]}
+    # One argument may carry several names separated by ";", so a venue whose name has spaces survives the shell.
+    asked_names = [n.strip() for a in sys.argv[1:] for n in a.split(";") if n.strip()]
+    given = {plain(n): n for n in asked_names}
     if given:
         names.update(given)
         asked = list(given)

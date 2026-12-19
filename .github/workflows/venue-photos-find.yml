@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       keys:
-        description: Venue keys to look up, space separated. Empty = every key blanked by hand.
+        description: Venue names to look up, separated by ";". Empty = every venue with no photo.
         required: false
         default: ""
 permissions:
@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/venue_photos_find.py ${{ inputs.keys }}
+      - run: python3 scripts/venue_photos_find.py "${{ inputs.keys }}"
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
