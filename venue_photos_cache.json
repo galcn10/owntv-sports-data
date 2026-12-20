@@ -628,6 +628,21 @@
   "name": "campo de futbol de vallecas",
   "r": 2
  },
+ "carlos belmonte": {
+  "at": 1797772840,
+  "c": {
+   "a": "Alex83",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Carlos_Belmonte.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Carlos_Belmonte.jpg/1280px-Carlos_Belmonte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Carlos Belmonte.jpg",
+  "f": "Carlos Belmonte.jpg",
+  "home": "Albacete",
+  "item": "Estadio Carlos Belmonte",
+  "name": "Carlos Belmonte",
+  "r": 2
+ },
  "centennial hall": {
   "at": 1796590433,
   "c": {
@@ -838,6 +853,21 @@
   "name": "Daio Wasabi Stayen Stadium",
   "r": 2
  },
+ "de adelaarshorst": {
+  "at": 1797772840,
+  "c": {
+   "a": "Kevster",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Adelaarshorst-uitvak.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Adelaarshorst-uitvak.jpg/1280px-Adelaarshorst-uitvak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Adelaarshorst-uitvak.jpg",
+  "f": "Adelaarshorst-uitvak.jpg",
+  "home": "Go Ahead Eagles",
+  "item": "De Adelaarshorst",
+  "name": "De Adelaarshorst",
+  "r": 2
+ },
  "de grolsch veste": {
   "at": 1797228274,
   "c": {
@@ -851,6 +881,21 @@
   "home": "FC Twente",
   "item": "De Grolsch Veste",
   "name": "De Grolsch Veste",
+  "r": 2
+ },
+ "de kuip": {
+  "at": 1797772840,
+  "c": {
+   "a": "Author and original uploader was ART at nl.wikipedia",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:StadionFeyenoord.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/0/08/StadionFeyenoord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "StadionFeyenoord.jpg",
+  "f": "StadionFeyenoord.jpg",
+  "home": "Feyenoord Rotterdam",
+  "item": "De Kuip",
+  "name": "De Kuip",
   "r": 2
  },
  "dragao arena": {
@@ -1222,6 +1267,21 @@
   "name": "Estádio da Luz",
   "r": 2
  },
+ "estadio da madeira": {
+  "at": 1797772840,
+  "c": {
+   "a": "Mghamburg",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Eng._Rui_Alves_1.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/2/28/Est%C3%A1dio_Eng._Rui_Alves_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Estádio Eng. Rui Alves 1.jpg",
+  "f": "Estádio Eng. Rui Alves 1.jpg",
+  "home": "C.D. Nacional",
+  "item": "Estádio da Madeira",
+  "name": "Estádio da Madeira",
+  "r": 2
+ },
  "estadio de a lomba": {
   "at": 1797446601,
   "c": {
@@ -1274,6 +1334,21 @@
   },
   "cf": "Estado de la Rosaleda (Málaga C.F.).jpg",
   "name": "estadio de la rosaleda",
+  "r": 2
+ },
+ "estadio de sao miguel": {
+  "at": 1797772840,
+  "c": {
+   "a": "Rasibo",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_de_S%C3%A3o_Miguel_(62276).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Est%C3%A1dio_de_S%C3%A3o_Miguel_%2862276%29.jpg/1280px-Est%C3%A1dio_de_S%C3%A3o_Miguel_%2862276%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio de São Miguel (62276).jpg",
+  "f": "Estádio de São Miguel (62276).jpg",
+  "home": "Santa Clara",
+  "item": "Estádio de São Miguel",
+  "name": "Estádio de São Miguel",
   "r": 2
  },
  "estadio de vallecas": {
@@ -1363,6 +1438,21 @@
   "name": "Estadio El Maulí",
   "r": 2
  },
+ "estadio el molinon-enrique castro \"quini\"": {
+  "at": 1797772840,
+  "c": {
+   "a": "HesselinK",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Interior_de_El_Molin%C3%B3n.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Interior_de_El_Molin%C3%B3n.JPG/1280px-Interior_de_El_Molin%C3%B3n.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Interior de El Molinón.JPG",
+  "f": "Interior de El Molinón.JPG",
+  "home": "Sporting Gijón",
+  "item": "El Molinón-Enrique Castro Quini",
+  "name": "Estadio El Molinón-Enrique Castro \"Quini\"",
+  "r": 2
+ },
  "estadio gran canaria": {
   "at": 1797071219,
   "c": {
@@ -1376,6 +1466,36 @@
   "home": "Las Palmas",
   "item": "Gran Canaria Stadium",
   "name": "Estadio Gran Canaria",
+  "r": 2
+ },
+ "estadio heliodoro rodriguez lopez": {
+  "at": 1797772840,
+  "c": {
+   "a": "Edub",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:RodriguezLopez2008.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/RodriguezLopez2008.jpg/1280px-RodriguezLopez2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "RodriguezLopez2008.jpg",
+  "f": "RodriguezLopez2008.jpg",
+  "home": "Tenerife",
+  "item": "Estadio Heliodoro Rodríguez López",
+  "name": "Estadio Heliodoro Rodríguez López",
+  "r": 2
+ },
+ "estadio jose gomes": {
+  "at": 1797772840,
+  "c": {
+   "a": "JP Ribeiro",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Jos%C3%A9_Gomes_(Reboleira).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Est%C3%A1dio_Jos%C3%A9_Gomes_%28Reboleira%29.jpg/1280px-Est%C3%A1dio_Jos%C3%A9_Gomes_%28Reboleira%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio José Gomes (Reboleira).jpg",
+  "f": "Estádio José Gomes (Reboleira).jpg",
+  "home": "Estrela",
+  "item": "Estádio José Gomes",
+  "name": "Estádio José Gomes",
   "r": 2
  },
  "estadio jose zorrilla": {
@@ -1843,6 +1963,21 @@
   "name": "Giuseppe Sinigaglia",
   "r": 2
  },
+ "goffertstadion": {
+  "at": 1797772840,
+  "c": {
+   "a": "Justinrtw5",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Goffertstadion_tijdens_een_wedstrijd.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Goffertstadion_tijdens_een_wedstrijd.jpg/1280px-Goffertstadion_tijdens_een_wedstrijd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Goffertstadion tijdens een wedstrijd.jpg",
+  "f": "Goffertstadion tijdens een wedstrijd.jpg",
+  "home": "NEC Nijmegen",
+  "item": "Stadion de Goffert",
+  "name": "Goffertstadion",
+  "r": 2
+ },
  "gradski stadion banja luka": {
   "at": 1797228274,
   "c": {
@@ -2204,6 +2339,21 @@
   "name": "Koning Willem II Stadion",
   "r": 2
  },
+ "kooi stadium": {
+  "at": 1797772840,
+  "c": {
+   "a": "Stefan Oost at Flickr.com",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Cambuurstadion.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cambuurstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Cambuurstadion.jpg",
+  "f": "Cambuurstadion.jpg",
+  "home": "SC Cambuur",
+  "item": "Cambuur Stadion",
+  "name": "Kooi Stadium",
+  "r": 2
+ },
  "kristianstad arena": {
   "at": 1796590433,
   "c": {
@@ -2399,6 +2549,21 @@
   "home": null,
   "item": "Melbourne Park",
   "name": "Melbourne Park, Melbourne",
+  "r": 2
+ },
+ "mendizorrotza": {
+  "at": 1797772840,
+  "c": {
+   "a": "Miguelazo84",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Alav%C3%A9s2-2Lega2018.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Alav%C3%A9s2-2Lega2018.jpg/1280px-Alav%C3%A9s2-2Lega2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Alavés2-2Lega2018.jpg",
+  "f": "Alavés2-2Lega2018.jpg",
+  "home": "Alavés",
+  "item": "Mendizorrotza Stadium",
+  "name": "Mendizorrotza",
   "r": 2
  },
  "menora mivtachim arena": {
@@ -4249,6 +4414,21 @@
   "name": "Stade Vélodrome",
   "r": 2
  },
+ "stadio artemio franchi": {
+  "at": 1797772840,
+  "c": {
+   "a": "Sailko",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Firenze,_stadio_artemio_franchi,_campo_da_gioco,_10,0.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Firenze%2C_stadio_artemio_franchi%2C_campo_da_gioco%2C_10%2C0.jpg/1280px-Firenze%2C_stadio_artemio_franchi%2C_campo_da_gioco%2C_10%2C0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Firenze, stadio artemio franchi, campo da gioco, 10,0.jpg",
+  "f": "Firenze, stadio artemio franchi, campo da gioco, 10,0.jpg",
+  "home": "Fiorentina",
+  "item": "Stadio Artemio Franchi",
+  "name": "Stadio Artemio Franchi",
+  "r": 2
+ },
  "stadio benito stirpe": {
   "at": 1797354758,
   "c": {
@@ -4292,6 +4472,66 @@
   "home": "Udinese",
   "item": "Stadio Friuli",
   "name": "Stadio Friuli",
+  "r": 2
+ },
+ "stadio luigi ferraris": {
+  "at": 1797772840,
+  "c": {
+   "a": "Stefano Delfrate",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Autumn_Nations_Series_%2722-_Italia_vs_Sudafrica-954_(52519137176).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Autumn_Nations_Series_%2722-_Italia_vs_Sudafrica-954_%2852519137176%29.jpg/1280px-Autumn_Nations_Series_%2722-_Italia_vs_Sudafrica-954_%2852519137176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Autumn Nations Series '22- Italia vs Sudafrica-954 (52519137176).jpg",
+  "f": "Autumn Nations Series '22- Italia vs Sudafrica-954 (52519137176).jpg",
+  "home": "Genoa",
+  "item": "Stadio Luigi Ferraris",
+  "name": "Stadio Luigi Ferraris",
+  "r": 2
+ },
+ "stadio olimpico grande torino": {
+  "at": 1797772840,
+  "c": {
+   "a": "Asgaw",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_di_Torino.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Stadio_Olimpico_di_Torino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Stadio Olimpico di Torino.jpg",
+  "f": "Stadio Olimpico di Torino.jpg",
+  "home": "Torino",
+  "item": "Stadio Olimpico Grande Torino",
+  "name": "Stadio Olimpico Grande Torino",
+  "r": 2
+ },
+ "stadio pier luigi penzo": {
+  "at": 1797772840,
+  "c": {
+   "a": "kallerna",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Pierluigi_Penzo.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Stadio_Pierluigi_Penzo.jpg/1280px-Stadio_Pierluigi_Penzo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Pierluigi Penzo.jpg",
+  "f": "Stadio Pierluigi Penzo.jpg",
+  "home": "Venezia",
+  "item": "Stadio Pierluigi Penzo",
+  "name": "Stadio Pier Luigi Penzo",
+  "r": 2
+ },
+ "stadion an der alten forsterei": {
+  "at": 1797772840,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Berlin_alte_f%C3%B6rsterei.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Berlin_alte_f%C3%B6rsterei.jpg/1280px-Berlin_alte_f%C3%B6rsterei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Berlin alte försterei.jpg",
+  "f": "Berlin alte försterei.jpg",
+  "home": "1. FC Union Berlin",
+  "item": "Stadion An der Alten Försterei",
+  "name": "Stadion An der Alten Försterei",
   "r": 2
  },
  "stadion galgenwaard": {
@@ -4727,6 +4967,21 @@
   "home": "Ararat-Armenia",
   "item": "Football Academy Stadium (Yerevan)",
   "name": "Vazgen Sargsyan Republican Stadium",
+  "r": 2
+ },
+ "veltins arena": {
+  "at": 1797772840,
+  "c": {
+   "a": "Frank Vincentz",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Gelsenkirchen_-_Schalker_Feld_-_AufSchalke_26_ies.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Gelsenkirchen_-_Schalker_Feld_-_AufSchalke_26_ies.jpg/1280px-Gelsenkirchen_-_Schalker_Feld_-_AufSchalke_26_ies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Gelsenkirchen - Schalker Feld - AufSchalke 26 ies.jpg",
+  "f": "Gelsenkirchen - Schalker Feld - AufSchalke 26 ies.jpg",
+  "home": "Schalke 04",
+  "item": "Arena AufSchalke",
+  "name": "Veltins Arena",
   "r": 2
  },
  "veszprem arena": {
