@@ -266,6 +266,18 @@
   "name": "Ankara Arena",
   "r": 2
  },
+ "anoeta": {
+  "at": 1797846371,
+  "c": {
+   "a": "Srchocolat",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Exterior_Reale_Arena.png",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Exterior_Reale_Arena.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Exterior Reale Arena.png",
+  "name": "anoeta",
+  "r": 2
+ },
  "antares": {
   "at": 1797811199,
   "f": null,
@@ -496,6 +508,30 @@
   "name": "Belgrade Arena",
   "r": 2
  },
+ "benito villamarin": {
+  "at": 1797846371,
+  "c": {
+   "a": "Maesi64",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Benito_Villamar%C3%ADn_-_Sevilla_-_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Estadio_Benito_Villamar%C3%ADn_-_Sevilla_-_01.jpg/1280px-Estadio_Benito_Villamar%C3%ADn_-_Sevilla_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Benito Villamarín - Sevilla - 01.jpg",
+  "name": "benito villamarin",
+  "r": 2
+ },
+ "bernabeu": {
+  "at": 1797846371,
+  "c": {
+   "a": "Carlos Delgado",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_-_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Estadio_Santiago_Bernab%C3%A9u_-_01.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Santiago Bernabéu - 01.jpg",
+  "name": "bernabeu",
+  "r": 2
+ },
  "bilbao arena": {
   "at": 1796590433,
   "c": {
@@ -571,6 +607,18 @@
   "name": "Brann Stadium",
   "r": 2
  },
+ "butarque": {
+  "at": 1797846371,
+  "c": {
+   "a": "MisterCrujiente",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Butarque_2009.png",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/0/04/Estadio_Butarque_2009.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Estadio Butarque 2009.png",
+  "name": "butarque",
+  "r": 2
+ },
  "caja magica": {
   "at": 1796590433,
   "c": {
@@ -601,6 +649,18 @@
   "name": "Camp Municipal de Futbol Nou Sardenya",
   "r": 2
  },
+ "camp nou": {
+  "at": 1797846371,
+  "c": {
+   "a": "Oh-Barcelona.com from Barcelona, Spain",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Camp_Nou_aerial_%28cropped%29.jpg/1280px-Camp_Nou_aerial_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Camp Nou aerial (cropped).jpg",
+  "name": "camp nou",
+  "r": 2
+ },
  "camp nou municipal": {
   "at": 1797446601,
   "c": {
@@ -626,6 +686,18 @@
   },
   "cf": "Estadio Teresa Rivero (Madrid) 01.jpg",
   "name": "campo de futbol de vallecas",
+  "r": 2
+ },
+ "campo de mestalla": {
+  "at": 1797846371,
+  "c": {
+   "a": "Anidae",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg/1280px-Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Panorama del Mestalla antes del partido Valencia-Barcelona LaLiga 2023-2024.jpg",
+  "name": "campo de mestalla",
   "r": 2
  },
  "carlos belmonte": {
@@ -733,6 +805,18 @@
   "name": "Ciutat Esportiva Joan Gamper, Barcelona",
   "r": 2
  },
+ "civitas metropolitano": {
+  "at": 1797846371,
+  "c": {
+   "a": "Zarateman",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Madrid_-_Estadio_Wanda_Metropolitano_07.jpg/1280px-Madrid_-_Estadio_Wanda_Metropolitano_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Madrid - Estadio Wanda Metropolitano 07.jpg",
+  "name": "civitas metropolitano",
+  "r": 2
+ },
  "coca-cola arena": {
   "at": 1796590433,
   "c": {
@@ -746,6 +830,30 @@
   "home": null,
   "item": "Coca-Cola Arena",
   "name": "Coca-Cola Arena, Dubai",
+  "r": 2
+ },
+ "coliseum": {
+  "at": 1797846371,
+  "c": {
+   "a": "Vincenzo.togni",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:The_Coliseum_Alfonso_P%C3%A9rez_in_2018.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/The_Coliseum_Alfonso_P%C3%A9rez_in_2018.jpg/1280px-The_Coliseum_Alfonso_P%C3%A9rez_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "The Coliseum Alfonso Pérez in 2018.jpg",
+  "name": "coliseum",
+  "r": 2
+ },
+ "coliseum alfonso perez": {
+  "at": 1797846371,
+  "c": {
+   "a": "Vincenzo.togni",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:The_Coliseum_Alfonso_P%C3%A9rez_in_2018.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/The_Coliseum_Alfonso_P%C3%A9rez_in_2018.jpg/1280px-The_Coliseum_Alfonso_P%C3%A9rez_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "The Coliseum Alfonso Pérez in 2018.jpg",
+  "name": "coliseum alfonso perez",
   "r": 2
  },
  "coliseum burgos": {
@@ -928,6 +1036,18 @@
   "name": "Ekinox, Bourg-en-Bresse",
   "r": 2
  },
+ "el madrigal": {
+  "at": 1797846371,
+  "c": {
+   "a": "Emilio Leiras",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:El_Madrigal_Stadium_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/El_Madrigal_Stadium_01.jpg/1280px-El_Madrigal_Stadium_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "El Madrigal Stadium 01.jpg",
+  "name": "el madrigal",
+  "r": 2
+ },
  "el sadar": {
   "at": 1797408263,
   "c": {
@@ -1018,6 +1138,18 @@
   "name": "Ennio Tardini",
   "r": 2
  },
+ "estadi camp nou": {
+  "at": 1797846371,
+  "c": {
+   "a": "Oh-Barcelona.com from Barcelona, Spain",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Camp_Nou_aerial_%28cropped%29.jpg/1280px-Camp_Nou_aerial_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Camp Nou aerial (cropped).jpg",
+  "name": "estadi camp nou",
+  "r": 2
+ },
  "estadi ciutat de valencia": {
   "at": 1797071219,
   "c": {
@@ -1033,6 +1165,18 @@
   "name": "Estadi Ciutat de València",
   "r": 2
  },
+ "estadi de la ceramica": {
+  "at": 1797846371,
+  "c": {
+   "a": "Emilio Leiras",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:El_Madrigal_Stadium_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/El_Madrigal_Stadium_01.jpg/1280px-El_Madrigal_Stadium_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "El Madrigal Stadium 01.jpg",
+  "name": "estadi de la ceramica",
+  "r": 2
+ },
  "estadi de la faf d'encamp": {
   "at": 1796839147,
   "c": {
@@ -1046,6 +1190,30 @@
   "home": "FC Andorra",
   "item": "Estadi Nacional",
   "name": "Estadi de la FAF d'Encamp",
+  "r": 2
+ },
+ "estadi de mestalla": {
+  "at": 1797846371,
+  "c": {
+   "a": "Anidae",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg/1280px-Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Panorama del Mestalla antes del partido Valencia-Barcelona LaLiga 2023-2024.jpg",
+  "name": "estadi de mestalla",
+  "r": 2
+ },
+ "estadi de son moix": {
+  "at": 1797846371,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg/1280px-Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Spain mallorca palma stadium Estadi de Son Moix.jpg",
+  "name": "estadi de son moix",
   "r": 2
  },
  "estadi mallorca son moix": {
@@ -1135,6 +1303,18 @@
   "name": "Estadio Alfonso Murube",
   "r": 2
  },
+ "estadio anoeta": {
+  "at": 1797846371,
+  "c": {
+   "a": "Srchocolat",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Exterior_Reale_Arena.png",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Exterior_Reale_Arena.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Exterior Reale Arena.png",
+  "name": "estadio anoeta",
+  "r": 2
+ },
  "estadio antonio coimbra da mota": {
   "at": 1797071219,
   "c": {
@@ -1148,6 +1328,30 @@
   "home": "Estoril",
   "item": "Estádio António Coimbra da Mota",
   "name": "Estádio António Coimbra da Mota",
+  "r": 2
+ },
+ "estadio benito villamarin": {
+  "at": 1797846371,
+  "c": {
+   "a": "Maesi64",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Benito_Villamar%C3%ADn_-_Sevilla_-_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Estadio_Benito_Villamar%C3%ADn_-_Sevilla_-_01.jpg/1280px-Estadio_Benito_Villamar%C3%ADn_-_Sevilla_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Benito Villamarín - Sevilla - 01.jpg",
+  "name": "estadio benito villamarin",
+  "r": 2
+ },
+ "estadio butarque": {
+  "at": 1797846371,
+  "c": {
+   "a": "MisterCrujiente",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Butarque_2009.png",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/0/04/Estadio_Butarque_2009.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Estadio Butarque 2009.png",
+  "name": "estadio butarque",
   "r": 2
  },
  "estadio carlos tartiere": {
@@ -1207,6 +1411,18 @@
   "name": "estadio ciudad de malaga",
   "r": 2
  },
+ "estadio civitas metropolitano": {
+  "at": 1797846371,
+  "c": {
+   "a": "Zarateman",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Madrid_-_Estadio_Wanda_Metropolitano_07.jpg/1280px-Madrid_-_Estadio_Wanda_Metropolitano_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Madrid - Estadio Wanda Metropolitano 07.jpg",
+  "name": "estadio civitas metropolitano",
+  "r": 2
+ },
  "estadio coliseum": {
   "at": 1796839147,
   "c": {
@@ -1220,6 +1436,18 @@
   "home": "Getafe",
   "item": "Estadio Coliseum",
   "name": "Estadio Coliseum",
+  "r": 2
+ },
+ "estadio coliseum alfonso perez": {
+  "at": 1797846371,
+  "c": {
+   "a": "Vincenzo.togni",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:The_Coliseum_Alfonso_P%C3%A9rez_in_2018.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/The_Coliseum_Alfonso_P%C3%A9rez_in_2018.jpg/1280px-The_Coliseum_Alfonso_P%C3%A9rez_in_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "The Coliseum Alfonso Pérez in 2018.jpg",
+  "name": "estadio coliseum alfonso perez",
   "r": 2
  },
  "estadio comendador joaquim de almeida freitas": {
@@ -1309,15 +1537,27 @@
   "name": "estadio de balaidos",
   "r": 2
  },
+ "estadio de gran canaria": {
+  "at": 1797846371,
+  "c": {
+   "a": "Merelun",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Gran_Canaria.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Estadio_Gran_Canaria.jpg/1280px-Estadio_Gran_Canaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Gran Canaria.jpg",
+  "name": "estadio de gran canaria",
+  "r": 2
+ },
  "estadio de la ceramica": {
   "at": 1797071219,
   "c": {
-   "a": "Oldelpaso",
-   "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:City_v_Villarreal.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/City_v_Villarreal.jpg/1280px-City_v_Villarreal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Emilio Leiras",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:El_Madrigal_Stadium_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/El_Madrigal_Stadium_01.jpg/1280px-El_Madrigal_Stadium_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "City v Villarreal.jpg",
+  "cf": "El Madrigal Stadium 01.jpg",
   "f": "City v Villarreal.jpg",
   "home": "Villarreal",
   "item": "Estadio de la Cerámica",
@@ -1334,6 +1574,30 @@
   },
   "cf": "Estado de la Rosaleda (Málaga C.F.).jpg",
   "name": "estadio de la rosaleda",
+  "r": 2
+ },
+ "estadio de mendizorroza": {
+  "at": 1797846371,
+  "c": {
+   "a": "Zarateman",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Estadio_de_Mendizorroza_03.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vitoria_-_Estadio_de_Mendizorroza_03.jpg/1280px-Vitoria_-_Estadio_de_Mendizorroza_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Vitoria - Estadio de Mendizorroza 03.jpg",
+  "name": "estadio de mendizorroza",
+  "r": 2
+ },
+ "estadio de mestalla": {
+  "at": 1797846371,
+  "c": {
+   "a": "Anidae",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg/1280px-Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Panorama del Mestalla antes del partido Valencia-Barcelona LaLiga 2023-2024.jpg",
+  "name": "estadio de mestalla",
   "r": 2
  },
  "estadio de sao miguel": {
@@ -1423,6 +1687,33 @@
   "name": "Estádio do Marítimo",
   "r": 2
  },
+ "estadio do rio ave": {
+  "at": 1797846371,
+  "c": {
+   "a": "Dodoedo",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stitched_003.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Stitched_003.jpg/1280px-Stitched_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stitched 003.jpg",
+  "f": "Stitched 003.jpg",
+  "home": "Rio Ave",
+  "item": "Estádio Nilton Santos",
+  "name": "Estádio do Rio Ave",
+  "r": 2
+ },
+ "estadio el madrigal": {
+  "at": 1797846371,
+  "c": {
+   "a": "Emilio Leiras",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:El_Madrigal_Stadium_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/El_Madrigal_Stadium_01.jpg/1280px-El_Madrigal_Stadium_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "El Madrigal Stadium 01.jpg",
+  "name": "estadio el madrigal",
+  "r": 2
+ },
  "estadio el mauli": {
   "at": 1796839147,
   "c": {
@@ -1453,15 +1744,27 @@
   "name": "Estadio El Molinón-Enrique Castro \"Quini\"",
   "r": 2
  },
+ "estadio el sadar": {
+  "at": 1797846371,
+  "c": {
+   "a": "Visma17",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_El_Sadar.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Estadio_El_Sadar.jpg/1280px-Estadio_El_Sadar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio El Sadar.jpg",
+  "name": "estadio el sadar",
+  "r": 2
+ },
  "estadio gran canaria": {
   "at": 1797071219,
   "c": {
-   "a": "Beta15",
+   "a": "Merelun",
    "l": "CC BY-SA 4.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Estadio_de_Gran_Canaria_7-1-2017.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Estadio_de_Gran_Canaria_7-1-2017.jpg/1280px-Estadio_de_Gran_Canaria_7-1-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Gran_Canaria.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Estadio_Gran_Canaria.jpg/1280px-Estadio_Gran_Canaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Estadio de Gran Canaria 7-1-2017.jpg",
+  "cf": "Estadio Gran Canaria.jpg",
   "f": "Estadio de Gran Canaria 7-1-2017.jpg",
   "home": "Las Palmas",
   "item": "Gran Canaria Stadium",
@@ -1552,19 +1855,70 @@
   "name": "estadio la rosaleda malaga",
   "r": 2
  },
+ "estadio manuel martinez valero": {
+  "at": 1797846371,
+  "c": {
+   "a": "Magicloren",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg/1280px-Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Panorámica del estadio Martínez Valero.jpg",
+  "name": "estadio manuel martinez valero",
+  "r": 2
+ },
  "estadio martinez valero": {
   "at": 1796897101,
   "c": {
-   "a": "Wikimedia Commons",
-   "l": "GPL",
-   "p": "https://commons.wikimedia.org/wiki/File:Elche-Xerez.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Elche-Xerez.jpg/1280px-Elche-Xerez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Magicloren",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg/1280px-Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Elche-Xerez.jpg",
+  "cf": "Panorámica del estadio Martínez Valero.jpg",
   "f": "Elche-Xerez.jpg",
   "home": "Elche",
   "item": "Estadio Manuel Martínez Valero",
   "name": "Estadio Martínez Valero",
+  "r": 2
+ },
+ "estadio mendizorroza": {
+  "at": 1797846371,
+  "c": {
+   "a": "Zarateman",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Estadio_de_Mendizorroza_03.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vitoria_-_Estadio_de_Mendizorroza_03.jpg/1280px-Vitoria_-_Estadio_de_Mendizorroza_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Vitoria - Estadio de Mendizorroza 03.jpg",
+  "name": "estadio mendizorroza",
+  "r": 2
+ },
+ "estadio metropolitano": {
+  "at": 1797846371,
+  "c": {
+   "a": "Zarateman",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Madrid_-_Estadio_Wanda_Metropolitano_07.jpg/1280px-Madrid_-_Estadio_Wanda_Metropolitano_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Madrid - Estadio Wanda Metropolitano 07.jpg",
+  "name": "estadio metropolitano",
+  "r": 2
+ },
+ "estadio municipal 22 de junho": {
+  "at": 1797846371,
+  "c": {
+   "a": "Bohemio09",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Blick_von_der_Gegentrib%C3%BCne_-_Est%C3%A1dio_Municipal_22_de_Junho.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Blick_von_der_Gegentrib%C3%BCne_-_Est%C3%A1dio_Municipal_22_de_Junho.jpg/1280px-Blick_von_der_Gegentrib%C3%BCne_-_Est%C3%A1dio_Municipal_22_de_Junho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Blick von der Gegentribüne - Estádio Municipal 22 de Junho.jpg",
+  "f": "Blick von der Gegentribüne - Estádio Municipal 22 de Junho.jpg",
+  "home": "FC Famalicao",
+  "item": "Estádio Municipal 22 de Junho",
+  "name": "Estádio Municipal 22 de Junho",
   "r": 2
  },
  "estadio municipal de anduva": {
@@ -1580,6 +1934,18 @@
   "home": "Mirandés",
   "item": "Estadio Municipal de Anduva",
   "name": "Estadio Municipal de Anduva",
+  "r": 2
+ },
+ "estadio municipal de anoeta": {
+  "at": 1797846371,
+  "c": {
+   "a": "Srchocolat",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Exterior_Reale_Arena.png",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Exterior_Reale_Arena.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Exterior Reale Arena.png",
+  "name": "estadio municipal de anoeta",
   "r": 2
  },
  "estadio municipal de arouca": {
@@ -1681,6 +2047,18 @@
   "name": "Estádio Municipal de Rio Maior",
   "r": 2
  },
+ "estadio municipal el sadar": {
+  "at": 1797846371,
+  "c": {
+   "a": "Visma17",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_El_Sadar.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Estadio_El_Sadar.jpg/1280px-Estadio_El_Sadar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio El Sadar.jpg",
+  "name": "estadio municipal el sadar",
+  "r": 2
+ },
  "estadio municipal la rosaleda": {
   "at": 1797000186,
   "c": {
@@ -1723,6 +2101,30 @@
   "name": "Estadio Municipal Nuevo Pepico Amat",
   "r": 2
  },
+ "estadio ramon sanchez pizjuan": {
+  "at": 1797846371,
+  "c": {
+   "a": "CarlosVdeHabsburgo",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Ram%C3%B3n_S%C3%A1nchez-Pizju%C3%A1n_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Estadio_Ram%C3%B3n_S%C3%A1nchez-Pizju%C3%A1n_01.jpg/1280px-Estadio_Ram%C3%B3n_S%C3%A1nchez-Pizju%C3%A1n_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Ramón Sánchez-Pizjuán 01.jpg",
+  "name": "estadio ramon sanchez pizjuan",
+  "r": 2
+ },
+ "estadio riyadh air metropolitano": {
+  "at": 1797846371,
+  "c": {
+   "a": "Zarateman",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Madrid_-_Estadio_Wanda_Metropolitano_07.jpg/1280px-Madrid_-_Estadio_Wanda_Metropolitano_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Madrid - Estadio Wanda Metropolitano 07.jpg",
+  "name": "estadio riyadh air metropolitano",
+  "r": 2
+ },
  "estadio ruta de la plata": {
   "at": 1796839147,
   "c": {
@@ -1736,6 +2138,42 @@
   "home": "Zamora CF",
   "item": "Estadio Ruta de la Plata",
   "name": "Estadio Ruta de la Plata",
+  "r": 2
+ },
+ "estadio san mames": {
+  "at": 1797846371,
+  "c": {
+   "a": "Basotxerri",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Bilbao_-_San_Mam%C3%A9s_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bilbao_-_San_Mam%C3%A9s_01.jpg/1280px-Bilbao_-_San_Mam%C3%A9s_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Bilbao - San Mamés 01.jpg",
+  "name": "estadio san mames",
+  "r": 2
+ },
+ "estadio santiago bernabeu": {
+  "at": 1797846371,
+  "c": {
+   "a": "Carlos Delgado",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_-_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Estadio_Santiago_Bernab%C3%A9u_-_01.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Santiago Bernabéu - 01.jpg",
+  "name": "estadio santiago bernabeu",
+  "r": 2
+ },
+ "estadio son moix": {
+  "at": 1797846371,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg/1280px-Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Spain mallorca palma stadium Estadi de Son Moix.jpg",
+  "name": "estadio son moix",
   "r": 2
  },
  "etihad stadium": {
@@ -2006,6 +2444,18 @@
   "home": null,
   "item": "Gråkjær Arena",
   "name": "Gråkjær Arena, Holstebro Municipality",
+  "r": 2
+ },
+ "gran canaria": {
+  "at": 1797846371,
+  "c": {
+   "a": "Merelun",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Gran_Canaria.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Estadio_Gran_Canaria.jpg/1280px-Estadio_Gran_Canaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Gran Canaria.jpg",
+  "name": "gran canaria",
   "r": 2
  },
  "gran canaria arena": {
@@ -2369,6 +2819,18 @@
   "name": "Kristianstad Arena",
   "r": 2
  },
+ "la ceramica": {
+  "at": 1797846371,
+  "c": {
+   "a": "Emilio Leiras",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:El_Madrigal_Stadium_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/El_Madrigal_Stadium_01.jpg/1280px-El_Madrigal_Stadium_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "El Madrigal Stadium 01.jpg",
+  "name": "la ceramica",
+  "r": 2
+ },
  "la rosaleda": {
   "at": 1797000186,
   "c": {
@@ -2476,6 +2938,18 @@
   "name": "MAC³PARK Stadion",
   "r": 2
  },
+ "manuel martinez valero": {
+  "at": 1797846371,
+  "c": {
+   "a": "Magicloren",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg/1280px-Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Panorámica del estadio Martínez Valero.jpg",
+  "name": "manuel martinez valero",
+  "r": 2
+ },
  "mapei stadium": {
   "at": 1797683596,
   "c": {
@@ -2504,6 +2978,18 @@
   "home": null,
   "item": "Marina Bay Street Circuit",
   "name": "Marina Bay Street Circuit",
+  "r": 2
+ },
+ "martinez valero": {
+  "at": 1797846371,
+  "c": {
+   "a": "Magicloren",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg/1280px-Panor%C3%A1mica_del_estadio_Mart%C3%ADnez_Valero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Panorámica del estadio Martínez Valero.jpg",
+  "name": "martinez valero",
   "r": 2
  },
  "max-schmeling-halle": {
@@ -2566,6 +3052,18 @@
   "name": "Mendizorrotza",
   "r": 2
  },
+ "mendizorroza": {
+  "at": 1797846371,
+  "c": {
+   "a": "Zarateman",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Estadio_de_Mendizorroza_03.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vitoria_-_Estadio_de_Mendizorroza_03.jpg/1280px-Vitoria_-_Estadio_de_Mendizorroza_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Vitoria - Estadio de Mendizorroza 03.jpg",
+  "name": "mendizorroza",
+  "r": 2
+ },
  "menora mivtachim arena": {
   "at": 1796590433,
   "c": {
@@ -2581,6 +3079,18 @@
   "name": "Menora Mivtachim Arena, Tel Aviv",
   "r": 2
  },
+ "mestalla": {
+  "at": 1797846371,
+  "c": {
+   "a": "Anidae",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg/1280px-Panorama_del_Mestalla_antes_del_partido_Valencia-Barcelona_LaLiga_2023-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Panorama del Mestalla antes del partido Valencia-Barcelona LaLiga 2023-2024.jpg",
+  "name": "mestalla",
+  "r": 2
+ },
  "mestalla stadium": {
   "at": 1797408263,
   "c": {
@@ -2594,6 +3104,18 @@
   "home": "Valencia",
   "item": "Mestalla Stadium",
   "name": "Mestalla Stadium",
+  "r": 2
+ },
+ "metropolitano": {
+  "at": 1797846371,
+  "c": {
+   "a": "Zarateman",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Madrid_-_Estadio_Wanda_Metropolitano_07.jpg/1280px-Madrid_-_Estadio_Wanda_Metropolitano_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Madrid - Estadio Wanda Metropolitano 07.jpg",
+  "name": "metropolitano",
   "r": 2
  },
  "mewa arena": {
@@ -2829,6 +3351,18 @@
   "name": "New Balance Arena",
   "r": 2
  },
+ "nou camp": {
+  "at": 1797846371,
+  "c": {
+   "a": "Oh-Barcelona.com from Barcelona, Spain",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Camp_Nou_aerial_%28cropped%29.jpg/1280px-Camp_Nou_aerial_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Camp Nou aerial (cropped).jpg",
+  "name": "nou camp",
+  "r": 2
+ },
  "nou estadi castalia": {
   "at": 1796839147,
   "c": {
@@ -2887,6 +3421,18 @@
   "home": "Cádiz",
   "item": "Estadio Nuevo Mirandilla",
   "name": "Nuevo Mirandilla",
+  "r": 2
+ },
+ "nuevo san mames": {
+  "at": 1797846371,
+  "c": {
+   "a": "Basotxerri",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Bilbao_-_San_Mam%C3%A9s_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bilbao_-_San_Mam%C3%A9s_01.jpg/1280px-Bilbao_-_San_Mam%C3%A9s_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Bilbao - San Mamés 01.jpg",
+  "name": "nuevo san mames",
   "r": 2
  },
  "olimpico": {
@@ -3820,6 +4366,18 @@
   "name": "Rajko Mitic Stadium",
   "r": 2
  },
+ "ramon sanchez pizjuan": {
+  "at": 1797846371,
+  "c": {
+   "a": "CarlosVdeHabsburgo",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Ram%C3%B3n_S%C3%A1nchez-Pizju%C3%A1n_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Estadio_Ram%C3%B3n_S%C3%A1nchez-Pizju%C3%A1n_01.jpg/1280px-Estadio_Ram%C3%B3n_S%C3%A1nchez-Pizju%C3%A1n_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Ramón Sánchez-Pizjuán 01.jpg",
+  "name": "ramon sanchez pizjuan",
+  "r": 2
+ },
  "ramon sanchez pizjuan stadium": {
   "at": 1797408263,
   "c": {
@@ -3883,12 +4441,12 @@
  "reale arena": {
   "at": 1796839147,
   "c": {
-   "a": "Bhgh543bgf",
-   "l": "CC BY-SA 4.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Anoeta_00,_Donostia,_Gipuzkoa,_Euskal_Herria.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Anoeta_00%2C_Donostia%2C_Gipuzkoa%2C_Euskal_Herria.jpg/1280px-Anoeta_00%2C_Donostia%2C_Gipuzkoa%2C_Euskal_Herria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Srchocolat",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Exterior_Reale_Arena.png",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Exterior_Reale_Arena.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
-  "cf": "Anoeta 00, Donostia, Gipuzkoa, Euskal Herria.jpg",
+  "cf": "Exterior Reale Arena.png",
   "f": "Anoeta 00, Donostia, Gipuzkoa, Euskal Herria.jpg",
   "home": "Real Sociedad",
   "item": "Anoeta Stadium",
@@ -3973,12 +4531,12 @@
  "riyadh air metropolitano": {
   "at": 1797177621,
   "c": {
-   "a": "Fernandopascullo",
-   "l": "CC BY-SA 4.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Wanda-Metropolitano.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Wanda-Metropolitano.jpg/1280px-Wanda-Metropolitano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Zarateman",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Madrid_-_Estadio_Wanda_Metropolitano_07.jpg/1280px-Madrid_-_Estadio_Wanda_Metropolitano_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Wanda-Metropolitano.jpg",
+  "cf": "Madrid - Estadio Wanda Metropolitano 07.jpg",
   "f": "Wanda-Metropolitano.jpg",
   "home": "Atlético Madrid",
   "item": "Metropolitano Stadium",
@@ -4038,6 +4596,42 @@
   "name": "S. Darius and S. Gireno Stadium",
   "r": 2
  },
+ "sadar": {
+  "at": 1797846371,
+  "c": {
+   "a": "Visma17",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_El_Sadar.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Estadio_El_Sadar.jpg/1280px-Estadio_El_Sadar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio El Sadar.jpg",
+  "name": "sadar",
+  "r": 2
+ },
+ "san mames": {
+  "at": 1797846371,
+  "c": {
+   "a": "Basotxerri",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Bilbao_-_San_Mam%C3%A9s_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bilbao_-_San_Mam%C3%A9s_01.jpg/1280px-Bilbao_-_San_Mam%C3%A9s_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Bilbao - San Mamés 01.jpg",
+  "name": "San Mamés",
+  "r": 2
+ },
+ "san mames barria": {
+  "at": 1797846371,
+  "c": {
+   "a": "Basotxerri",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Bilbao_-_San_Mam%C3%A9s_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bilbao_-_San_Mam%C3%A9s_01.jpg/1280px-Bilbao_-_San_Mam%C3%A9s_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Bilbao - San Mamés 01.jpg",
+  "name": "san mames barria",
+  "r": 2
+ },
  "san siro": {
   "at": 1796839147,
   "c": {
@@ -4053,15 +4647,27 @@
   "name": "San Siro",
   "r": 2
  },
+ "sanchez pizjuan": {
+  "at": 1797846371,
+  "c": {
+   "a": "CarlosVdeHabsburgo",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Ram%C3%B3n_S%C3%A1nchez-Pizju%C3%A1n_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Estadio_Ram%C3%B3n_S%C3%A1nchez-Pizju%C3%A1n_01.jpg/1280px-Estadio_Ram%C3%B3n_S%C3%A1nchez-Pizju%C3%A1n_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Ramón Sánchez-Pizjuán 01.jpg",
+  "name": "sanchez pizjuan",
+  "r": 2
+ },
  "santiago bernabeu": {
   "at": 1797177621,
   "c": {
-   "a": "Zoser",
-   "l": "CC BY 4.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Carlos Delgado",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Santiago_Bernab%C3%A9u_-_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Estadio_Santiago_Bernab%C3%A9u_-_01.jpg/1280px-Estadio_Santiago_Bernab%C3%A9u_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Estadio Santiago Bernabéu Madrid.jpg",
+  "cf": "Estadio Santiago Bernabéu - 01.jpg",
   "f": "Estadio Santiago Bernabéu Madrid.jpg",
   "home": "Real Madrid",
   "item": "Bernabéu",
@@ -4209,6 +4815,18 @@
   "home": null,
   "item": "Sobeys Stadium",
   "name": "Sobeys Stadium, Toronto",
+  "r": 2
+ },
+ "son moix": {
+  "at": 1797846371,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg/1280px-Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Spain mallorca palma stadium Estadi de Son Moix.jpg",
+  "name": "son moix",
   "r": 2
  },
  "sport pavillion granollers": {
@@ -5014,6 +5632,18 @@
   "name": "Via Del Mare",
   "r": 2
  },
+ "villamarin": {
+  "at": 1797846371,
+  "c": {
+   "a": "Maesi64",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_Benito_Villamar%C3%ADn_-_Sevilla_-_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Estadio_Benito_Villamar%C3%ADn_-_Sevilla_-_01.jpg/1280px-Estadio_Benito_Villamar%C3%ADn_-_Sevilla_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio Benito Villamarín - Sevilla - 01.jpg",
+  "name": "villamarin",
+  "r": 2
+ },
  "virtus arena": {
   "at": 1796590433,
   "c": {
@@ -5027,6 +5657,18 @@
   "home": null,
   "item": "Virtus Arena",
   "name": "Virtus Arena, Bologna",
+  "r": 2
+ },
+ "visit mallorca estadi": {
+  "at": 1797846371,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg/1280px-Spain_mallorca_palma_stadium_Estadi_de_Son_Moix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Spain mallorca palma stadium Estadi de Son Moix.jpg",
+  "name": "visit mallorca estadi",
   "r": 2
  },
  "vitality stadium": {
@@ -5057,6 +5699,18 @@
   "home": "Hamburg SV",
   "item": "Volksparkstadion",
   "name": "Volksparkstadion",
+  "r": 2
+ },
+ "wanda metropolitano": {
+  "at": 1797846371,
+  "c": {
+   "a": "Zarateman",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Madrid_-_Estadio_Wanda_Metropolitano_07.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Madrid_-_Estadio_Wanda_Metropolitano_07.jpg/1280px-Madrid_-_Estadio_Wanda_Metropolitano_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Madrid - Estadio Wanda Metropolitano 07.jpg",
+  "name": "wanda metropolitano",
   "r": 2
  },
  "weserstadion": {
