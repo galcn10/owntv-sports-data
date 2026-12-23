@@ -2556,6 +2556,21 @@
   "name": "Hard Rock Stadium, Miami Gardens",
   "r": 2
  },
+ "hill dickinson stadium": {
+  "at": 1798008209,
+  "c": {
+   "a": "Everton FC",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Hilldickinsonstadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hilldickinsonstadium.jpg/1280px-Hilldickinsonstadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Hilldickinsonstadium.jpg",
+  "f": "Hilldickinsonstadium.jpg",
+  "home": "Everton",
+  "item": "Hill Dickinson Stadium",
+  "name": "Hill Dickinson Stadium",
+  "r": 2
+ },
  "hliðarendi": {
   "at": 1796590433,
   "c": {
@@ -4882,6 +4897,21 @@
   "name": "Spotify Camp Nou",
   "r": 2
  },
+ "st. james' park": {
+  "at": 1798008209,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Newcastle_st-james-park_stadium.jpg/1280px-Newcastle_st-james-park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Newcastle st-james-park stadium.jpg",
+  "f": "Newcastle st-james-park stadium.jpg",
+  "home": "Newcastle United",
+  "item": "St James’ Park",
+  "name": "St. James' Park",
+  "r": 2
+ },
  "stade bollaert-delelis": {
   "at": 1796839147,
   "c": {
@@ -4910,6 +4940,21 @@
   "home": "AJ Auxerre",
   "item": "Stade de l'Abbé-Deschamps",
   "name": "Stade de l'Abbé-Deschamps",
+  "r": 2
+ },
+ "stade de l'aube": {
+  "at": 1798008209,
+  "c": {
+   "a": "TaraO",
+   "l": "CC BY 2.5",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_de_l%27Aube.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Stade_de_l%27Aube.jpg/1280px-Stade_de_l%27Aube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade de l'Aube.jpg",
+  "f": "Stade de l'Aube.jpg",
+  "home": "Troyes",
+  "item": "Stade de l'Aube",
+  "name": "Stade de l'Aube",
   "r": 2
  },
  "stade des flandres": {
@@ -5272,6 +5317,21 @@
   "name": "Stadionul Ion Oblemenco",
   "r": 2
  },
+ "stadium municipal de toulouse": {
+  "at": 1798008209,
+  "c": {
+   "a": "Luc-Éric Manneville Lucio fr",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:StadiumToulouse3.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/StadiumToulouse3.JPG/1280px-StadiumToulouse3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "StadiumToulouse3.JPG",
+  "f": "StadiumToulouse3.JPG",
+  "home": "Toulouse",
+  "item": "Stadium Municipal",
+  "name": "Stadium Municipal de Toulouse",
+  "r": 2
+ },
  "stadium of light": {
   "at": 1797177621,
   "c": {
@@ -5497,6 +5557,21 @@
   "name": "Tofaş Nilüfer Spor Salonu, Bursa",
   "r": 2
  },
+ "tottenham hotspur stadium": {
+  "at": 1798008209,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:London_Tottenham_Hotspur_Stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/1280px-London_Tottenham_Hotspur_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "London Tottenham Hotspur Stadium.jpg",
+  "f": "London Tottenham Hotspur Stadium.jpg",
+  "home": "Tottenham Hotspur",
+  "item": "Tottenham Hotspur Stadium",
+  "name": "Tottenham Hotspur Stadium",
+  "r": 2
+ },
  "tynecastle park": {
   "at": 1796839147,
   "c": {
@@ -5645,6 +5720,21 @@
   "home": "Lecce",
   "item": "Stadio Via del Mare",
   "name": "Via Del Mare",
+  "r": 2
+ },
+ "villa park": {
+  "at": 1798008209,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Birmingham_aston_villa_park_stadium.jpg/1280px-Birmingham_aston_villa_park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Birmingham aston villa park stadium.jpg",
+  "f": "Birmingham aston villa park stadium.jpg",
+  "home": "Aston Villa",
+  "item": "Villa Park",
+  "name": "Villa Park",
   "r": 2
  },
  "villamarin": {
