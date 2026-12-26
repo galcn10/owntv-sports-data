@@ -26,19 +26,43 @@
   "name": "abanca balaidos",
   "r": 2
  },
+ "abe lenstra": {
+  "at": 1798288146,
+  "c": {
+   "a": "KSKB1935",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Abe_Lenstrastadion_SC_Heerenveen.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Abe_Lenstrastadion_SC_Heerenveen.jpg/1280px-Abe_Lenstrastadion_SC_Heerenveen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Abe Lenstrastadion SC Heerenveen.jpg",
+  "name": "abe lenstra",
+  "r": 2
+ },
  "abe lenstra stadion": {
   "at": 1796839147,
   "c": {
-   "a": "Udo Ockema",
-   "l": "CC BY 2.5",
-   "p": "https://commons.wikimedia.org/wiki/File:Abe_Lenstra_Stadion_08c.JPG",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Abe_Lenstra_Stadion_08c.JPG/1280px-Abe_Lenstra_Stadion_08c.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "KSKB1935",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Abe_Lenstrastadion_SC_Heerenveen.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Abe_Lenstrastadion_SC_Heerenveen.jpg/1280px-Abe_Lenstrastadion_SC_Heerenveen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Abe Lenstra Stadion 08c.JPG",
+  "cf": "Abe Lenstrastadion SC Heerenveen.jpg",
   "f": "Abe Lenstra Stadion 08c.JPG",
   "home": "Heerenveen",
   "item": "Abe Lenstra Stadion",
   "name": "Abe Lenstra Stadion",
+  "r": 2
+ },
+ "abe lenstrastadion": {
+  "at": 1798288146,
+  "c": {
+   "a": "KSKB1935",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Abe_Lenstrastadion_SC_Heerenveen.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Abe_Lenstrastadion_SC_Heerenveen.jpg/1280px-Abe_Lenstrastadion_SC_Heerenveen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Abe Lenstrastadion SC Heerenveen.jpg",
+  "name": "abe lenstrastadion",
   "r": 2
  },
  "adidas arena": {
@@ -69,6 +93,18 @@
   "home": "AZ Alkmaar",
   "item": "AFAS Stadion",
   "name": "AFAS Stadion",
+  "r": 2
+ },
+ "afonso henriques": {
+  "at": 1798288146,
+  "c": {
+   "a": "Tm",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG/1280px-Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Exteriores do Estádio D. Afonso Henriques 15.JPG",
+  "name": "afonso henriques",
   "r": 2
  },
  "ail arena": {
@@ -134,12 +170,12 @@
  "allianz arena": {
   "at": 1797354758,
   "c": {
-   "a": "Maximilian Dörrbecker (Chumwa)",
-   "l": "CC BY-SA 2.5",
-   "p": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Allianz-Arena_(Luftbild).jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/M%C3%BCnchen_-_Allianz-Arena_%28Luftbild%29.jpg/1280px-M%C3%BCnchen_-_Allianz-Arena_%28Luftbild%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Flocci Nivis",
+   "l": "CC BY 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:20200228_Allianz_Arena_02.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/20200228_Allianz_Arena_02.jpg/1280px-20200228_Allianz_Arena_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "München - Allianz-Arena (Luftbild).jpg",
+  "cf": "20200228 Allianz Arena 02.jpg",
   "f": "München - Allianz-Arena (Luftbild).jpg",
   "home": "Bayern Munich",
   "item": "Allianz Arena",
@@ -174,6 +210,18 @@
   "home": "Juventus",
   "item": "Juventus Stadium",
   "name": "Allianz Stadium",
+  "r": 2
+ },
+ "allianz-arena": {
+  "at": 1798288146,
+  "c": {
+   "a": "Flocci Nivis",
+   "l": "CC BY 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:20200228_Allianz_Arena_02.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/20200228_Allianz_Arena_02.jpg/1280px-20200228_Allianz_Arena_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "20200228 Allianz Arena 02.jpg",
+  "name": "allianz-arena",
   "r": 2
  },
  "almaty ortalyk stadium": {
@@ -219,6 +267,18 @@
   "home": null,
   "item": "Westenergie Sporthalle",
   "name": "Alsterdorfer Sporthalle, Hamburg",
+  "r": 2
+ },
+ "alvalade": {
+  "at": 1798288146,
+  "c": {
+   "a": "Wilnel José Verdú Guerrero",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg/1280px-Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio José Alvalade - 2025.jpg",
+  "name": "alvalade",
   "r": 2
  },
  "american express community stadium": {
@@ -308,6 +368,18 @@
   "home": null,
   "item": null,
   "name": "Antarès, Le Mans",
+  "r": 2
+ },
+ "arechi": {
+  "at": 1798288146,
+  "c": {
+   "a": "Mess",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Arechi_esterno.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Stadio_Arechi_esterno.JPG/1280px-Stadio_Arechi_esterno.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Arechi esterno.JPG",
+  "name": "arechi",
   "r": 2
  },
  "arena auf schalke": {
@@ -422,6 +494,30 @@
   "home": "Panathinaikos",
   "item": "Apostolos Nikolaidis Stadium",
   "name": "Athens Olympic Stadium",
+  "r": 2
+ },
+ "auguste delaune": {
+  "at": 1798288146,
+  "c": {
+   "a": "Ludovic Péron",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Auguste-Delaune_Reims.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stade_Auguste-Delaune_Reims.jpg/1280px-Stade_Auguste-Delaune_Reims.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Auguste-Delaune Reims.jpg",
+  "name": "auguste delaune",
+  "r": 2
+ },
+ "auguste-delaune": {
+  "at": 1798288146,
+  "c": {
+   "a": "Ludovic Péron",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Auguste-Delaune_Reims.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stade_Auguste-Delaune_Reims.jpg/1280px-Stade_Auguste-Delaune_Reims.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Auguste-Delaune Reims.jpg",
+  "name": "auguste-delaune",
   "r": 2
  },
  "autodromo hermanos rodriguez": {
@@ -568,6 +664,18 @@
   "name": "benito villamarin",
   "r": 2
  },
+ "bentegodi": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg/1280px-Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Italy - Verona - Stadio Marcantonio Bentegodi.jpg",
+  "name": "bentegodi",
+  "r": 2
+ },
  "bernabeu": {
   "at": 1797846371,
   "c": {
@@ -610,6 +718,18 @@
   "name": "BJK Akatlar Arena, Istanbul",
   "r": 2
  },
+ "bluenergy stadium": {
+  "at": 1798288146,
+  "c": {
+   "a": "Matteo.favi",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:DaciArena.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/DaciArena.jpg/1280px-DaciArena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "DaciArena.jpg",
+  "name": "bluenergy stadium",
+  "r": 2
+ },
  "bmw park": {
   "at": 1796590433,
   "c": {
@@ -650,6 +770,30 @@
   },
   "cf": "2023 08 02 arne mueseler 00137-Verbessert-RR (53105641202).jpg",
   "name": "bramall lane",
+  "r": 2
+ },
+ "bramley moore dock": {
+  "at": 1798288146,
+  "c": {
+   "a": "Everton FC",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Hilldickinsonstadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hilldickinsonstadium.jpg/1280px-Hilldickinsonstadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Hilldickinsonstadium.jpg",
+  "name": "bramley moore dock",
+  "r": 2
+ },
+ "bramley-moore dock stadium": {
+  "at": 1798288146,
+  "c": {
+   "a": "Everton FC",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Hilldickinsonstadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hilldickinsonstadium.jpg/1280px-Hilldickinsonstadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Hilldickinsonstadium.jpg",
+  "name": "bramley-moore dock stadium",
   "r": 2
  },
  "brann stadium": {
@@ -835,6 +979,18 @@
   "name": "Chemnitz Arena",
   "r": 2
  },
+ "cidade de coimbra": {
+  "at": 1798288146,
+  "c": {
+   "a": "Elapsed at English Wikipedia",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Coimbra_City_Stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Coimbra_City_Stadium.jpg/1280px-Coimbra_City_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Coimbra City Stadium.jpg",
+  "name": "cidade de coimbra",
+  "r": 2
+ },
  "circuit of the americas": {
   "at": 1796590433,
   "c": {
@@ -860,6 +1016,18 @@
   },
   "cf": "CityGroundPanorama.jpg",
   "name": "city ground",
+  "r": 2
+ },
+ "city of manchester stadium": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Manchester_city_etihad_stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Manchester_city_etihad_stadium.jpg/1280px-Manchester_city_etihad_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Manchester city etihad stadium.jpg",
+  "name": "city of manchester stadium",
   "r": 2
  },
  "ciutat esportiva joan gamper": {
@@ -902,6 +1070,18 @@
   "home": null,
   "item": "Coca-Cola Arena",
   "name": "Coca-Cola Arena, Dubai",
+  "r": 2
+ },
+ "coface arena": {
+  "at": 1798288146,
+  "c": {
+   "a": "Matti Blume",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Mewa_Arena,_Mainz_(P1090693).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mewa_Arena%2C_Mainz_%28P1090693%29.jpg/1280px-Mewa_Arena%2C_Mainz_%28P1090693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Mewa Arena, Mainz (P1090693).jpg",
+  "name": "coface arena",
   "r": 2
  },
  "coliseum": {
@@ -1030,6 +1210,30 @@
   "name": "Craven Cottage",
   "r": 2
  },
+ "d. afonso henriques": {
+  "at": 1798288146,
+  "c": {
+   "a": "Tm",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG/1280px-Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Exteriores do Estádio D. Afonso Henriques 15.JPG",
+  "name": "d. afonso henriques",
+  "r": 2
+ },
+ "dacia arena": {
+  "at": 1798288146,
+  "c": {
+   "a": "Matteo.favi",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:DaciArena.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/DaciArena.jpg/1280px-DaciArena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "DaciArena.jpg",
+  "name": "dacia arena",
+  "r": 2
+ },
  "daio wasabi stayen stadium": {
   "at": 1796839147,
   "c": {
@@ -1045,6 +1249,18 @@
   "name": "Daio Wasabi Stayen Stadium",
   "r": 2
  },
+ "dall'ara": {
+  "at": 1798288146,
+  "c": {
+   "a": "Palickap",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Bologna,_Stadio_Renato_Dall%27Ara.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bologna%2C_Stadio_Renato_Dall%27Ara.jpg/1280px-Bologna%2C_Stadio_Renato_Dall%27Ara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Bologna, Stadio Renato Dall'Ara.jpg",
+  "name": "dall'ara",
+  "r": 2
+ },
  "de adelaarshorst": {
   "at": 1797772840,
   "c": {
@@ -1058,6 +1274,18 @@
   "home": "Go Ahead Eagles",
   "item": "De Adelaarshorst",
   "name": "De Adelaarshorst",
+  "r": 2
+ },
+ "de euroborg": {
+  "at": 1798288146,
+  "c": {
+   "a": "Rickazio",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Euroborg_2018.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Euroborg_2018.jpg/1280px-Euroborg_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Euroborg 2018.jpg",
+  "name": "de euroborg",
   "r": 2
  },
  "de grolsch veste": {
@@ -1090,6 +1318,18 @@
   "name": "De Kuip",
   "r": 2
  },
+ "decathlon arena": {
+  "at": 1798288146,
+  "c": {
+   "a": "Liondartois",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg/1280px-Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Lille vs PSG 2019 - Stade Pierre Mauroy.jpg",
+  "name": "decathlon arena",
+  "r": 2
+ },
  "deutsche bank park": {
   "at": 1798287056,
   "c": {
@@ -1100,6 +1340,54 @@
   },
   "cf": "Aerial view of Commerzbank-Arena.jpg",
   "name": "deutsche bank park",
+  "r": 2
+ },
+ "diego armando maradona": {
+  "at": 1798288146,
+  "c": {
+   "a": "Tarkus42",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_San_Paolo_Napoli_2019.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stadio_San_Paolo_Napoli_2019.jpg/1280px-Stadio_San_Paolo_Napoli_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio San Paolo Napoli 2019.jpg",
+  "name": "diego armando maradona",
+  "r": 2
+ },
+ "do dragao": {
+  "at": 1798288146,
+  "c": {
+   "a": "CaGeRaGe",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Drag%C3%A3o_Aerial.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Est%C3%A1dio_do_Drag%C3%A3o_Aerial.jpg/1280px-Est%C3%A1dio_do_Drag%C3%A3o_Aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio do Dragão Aerial.jpg",
+  "name": "do dragao",
+  "r": 2
+ },
+ "do restelo": {
+  "at": 1798288146,
+  "c": {
+   "a": "Cristina Morettini 95",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Restelo_vista.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Est%C3%A1dio_do_Restelo_vista.jpg/1280px-Est%C3%A1dio_do_Restelo_vista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio do Restelo vista.jpg",
+  "name": "do restelo",
+  "r": 2
+ },
+ "dragao": {
+  "at": 1798288146,
+  "c": {
+   "a": "CaGeRaGe",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Drag%C3%A3o_Aerial.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Est%C3%A1dio_do_Drag%C3%A3o_Aerial.jpg/1280px-Est%C3%A1dio_do_Drag%C3%A3o_Aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio do Dragão Aerial.jpg",
+  "name": "dragao",
   "r": 2
  },
  "dragao arena": {
@@ -1399,6 +1687,18 @@
   "name": "Estadio Alfonso Murube",
   "r": 2
  },
+ "estadio alvalade xxi": {
+  "at": 1798288146,
+  "c": {
+   "a": "Wilnel José Verdú Guerrero",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg/1280px-Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio José Alvalade - 2025.jpg",
+  "name": "estadio alvalade xxi",
+  "r": 2
+ },
  "estadio anoeta": {
   "at": 1797846371,
   "c": {
@@ -1495,6 +1795,18 @@
   "name": "Estádio Cidade de Barcelos",
   "r": 2
  },
+ "estadio cidade de coimbra": {
+  "at": 1798288146,
+  "c": {
+   "a": "Elapsed at English Wikipedia",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Coimbra_City_Stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Coimbra_City_Stadium.jpg/1280px-Coimbra_City_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Coimbra City Stadium.jpg",
+  "name": "estadio cidade de coimbra",
+  "r": 2
+ },
  "estadio ciudad de malaga": {
   "at": 1797000186,
   "c": {
@@ -1564,12 +1876,12 @@
  "estadio d. afonso henriques": {
   "at": 1797177621,
   "c": {
-   "a": "Estádio_do_Vitória_de_Guimarães_visto_da_torre_central_do_Castelo_de_Guimarães_0",
+   "a": "Tm",
    "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Vit%C3%B3ria_de_Guimar%C3%A3es_visto_da_torre_central_do_Castelo_de_Guimar%C3%A3es_03.JPG",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Est%C3%A1dio_do_Vit%C3%B3ria_de_Guimar%C3%A3es_visto_da_torre_central_do_Castelo_de_Guimar%C3%A3es_03.JPG/1280px-Est%C3%A1dio_do_Vit%C3%B3ria_de_Guimar%C3%A3es_visto_da_torre_central_do_Castelo_de_Guimar%C3%A3es_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "p": "https://commons.wikimedia.org/wiki/File:Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG/1280px-Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Estádio do Vitória de Guimarães visto da torre central do Castelo de Guimarães 03.JPG",
+  "cf": "Exteriores do Estádio D. Afonso Henriques 15.JPG",
   "f": "Estádio do Vitória de Guimarães visto da torre central do Castelo de Guimarães 03.JPG",
   "home": "Vitória de Guimaraes",
   "item": "Estádio D. Afonso Henriques",
@@ -1753,12 +2065,12 @@
  "estadio do dragao": {
   "at": 1797177621,
   "c": {
-   "a": "Edgar Jiménez from Porto, Portugal",
-   "l": "CC BY-SA 2.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Drag%C3%A3o_(8468978586).jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Est%C3%A1dio_do_Drag%C3%A3o_%288468978586%29.jpg/1280px-Est%C3%A1dio_do_Drag%C3%A3o_%288468978586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "CaGeRaGe",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Drag%C3%A3o_Aerial.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Est%C3%A1dio_do_Drag%C3%A3o_Aerial.jpg/1280px-Est%C3%A1dio_do_Drag%C3%A3o_Aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Estádio do Dragão (8468978586).jpg",
+  "cf": "Estádio do Dragão Aerial.jpg",
   "f": "Estádio do Dragão (8468978586).jpg",
   "home": "FC Porto",
   "item": "Estádio do Dragão",
@@ -1795,6 +2107,18 @@
   "name": "Estádio do Marítimo",
   "r": 2
  },
+ "estadio do restelo": {
+  "at": 1798288146,
+  "c": {
+   "a": "Cristina Morettini 95",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Restelo_vista.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Est%C3%A1dio_do_Restelo_vista.jpg/1280px-Est%C3%A1dio_do_Restelo_vista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio do Restelo vista.jpg",
+  "name": "estadio do restelo",
+  "r": 2
+ },
  "estadio do rio ave": {
   "at": 1797846371,
   "c": {
@@ -1808,6 +2132,18 @@
   "home": "Rio Ave",
   "item": "Estádio Nilton Santos",
   "name": "Estádio do Rio Ave",
+  "r": 2
+ },
+ "estadio dom afonso henriques": {
+  "at": 1798288146,
+  "c": {
+   "a": "Tm",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG/1280px-Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Exteriores do Estádio D. Afonso Henriques 15.JPG",
+  "name": "estadio dom afonso henriques",
   "r": 2
  },
  "estadio el madrigal": {
@@ -1897,12 +2233,12 @@
  "estadio jose alvalade": {
   "at": 1797953464,
   "c": {
-   "a": "HesselinK",
-   "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Interior_de_El_Molin%C3%B3n.JPG",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Interior_de_El_Molin%C3%B3n.JPG/1280px-Interior_de_El_Molin%C3%B3n.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Wilnel José Verdú Guerrero",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg/1280px-Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Interior de El Molinón.JPG",
+  "cf": "Estádio José Alvalade - 2025.jpg",
   "f": "Interior de El Molinón.JPG",
   "home": "Sporting CP",
   "item": "El Molinón-Enrique Castro Quini",
@@ -2140,6 +2476,18 @@
   "name": "Estadio Municipal de Butarque",
   "r": 2
  },
+ "estadio municipal de coimbra": {
+  "at": 1798288146,
+  "c": {
+   "a": "Elapsed at English Wikipedia",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Coimbra_City_Stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Coimbra_City_Stadium.jpg/1280px-Coimbra_City_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Coimbra City Stadium.jpg",
+  "name": "estadio municipal de coimbra",
+  "r": 2
+ },
  "estadio municipal de el plantio": {
   "at": 1797408263,
   "c": {
@@ -2153,6 +2501,18 @@
   "home": "Burgos",
   "item": "Estadio El Plantío",
   "name": "Estadio Municipal de El Plantío",
+  "r": 2
+ },
+ "estadio municipal de guimaraes": {
+  "at": 1798288146,
+  "c": {
+   "a": "Tm",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG/1280px-Exteriores_do_Est%C3%A1dio_D._Afonso_Henriques_15.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Exteriores do Estádio D. Afonso Henriques 15.JPG",
+  "name": "estadio municipal de guimaraes",
   "r": 2
  },
  "estadio municipal de rio maior": {
@@ -2314,12 +2674,12 @@
  "etihad stadium": {
   "at": 1796839147,
   "c": {
-   "a": "Cléria De Souza",
-   "l": "CC BY 2.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Etihad_Stadium.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Etihad_Stadium.jpg/1280px-Etihad_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Manchester_city_etihad_stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Manchester_city_etihad_stadium.jpg/1280px-Manchester_city_etihad_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Etihad Stadium.jpg",
+  "cf": "Manchester city etihad stadium.jpg",
   "f": "Etihad Stadium.jpg",
   "home": "Manchester City",
   "item": "Etihad Stadium",
@@ -2329,16 +2689,28 @@
  "euroborg": {
   "at": 1797177621,
   "c": {
-   "a": "Kevster at Dutch Wikipedia",
-   "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Euroborg.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Euroborg.jpg/1280px-Euroborg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Rickazio",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Euroborg_2018.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Euroborg_2018.jpg/1280px-Euroborg_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Euroborg.jpg",
+  "cf": "Euroborg 2018.jpg",
   "f": "Euroborg.jpg",
   "home": "FC Groningen",
   "item": "Euroborg",
   "name": "Euroborg",
+  "r": 2
+ },
+ "euroborg stadion": {
+  "at": 1798288146,
+  "c": {
+   "a": "Rickazio",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Euroborg_2018.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Euroborg_2018.jpg/1280px-Euroborg_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Euroborg 2018.jpg",
+  "name": "euroborg stadion",
   "r": 2
  },
  "europa point stadium": {
@@ -2369,6 +2741,18 @@
   "home": "SC Freiburg",
   "item": "Dreisamstadion",
   "name": "Europa-Park Stadion",
+  "r": 2
+ },
+ "everton stadium": {
+  "at": 1798288146,
+  "c": {
+   "a": "Everton FC",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Hilldickinsonstadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hilldickinsonstadium.jpg/1280px-Hilldickinsonstadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Hilldickinsonstadium.jpg",
+  "name": "everton stadium",
   "r": 2
  },
  "ews arena": {
@@ -2458,6 +2842,18 @@
   "name": "Forum di Milano",
   "r": 2
  },
+ "fussball arena munchen": {
+  "at": 1798288146,
+  "c": {
+   "a": "Flocci Nivis",
+   "l": "CC BY 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:20200228_Allianz_Arena_02.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/20200228_Allianz_Arena_02.jpg/1280px-20200228_Allianz_Arena_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "20200228 Allianz Arena 02.jpg",
+  "name": "fussball arena munchen",
+  "r": 2
+ },
  "gabino sosa stadium": {
   "at": 1796590433,
   "c": {
@@ -2483,6 +2879,18 @@
   },
   "cf": "Cityside Galgenwaard.jpg",
   "name": "galgenwaard",
+  "r": 2
+ },
+ "geoffroy-guichard": {
+  "at": 1798288146,
+  "c": {
+   "a": "PAULMAXWELL",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg/1280px-Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Geoffroy-Guichard vu de l'extérieur en 2017.jpg",
+  "name": "geoffroy-guichard",
   "r": 2
  },
  "getec arena": {
@@ -2609,6 +3017,18 @@
   },
   "cf": "2023 07 31 arne mueseler 00002-Verbessert-RR (53105688647).jpg",
   "name": "goodison park",
+  "r": 2
+ },
+ "gottlieb-daimler-stadion": {
+  "at": 1798288146,
+  "c": {
+   "a": "qwesy qwesy",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Arena,_Stuttgart_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mercedes-Benz_Arena%2C_Stuttgart_-_panoramio.jpg/1280px-Mercedes-Benz_Arena%2C_Stuttgart_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Mercedes-Benz Arena, Stuttgart - panoramio.jpg",
+  "name": "gottlieb-daimler-stadion",
   "r": 2
  },
  "gradski stadion banja luka": {
@@ -2928,6 +3348,18 @@
   "name": "Johan Cruijff Arena",
   "r": 2
  },
+ "jose alvalade": {
+  "at": 1798288146,
+  "c": {
+   "a": "Wilnel José Verdú Guerrero",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg/1280px-Est%C3%A1dio_Jos%C3%A9_Alvalade_-_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio José Alvalade - 2025.jpg",
+  "name": "jose alvalade",
+  "r": 2
+ },
  "kalnapilio arena": {
   "at": 1796590433,
   "c": {
@@ -3128,6 +3560,18 @@
   "name": "Las Vegas Street Circuit",
   "r": 2
  },
+ "le chaudron": {
+  "at": 1798288146,
+  "c": {
+   "a": "PAULMAXWELL",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg/1280px-Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Geoffroy-Guichard vu de l'extérieur en 2017.jpg",
+  "name": "le chaudron",
+  "r": 2
+ },
  "le phare": {
   "at": 1797811199,
   "f": null,
@@ -3149,6 +3593,18 @@
   "home": null,
   "item": "Lindner Family Tennis Center",
   "name": "Lindner Family Tennis Center, Mason",
+  "r": 2
+ },
+ "london stadium": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:London_Olympic_Stadium_West_Ham.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/London_Olympic_Stadium_West_Ham.jpg/1280px-London_Olympic_Stadium_West_Ham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "London Olympic Stadium West Ham.jpg",
+  "name": "london stadium",
   "r": 2
  },
  "lotto park": {
@@ -3221,6 +3677,18 @@
   "home": "Sassuolo",
   "item": "Mapei Stadium - Città del Tricolore",
   "name": "Mapei Stadium",
+  "r": 2
+ },
+ "marcantonio bentegodi": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg/1280px-Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Italy - Verona - Stadio Marcantonio Bentegodi.jpg",
+  "name": "marcantonio bentegodi",
   "r": 2
  },
  "marina bay street circuit": {
@@ -3349,6 +3817,18 @@
   "name": "Menora Mivtachim Arena, Tel Aviv",
   "r": 2
  },
+ "mercedes-benz arena": {
+  "at": 1798288146,
+  "c": {
+   "a": "qwesy qwesy",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Arena,_Stuttgart_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mercedes-Benz_Arena%2C_Stuttgart_-_panoramio.jpg/1280px-Mercedes-Benz_Arena%2C_Stuttgart_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Mercedes-Benz Arena, Stuttgart - panoramio.jpg",
+  "name": "mercedes-benz arena",
+  "r": 2
+ },
  "mestalla": {
   "at": 1797846371,
   "c": {
@@ -3391,16 +3871,28 @@
  "mewa arena": {
   "at": 1797177621,
   "c": {
-   "a": "Steffen Prößdorf",
+   "a": "Matti Blume",
    "l": "CC BY-SA 4.0",
-   "p": "https://commons.wikimedia.org/wiki/File:2019-06-11_Fu%C3%9Fball,_M%C3%A4nner,_L%C3%A4nderspiel,_Deutschland-Estland_StP_2019_LR10_by_Stepro.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2019_LR10_by_Stepro.jpg/1280px-2019-06-11_Fu%C3%9Fball%2C_M%C3%A4nner%2C_L%C3%A4nderspiel%2C_Deutschland-Estland_StP_2019_LR10_by_Stepro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "p": "https://commons.wikimedia.org/wiki/File:Mewa_Arena,_Mainz_(P1090693).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mewa_Arena%2C_Mainz_%28P1090693%29.jpg/1280px-Mewa_Arena%2C_Mainz_%28P1090693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2019 LR10 by Stepro.jpg",
+  "cf": "Mewa Arena, Mainz (P1090693).jpg",
   "f": "2019-06-11 Fußball, Männer, Länderspiel, Deutschland-Estland StP 2019 LR10 by Stepro.jpg",
   "home": "Mainz",
   "item": "Mewa Arena",
   "name": "MEWA ARENA",
+  "r": 2
+ },
+ "mewa-arena": {
+  "at": 1798288146,
+  "c": {
+   "a": "Matti Blume",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Mewa_Arena,_Mainz_(P1090693).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mewa_Arena%2C_Mainz_%28P1090693%29.jpg/1280px-Mewa_Arena%2C_Mainz_%28P1090693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Mewa Arena, Mainz (P1090693).jpg",
+  "name": "mewa-arena",
   "r": 2
  },
  "mey-generalbau-arena": {
@@ -3418,15 +3910,27 @@
   "name": "Mey-Generalbau-Arena, Balingen",
   "r": 2
  },
+ "mhp arena": {
+  "at": 1798288146,
+  "c": {
+   "a": "qwesy qwesy",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Arena,_Stuttgart_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mercedes-Benz_Arena%2C_Stuttgart_-_panoramio.jpg/1280px-Mercedes-Benz_Arena%2C_Stuttgart_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Mercedes-Benz Arena, Stuttgart - panoramio.jpg",
+  "name": "mhp arena",
+  "r": 2
+ },
  "mhparena": {
   "at": 1796839147,
   "c": {
-   "a": "Xocolatl (talk) 09:17, 21 June 2011 (UTC)",
-   "l": "CC0",
-   "p": "https://commons.wikimedia.org/wiki/File:Blick_vom_Rotenberg_Stadion.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Blick_vom_Rotenberg_Stadion.jpg/1280px-Blick_vom_Rotenberg_Stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "qwesy qwesy",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Arena,_Stuttgart_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mercedes-Benz_Arena%2C_Stuttgart_-_panoramio.jpg/1280px-Mercedes-Benz_Arena%2C_Stuttgart_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Blick vom Rotenberg Stadion.jpg",
+  "cf": "Mercedes-Benz Arena, Stuttgart - panoramio.jpg",
   "f": "Blick vom Rotenberg Stadion.jpg",
   "home": "VfB Stuttgart",
   "item": "MHPArena",
@@ -3446,6 +3950,42 @@
   "home": "Iberia 1999",
   "item": "Mikheil Meskhi Stadium",
   "name": "Mikheil Meskhi Stadioni",
+  "r": 2
+ },
+ "millerntor": {
+  "at": 1798288146,
+  "c": {
+   "a": "Ajepbah",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Millerntor-Stadion_(Hamburg-St._Pauli).S%C3%BCdtrib%C3%BCne_-_Gegengerade.ajb.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Millerntor-Stadion_%28Hamburg-St._Pauli%29.S%C3%BCdtrib%C3%BCne_-_Gegengerade.ajb.jpg/1280px-Millerntor-Stadion_%28Hamburg-St._Pauli%29.S%C3%BCdtrib%C3%BCne_-_Gegengerade.ajb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Millerntor-Stadion (Hamburg-St. Pauli).Südtribüne - Gegengerade.ajb.jpg",
+  "name": "millerntor",
+  "r": 2
+ },
+ "millerntor stadion": {
+  "at": 1798288146,
+  "c": {
+   "a": "Ajepbah",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Millerntor-Stadion_(Hamburg-St._Pauli).S%C3%BCdtrib%C3%BCne_-_Gegengerade.ajb.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Millerntor-Stadion_%28Hamburg-St._Pauli%29.S%C3%BCdtrib%C3%BCne_-_Gegengerade.ajb.jpg/1280px-Millerntor-Stadion_%28Hamburg-St._Pauli%29.S%C3%BCdtrib%C3%BCne_-_Gegengerade.ajb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Millerntor-Stadion (Hamburg-St. Pauli).Südtribüne - Gegengerade.ajb.jpg",
+  "name": "millerntor stadion",
+  "r": 2
+ },
+ "millerntor-stadion": {
+  "at": 1798288146,
+  "c": {
+   "a": "Ajepbah",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Millerntor-Stadion_(Hamburg-St._Pauli).S%C3%BCdtrib%C3%BCne_-_Gegengerade.ajb.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Millerntor-Stadion_%28Hamburg-St._Pauli%29.S%C3%BCdtrib%C3%BCne_-_Gegengerade.ajb.jpg/1280px-Millerntor-Stadion_%28Hamburg-St._Pauli%29.S%C3%BCdtrib%C3%BCne_-_Gegengerade.ajb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Millerntor-Stadion (Hamburg-St. Pauli).Südtribüne - Gegengerade.ajb.jpg",
+  "name": "millerntor-stadion",
   "r": 2
  },
  "mirza delibasic hall": {
@@ -3642,6 +4182,18 @@
   "name": "National Tennis Center, Beijing",
   "r": 2
  },
+ "neckarstadion": {
+  "at": 1798288146,
+  "c": {
+   "a": "qwesy qwesy",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Arena,_Stuttgart_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mercedes-Benz_Arena%2C_Stuttgart_-_panoramio.jpg/1280px-Mercedes-Benz_Arena%2C_Stuttgart_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Mercedes-Benz Arena, Stuttgart - panoramio.jpg",
+  "name": "neckarstadion",
+  "r": 2
+ },
  "new balance arena": {
   "at": 1797228274,
   "c": {
@@ -3780,12 +4332,12 @@
  "olimpico": {
   "at": 1797177621,
   "c": {
-   "a": "ildirettore",
-   "l": "CC BY 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_(Roma,_ITA).jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Stadio_Olimpico_%28Roma%2C_ITA%29.jpg/1280px-Stadio_Olimpico_%28Roma%2C_ITA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Messapi, cropped by Blackcat",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Stadio_Olimpico_2024.jpg/1280px-Stadio_Olimpico_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Stadio Olimpico (Roma, ITA).jpg",
+  "cf": "Stadio Olimpico 2024.jpg",
   "f": "Stadio Olimpico (Roma, ITA).jpg",
   "home": "Lazio",
   "item": "Stadio Olimpico",
@@ -3807,6 +4359,54 @@
   "name": "Olympia",
   "r": 2
  },
+ "olympiastadion": {
+  "at": 1798288146,
+  "c": {
+   "a": "KK nationsonline",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Olympia-Stadium-Berlin-bird%27s-eye-view.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Olympia-Stadium-Berlin-bird%27s-eye-view.jpg/1280px-Olympia-Stadium-Berlin-bird%27s-eye-view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Olympia-Stadium-Berlin-bird's-eye-view.jpg",
+  "name": "olympiastadion",
+  "r": 2
+ },
+ "olympiastadion berlin": {
+  "at": 1798288146,
+  "c": {
+   "a": "KK nationsonline",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Olympia-Stadium-Berlin-bird%27s-eye-view.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Olympia-Stadium-Berlin-bird%27s-eye-view.jpg/1280px-Olympia-Stadium-Berlin-bird%27s-eye-view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Olympia-Stadium-Berlin-bird's-eye-view.jpg",
+  "name": "olympiastadion berlin",
+  "r": 2
+ },
+ "olympic stadium london": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:London_Olympic_Stadium_West_Ham.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/London_Olympic_Stadium_West_Ham.jpg/1280px-London_Olympic_Stadium_West_Ham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "London Olympic Stadium West Ham.jpg",
+  "name": "olympic stadium london",
+  "r": 2
+ },
+ "opel arena": {
+  "at": 1798288146,
+  "c": {
+   "a": "Matti Blume",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Mewa_Arena,_Mainz_(P1090693).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mewa_Arena%2C_Mainz_%28P1090693%29.jpg/1280px-Mewa_Arena%2C_Mainz_%28P1090693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Mewa Arena, Mainz (P1090693).jpg",
+  "name": "opel arena",
+  "r": 2
+ },
  "optics valley international tennis center": {
   "at": 1796590433,
   "c": {
@@ -3820,6 +4420,18 @@
   "home": null,
   "item": "Optics Valley International Tennis Center",
   "name": "Optics Valley International Tennis Center, Wuhan",
+  "r": 2
+ },
+ "orange velodrome": {
+  "at": 1798288146,
+  "c": {
+   "a": "Hombrey",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_V%C3%A9lodrome_(20150405).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stade_V%C3%A9lodrome_%2820150405%29.jpg/1280px-Stade_V%C3%A9lodrome_%2820150405%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Vélodrome (20150405).jpg",
+  "name": "orange velodrome",
   "r": 2
  },
  "orlen arena": {
@@ -4276,12 +4888,12 @@
  "parc des princes": {
   "at": 1797071219,
   "c": {
-   "a": "Валерий Дед",
-   "l": "CC BY 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Paris_Parc_des_Princes_1.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Paris_Parc_des_Princes_1.jpg/1280px-Paris_Parc_des_Princes_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Zakarie Faibis",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Parc_des_Princes_Paris_Saint_Germain_z_32.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Parc_des_Princes_Paris_Saint_Germain_z_32.jpg/1280px-Parc_des_Princes_Paris_Saint_Germain_z_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Paris Parc des Princes 1.jpg",
+  "cf": "Parc des Princes Paris Saint Germain z 32.jpg",
   "f": "Paris Parc des Princes 1.jpg",
   "home": "Paris Saint-Germain",
   "item": "Parc des Princes",
@@ -4483,6 +5095,18 @@
   "name": "Philips Stadion",
   "r": 2
  },
+ "pierre-mauroy": {
+  "at": 1798288146,
+  "c": {
+   "a": "Liondartois",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg/1280px-Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Lille vs PSG 2019 - Stade Pierre Mauroy.jpg",
+  "name": "pierre-mauroy",
+  "r": 2
+ },
  "polideportivo el plantio": {
   "at": 1796609556,
   "c": {
@@ -4660,6 +5284,18 @@
   "name": "Qizhong Forest Sports City Arena, Shanghai",
   "r": 2
  },
+ "queen elizabeth olympic park": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:London_Olympic_Stadium_West_Ham.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/London_Olympic_Stadium_West_Ham.jpg/1280px-London_Olympic_Stadium_West_Ham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "London Olympic Stadium West Ham.jpg",
+  "name": "queen elizabeth olympic park",
+  "r": 2
+ },
  "queen's club": {
   "at": 1796590433,
   "c": {
@@ -4810,16 +5446,28 @@
  "red bull arena": {
   "at": 1797683596,
   "c": {
-   "a": "Arne Müseler",
-   "l": "CC BY-SA 3.0 de",
-   "p": "https://commons.wikimedia.org/wiki/File:Leipzig_stadium.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Leipzig_stadium.jpg/1280px-Leipzig_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Philipp",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Red_Bull_arena,_Leipzig_von_oben_Zentralstadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Red_Bull_arena%2C_Leipzig_von_oben_Zentralstadion.jpg/1280px-Red_Bull_arena%2C_Leipzig_von_oben_Zentralstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Leipzig stadium.jpg",
+  "cf": "Red Bull arena, Leipzig von oben Zentralstadion.jpg",
   "f": "Leipzig stadium.jpg",
   "home": "RB Leipzig",
   "item": "Red Bull Arena",
   "name": "Red Bull Arena",
+  "r": 2
+ },
+ "red bull arena leipzig": {
+  "at": 1798288146,
+  "c": {
+   "a": "Philipp",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Red_Bull_arena,_Leipzig_von_oben_Zentralstadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Red_Bull_arena%2C_Leipzig_von_oben_Zentralstadion.jpg/1280px-Red_Bull_arena%2C_Leipzig_von_oben_Zentralstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Red Bull arena, Leipzig von oben Zentralstadion.jpg",
+  "name": "red bull arena leipzig",
   "r": 2
  },
  "red bull arena salzburg": {
@@ -4835,6 +5483,30 @@
   "home": "RB Salzburg",
   "item": "Red Bull Arena",
   "name": "Red Bull Arena Salzburg",
+  "r": 2
+ },
+ "renato dall'ara": {
+  "at": 1798288146,
+  "c": {
+   "a": "Palickap",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Bologna,_Stadio_Renato_Dall%27Ara.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bologna%2C_Stadio_Renato_Dall%27Ara.jpg/1280px-Bologna%2C_Stadio_Renato_Dall%27Ara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Bologna, Stadio Renato Dall'Ara.jpg",
+  "name": "renato dall'ara",
+  "r": 2
+ },
+ "restelo": {
+  "at": 1798288146,
+  "c": {
+   "a": "Cristina Morettini 95",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Restelo_vista.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Est%C3%A1dio_do_Restelo_vista.jpg/1280px-Est%C3%A1dio_do_Restelo_vista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estádio do Restelo vista.jpg",
+  "name": "restelo",
   "r": 2
  },
  "rhein-neckar-arena": {
@@ -4936,12 +5608,12 @@
  "roazhon park": {
   "at": 1796839147,
   "c": {
-   "a": "Kuso",
-   "l": "Public domain",
-   "p": "https://commons.wikimedia.org/wiki/File:Staderennais-routelorient.JPG",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Staderennais-routelorient.JPG/1280px-Staderennais-routelorient.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "chisloup",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Le_stade_de_la_route_de_lorient_a_rennes_et_la_vilaine_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Le_stade_de_la_route_de_lorient_a_rennes_et_la_vilaine_-_panoramio.jpg/1280px-Le_stade_de_la_route_de_lorient_a_rennes_et_la_vilaine_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Staderennais-routelorient.JPG",
+  "cf": "Le stade de la route de lorient a rennes et la vilaine - panoramio.jpg",
   "f": "Staderennais-routelorient.JPG",
   "home": "Stade Rennais",
   "item": "Roazhon Park",
@@ -4969,6 +5641,18 @@
   "home": null,
   "item": null,
   "name": "Rothenbach-Halle, Melsungen",
+  "r": 2
+ },
+ "route de lorient": {
+  "at": 1798288146,
+  "c": {
+   "a": "chisloup",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Le_stade_de_la_route_de_lorient_a_rennes_et_la_vilaine_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Le_stade_de_la_route_de_lorient_a_rennes_et_la_vilaine_-_panoramio.jpg/1280px-Le_stade_de_la_route_de_lorient_a_rennes_et_la_vilaine_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Le stade de la route de lorient a rennes et la vilaine - panoramio.jpg",
+  "name": "route de lorient",
   "r": 2
  },
  "ruhrstadion": {
@@ -5269,6 +5953,30 @@
   "name": "Spotify Camp Nou",
   "r": 2
  },
+ "st james park": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Newcastle_st-james-park_stadium.jpg/1280px-Newcastle_st-james-park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Newcastle st-james-park stadium.jpg",
+  "name": "st james park",
+  "r": 2
+ },
+ "st james' park": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Newcastle_st-james-park_stadium.jpg/1280px-Newcastle_st-james-park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Newcastle st-james-park stadium.jpg",
+  "name": "st james' park",
+  "r": 2
+ },
  "st mary's stadium": {
   "at": 1798287056,
   "c": {
@@ -5279,6 +5987,18 @@
   },
   "cf": "Chapel Stand, St Mary's Stadium - geograph.org.uk - 1935650.jpg",
   "name": "st mary's stadium",
+  "r": 2
+ },
+ "st. james park": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Newcastle_st-james-park_stadium.jpg/1280px-Newcastle_st-james-park_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Newcastle st-james-park stadium.jpg",
+  "name": "st. james park",
   "r": 2
  },
  "st. james' park": {
@@ -5306,6 +6026,30 @@
   },
   "cf": "Allianz Riviera Juillet 2013.jpg",
   "name": "stade allianz riviera",
+  "r": 2
+ },
+ "stade auguste delaune": {
+  "at": 1798288146,
+  "c": {
+   "a": "Ludovic Péron",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Auguste-Delaune_Reims.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stade_Auguste-Delaune_Reims.jpg/1280px-Stade_Auguste-Delaune_Reims.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Auguste-Delaune Reims.jpg",
+  "name": "stade auguste delaune",
+  "r": 2
+ },
+ "stade auguste-delaune": {
+  "at": 1798288146,
+  "c": {
+   "a": "Ludovic Péron",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Auguste-Delaune_Reims.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stade_Auguste-Delaune_Reims.jpg/1280px-Stade_Auguste-Delaune_Reims.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Auguste-Delaune Reims.jpg",
+  "name": "stade auguste-delaune",
   "r": 2
  },
  "stade bollaert-delelis": {
@@ -5377,6 +6121,18 @@
   "name": "stade de la beaujoire - louis fonteneau",
   "r": 2
  },
+ "stade de la route de lorient": {
+  "at": 1798288146,
+  "c": {
+   "a": "chisloup",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Le_stade_de_la_route_de_lorient_a_rennes_et_la_vilaine_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Le_stade_de_la_route_de_lorient_a_rennes_et_la_vilaine_-_panoramio.jpg/1280px-Le_stade_de_la_route_de_lorient_a_rennes_et_la_vilaine_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Le stade de la route de lorient a rennes et la vilaine - panoramio.jpg",
+  "name": "stade de la route de lorient",
+  "r": 2
+ },
  "stade des flandres": {
   "at": 1796590433,
   "c": {
@@ -5420,6 +6176,30 @@
   "home": "Brest",
   "item": "Regional Sport Complex Brestsky",
   "name": "Stade Francis-Le Blé",
+  "r": 2
+ },
+ "stade geoffroy guichard": {
+  "at": 1798288146,
+  "c": {
+   "a": "PAULMAXWELL",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg/1280px-Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Geoffroy-Guichard vu de l'extérieur en 2017.jpg",
+  "name": "stade geoffroy guichard",
+  "r": 2
+ },
+ "stade geoffroy-guichard": {
+  "at": 1798288146,
+  "c": {
+   "a": "PAULMAXWELL",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg/1280px-Stade_Geoffroy-Guichard_vu_de_l%27ext%C3%A9rieur_en_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Geoffroy-Guichard vu de l'extérieur en 2017.jpg",
+  "name": "stade geoffroy-guichard",
   "r": 2
  },
  "stade louis ii": {
@@ -5479,6 +6259,30 @@
   "name": "Stade Pierre de Coubertin, Paris",
   "r": 2
  },
+ "stade pierre mauroy": {
+  "at": 1798288146,
+  "c": {
+   "a": "Liondartois",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg/1280px-Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Lille vs PSG 2019 - Stade Pierre Mauroy.jpg",
+  "name": "stade pierre mauroy",
+  "r": 2
+ },
+ "stade pierre-mauroy": {
+  "at": 1798288146,
+  "c": {
+   "a": "Liondartois",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg/1280px-Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Lille vs PSG 2019 - Stade Pierre Mauroy.jpg",
+  "name": "stade pierre-mauroy",
+  "r": 2
+ },
  "stade raymond kopa": {
   "at": 1797071219,
   "c": {
@@ -5512,16 +6316,28 @@
  "stade velodrome": {
   "at": 1796839147,
   "c": {
-   "a": "Bernard Ddd",
-   "l": "CC BY-SA 2.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Stade_V%C3%A9lodrome_closeup.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Stade_V%C3%A9lodrome_closeup.jpg/1280px-Stade_V%C3%A9lodrome_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Hombrey",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_V%C3%A9lodrome_(20150405).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stade_V%C3%A9lodrome_%2820150405%29.jpg/1280px-Stade_V%C3%A9lodrome_%2820150405%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Stade Vélodrome closeup.jpg",
+  "cf": "Stade Vélodrome (20150405).jpg",
   "f": "Stade Vélodrome closeup.jpg",
   "home": "Marseille",
   "item": "Stade Vélodrome",
   "name": "Stade Vélodrome",
+  "r": 2
+ },
+ "stadio arechi": {
+  "at": 1798288146,
+  "c": {
+   "a": "Mess",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Arechi_esterno.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Stadio_Arechi_esterno.JPG/1280px-Stadio_Arechi_esterno.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Arechi esterno.JPG",
+  "name": "stadio arechi",
   "r": 2
  },
  "stadio artemio franchi": {
@@ -5566,6 +6382,18 @@
   "name": "Stadio Benito Stirpe",
   "r": 2
  },
+ "stadio bentegodi": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg/1280px-Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Italy - Verona - Stadio Marcantonio Bentegodi.jpg",
+  "name": "stadio bentegodi",
+  "r": 2
+ },
  "stadio carlo castellani": {
   "at": 1798287056,
   "c": {
@@ -5578,19 +6406,55 @@
   "name": "stadio carlo castellani",
   "r": 2
  },
+ "stadio dall'ara": {
+  "at": 1798288146,
+  "c": {
+   "a": "Palickap",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Bologna,_Stadio_Renato_Dall%27Ara.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bologna%2C_Stadio_Renato_Dall%27Ara.jpg/1280px-Bologna%2C_Stadio_Renato_Dall%27Ara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Bologna, Stadio Renato Dall'Ara.jpg",
+  "name": "stadio dall'ara",
+  "r": 2
+ },
  "stadio diego armando maradona": {
   "at": 1797177621,
   "c": {
-   "a": "Gaetano Capaldo",
-   "l": "CC BY 4.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Maradona_Serie_A.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Stadio_Maradona_Serie_A.jpg/1280px-Stadio_Maradona_Serie_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Tarkus42",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_San_Paolo_Napoli_2019.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stadio_San_Paolo_Napoli_2019.jpg/1280px-Stadio_San_Paolo_Napoli_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Stadio Maradona Serie A.jpg",
+  "cf": "Stadio San Paolo Napoli 2019.jpg",
   "f": "Stadio Maradona Serie A.jpg",
   "home": "Napoli",
   "item": "Stadio Diego Armando Maradona",
   "name": "Stadio Diego Armando Maradona",
+  "r": 2
+ },
+ "stadio ettore giardiniero": {
+  "at": 1798288146,
+  "c": {
+   "a": "ParisTaras",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Via_del_Mare_-_Lecce.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Stadio_Via_del_Mare_-_Lecce.jpg/1280px-Stadio_Via_del_Mare_-_Lecce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Via del Mare - Lecce.jpg",
+  "name": "stadio ettore giardiniero",
+  "r": 2
+ },
+ "stadio ettore giardiniero - via del mare": {
+  "at": 1798288146,
+  "c": {
+   "a": "ParisTaras",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Via_del_Mare_-_Lecce.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Stadio_Via_del_Mare_-_Lecce.jpg/1280px-Stadio_Via_del_Mare_-_Lecce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Via del Mare - Lecce.jpg",
+  "name": "stadio ettore giardiniero - via del mare",
   "r": 2
  },
  "stadio friuli": {
@@ -5606,6 +6470,18 @@
   "home": "Udinese",
   "item": "Stadio Friuli",
   "name": "Stadio Friuli",
+  "r": 2
+ },
+ "stadio friuli - dacia arena": {
+  "at": 1798288146,
+  "c": {
+   "a": "Matteo.favi",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:DaciArena.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/DaciArena.jpg/1280px-DaciArena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "DaciArena.jpg",
+  "name": "stadio friuli - dacia arena",
   "r": 2
  },
  "stadio giuseppe meazza": {
@@ -5633,6 +6509,42 @@
   "home": "Genoa",
   "item": "Stadio Luigi Ferraris",
   "name": "Stadio Luigi Ferraris",
+  "r": 2
+ },
+ "stadio marcantonio bentegodi": {
+  "at": 1798288146,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg/1280px-Italy_-_Verona_-_Stadio_Marcantonio_Bentegodi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Italy - Verona - Stadio Marcantonio Bentegodi.jpg",
+  "name": "stadio marcantonio bentegodi",
+  "r": 2
+ },
+ "stadio olimpico": {
+  "at": 1798288146,
+  "c": {
+   "a": "Messapi, cropped by Blackcat",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Stadio_Olimpico_2024.jpg/1280px-Stadio_Olimpico_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Olimpico 2024.jpg",
+  "name": "stadio olimpico",
+  "r": 2
+ },
+ "stadio olimpico di roma": {
+  "at": 1798288146,
+  "c": {
+   "a": "Messapi, cropped by Blackcat",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Olimpico_2024.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Stadio_Olimpico_2024.jpg/1280px-Stadio_Olimpico_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Olimpico 2024.jpg",
+  "name": "stadio olimpico di roma",
   "r": 2
  },
  "stadio olimpico grande torino": {
@@ -5665,6 +6577,30 @@
   "name": "Stadio Pier Luigi Penzo",
   "r": 2
  },
+ "stadio renato dall'ara": {
+  "at": 1798288146,
+  "c": {
+   "a": "Palickap",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Bologna,_Stadio_Renato_Dall%27Ara.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bologna%2C_Stadio_Renato_Dall%27Ara.jpg/1280px-Bologna%2C_Stadio_Renato_Dall%27Ara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Bologna, Stadio Renato Dall'Ara.jpg",
+  "name": "stadio renato dall'ara",
+  "r": 2
+ },
+ "stadio san paolo": {
+  "at": 1798288146,
+  "c": {
+   "a": "Tarkus42",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_San_Paolo_Napoli_2019.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stadio_San_Paolo_Napoli_2019.jpg/1280px-Stadio_San_Paolo_Napoli_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio San Paolo Napoli 2019.jpg",
+  "name": "stadio san paolo",
+  "r": 2
+ },
  "stadio san siro": {
   "at": 1798287056,
   "c": {
@@ -5675,6 +6611,18 @@
   },
   "cf": "San Siro Stadium 01.jpg",
   "name": "stadio san siro",
+  "r": 2
+ },
+ "stadio via del mare": {
+  "at": 1798288146,
+  "c": {
+   "a": "ParisTaras",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadio_Via_del_Mare_-_Lecce.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Stadio_Via_del_Mare_-_Lecce.jpg/1280px-Stadio_Via_del_Mare_-_Lecce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadio Via del Mare - Lecce.jpg",
+  "name": "stadio via del mare",
   "r": 2
  },
  "stadion an der alten forsterei": {
@@ -5821,15 +6769,39 @@
   "name": "Stadionul Ion Oblemenco",
   "r": 2
  },
+ "stadium de toulouse": {
+  "at": 1798288146,
+  "c": {
+   "a": "Laurie Laberinto",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadium-Lory.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Stadium-Lory.jpg/1280px-Stadium-Lory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadium-Lory.jpg",
+  "name": "stadium de toulouse",
+  "r": 2
+ },
+ "stadium municipal": {
+  "at": 1798288146,
+  "c": {
+   "a": "Laurie Laberinto",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadium-Lory.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Stadium-Lory.jpg/1280px-Stadium-Lory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadium-Lory.jpg",
+  "name": "stadium municipal",
+  "r": 2
+ },
  "stadium municipal de toulouse": {
   "at": 1798008209,
   "c": {
-   "a": "Luc-Éric Manneville Lucio fr",
-   "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:StadiumToulouse3.JPG",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/StadiumToulouse3.JPG/1280px-StadiumToulouse3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Laurie Laberinto",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadium-Lory.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Stadium-Lory.jpg/1280px-Stadium-Lory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "StadiumToulouse3.JPG",
+  "cf": "Stadium-Lory.jpg",
   "f": "StadiumToulouse3.JPG",
   "home": "Toulouse",
   "item": "Stadium Municipal",
@@ -5849,6 +6821,18 @@
   "home": "Sunderland",
   "item": "Stadium of Light",
   "name": "Stadium of Light",
+  "r": 2
+ },
+ "stadium toulousain": {
+  "at": 1798288146,
+  "c": {
+   "a": "Laurie Laberinto",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadium-Lory.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Stadium-Lory.jpg/1280px-Stadium-Lory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadium-Lory.jpg",
+  "name": "stadium toulousain",
   "r": 2
  },
  "stadthalle rostock": {
@@ -6205,6 +7189,18 @@
   "name": "Vazgen Sargsyan Republican Stadium",
   "r": 2
  },
+ "velodrome": {
+  "at": 1798288146,
+  "c": {
+   "a": "Hombrey",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_V%C3%A9lodrome_(20150405).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stade_V%C3%A9lodrome_%2820150405%29.jpg/1280px-Stade_V%C3%A9lodrome_%2820150405%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stade Vélodrome (20150405).jpg",
+  "name": "velodrome",
+  "r": 2
+ },
  "veltins arena": {
   "at": 1797772840,
   "c": {
@@ -6539,6 +7535,18 @@
   "home": null,
   "item": "Žalgiris Arena",
   "name": "Žalgiris Arena, Kaunas",
+  "r": 2
+ },
+ "zentralstadion": {
+  "at": 1798288146,
+  "c": {
+   "a": "Philipp",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Red_Bull_arena,_Leipzig_von_oben_Zentralstadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Red_Bull_arena%2C_Leipzig_von_oben_Zentralstadion.jpg/1280px-Red_Bull_arena%2C_Leipzig_von_oben_Zentralstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Red Bull arena, Leipzig von oben Zentralstadion.jpg",
+  "name": "zentralstadion",
   "r": 2
  },
  "zlatorog arena": {
