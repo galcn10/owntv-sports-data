@@ -149,12 +149,12 @@
  "allianz riviera": {
   "at": 1797071219,
   "c": {
-   "a": "Mirasol",
-   "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Allianzcoupdenvoi.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Allianzcoupdenvoi.jpg/1280px-Allianzcoupdenvoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Supporterhéninois",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Allianz_Riviera_Juillet_2013.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Allianz_Riviera_Juillet_2013.jpg/1280px-Allianz_Riviera_Juillet_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Allianzcoupdenvoi.jpg",
+  "cf": "Allianz Riviera Juillet 2013.jpg",
   "f": "Allianzcoupdenvoi.jpg",
   "home": "Nice",
   "item": "Allianz Riviera",
@@ -221,19 +221,43 @@
   "name": "Alsterdorfer Sporthalle, Hamburg",
   "r": 2
  },
+ "american express community stadium": {
+  "at": 1798287056,
+  "c": {
+   "a": "Simon Carey",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:American_Express_Community_Stadium_-_geograph.org.uk_-_2200952.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/8/87/American_Express_Community_Stadium_-_geograph.org.uk_-_2200952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "American Express Community Stadium - geograph.org.uk - 2200952.jpg",
+  "name": "american express community stadium",
+  "r": 2
+ },
  "american express stadium": {
   "at": 1796839147,
   "c": {
-   "a": "Dominic Alves from Brighton, England",
-   "l": "CC BY 2.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Falmer_Stadium_-_night.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Falmer_Stadium_-_night.jpg/1280px-Falmer_Stadium_-_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Simon Carey",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:American_Express_Community_Stadium_-_geograph.org.uk_-_2200952.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/8/87/American_Express_Community_Stadium_-_geograph.org.uk_-_2200952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
-  "cf": "Falmer Stadium - night.jpg",
+  "cf": "American Express Community Stadium - geograph.org.uk - 2200952.jpg",
   "f": "Falmer Stadium - night.jpg",
   "home": "Brighton & Hove Albion",
   "item": "Brighton Community Stadium",
   "name": "American Express Stadium",
+  "r": 2
+ },
+ "amex stadium": {
+  "at": 1798287056,
+  "c": {
+   "a": "Simon Carey",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:American_Express_Community_Stadium_-_geograph.org.uk_-_2200952.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/8/87/American_Express_Community_Stadium_-_geograph.org.uk_-_2200952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "American Express Community Stadium - geograph.org.uk - 2200952.jpg",
+  "name": "amex stadium",
   "r": 2
  },
  "anfield": {
@@ -284,6 +308,30 @@
   "home": null,
   "item": null,
   "name": "Antarès, Le Mans",
+  "r": 2
+ },
+ "arena auf schalke": {
+  "at": 1798287056,
+  "c": {
+   "a": "Helfmann",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Arena_auf_Schalke_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Arena_auf_Schalke_-_panoramio.jpg/1280px-Arena_auf_Schalke_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Arena auf Schalke - panoramio.jpg",
+  "name": "arena auf schalke",
+  "r": 2
+ },
+ "arena aufschalke": {
+  "at": 1798287056,
+  "c": {
+   "a": "Helfmann",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Arena_auf_Schalke_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Arena_auf_Schalke_-_panoramio.jpg/1280px-Arena_auf_Schalke_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Arena auf Schalke - panoramio.jpg",
+  "name": "arena aufschalke",
   "r": 2
  },
  "arena botevgrad": {
@@ -592,6 +640,18 @@
   "name": "BORUSSIA-PARK",
   "r": 2
  },
+ "bramall lane": {
+  "at": 1798287056,
+  "c": {
+   "a": "Arne Müseler from Salzburg, AT",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2023_08_02_arne_mueseler_00137-Verbessert-RR_(53105641202).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2023_08_02_arne_mueseler_00137-Verbessert-RR_%2853105641202%29.jpg/1280px-2023_08_02_arne_mueseler_00137-Verbessert-RR_%2853105641202%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "2023 08 02 arne mueseler 00137-Verbessert-RR (53105641202).jpg",
+  "name": "bramall lane",
+  "r": 2
+ },
  "brann stadium": {
   "at": 1796839147,
   "c": {
@@ -790,6 +850,18 @@
   "name": "Circuit of the Americas",
   "r": 2
  },
+ "city ground": {
+  "at": 1798287056,
+  "c": {
+   "a": "Bernd Jatzwauk Pommes104",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:CityGroundPanorama.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/e/e1/CityGroundPanorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "CityGroundPanorama.jpg",
+  "name": "city ground",
+  "r": 2
+ },
  "ciutat esportiva joan gamper": {
   "at": 1796590433,
   "c": {
@@ -871,6 +943,18 @@
   "name": "Coliseum Burgos, Burgos",
   "r": 2
  },
+ "commerzbank-arena": {
+  "at": 1798287056,
+  "c": {
+   "a": "Vasyatka1",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Commerzbank-Arena.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Aerial_view_of_Commerzbank-Arena.jpg/1280px-Aerial_view_of_Commerzbank-Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Aerial view of Commerzbank-Arena.jpg",
+  "name": "commerzbank-arena",
+  "r": 2
+ },
  "community of madrid sports centre": {
   "at": 1796590433,
   "c": {
@@ -934,12 +1018,12 @@
  "craven cottage": {
   "at": 1796839147,
   "c": {
-   "a": "Quintin Soloviev",
-   "l": "CC BY 4.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Craven_Cottage_(Fulham).jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Craven_Cottage_%28Fulham%29.jpg/1280px-Craven_Cottage_%28Fulham%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Eirian Evans",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Approaching_Craven_Cottage,_the_home_ground_of_Fulham_-_geograph.org.uk_-_5735327.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Approaching_Craven_Cottage%2C_the_home_ground_of_Fulham_-_geograph.org.uk_-_5735327.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
-  "cf": "Craven Cottage (Fulham).jpg",
+  "cf": "Approaching Craven Cottage, the home ground of Fulham - geograph.org.uk - 5735327.jpg",
   "f": "Craven Cottage (Fulham).jpg",
   "home": "Fulham",
   "item": "Craven Cottage",
@@ -979,12 +1063,12 @@
  "de grolsch veste": {
   "at": 1797228274,
   "c": {
-   "a": "Mark92 at nl.wikipedia",
-   "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Grolsch_Veste_wedstrijd.JPG",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Grolsch_Veste_wedstrijd.JPG/1280px-Grolsch_Veste_wedstrijd.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "w:User:Ultras GE~enwiki",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Arke_Stadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Arke_Stadion.jpg/1280px-Arke_Stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Grolsch Veste wedstrijd.JPG",
+  "cf": "Arke Stadion.jpg",
   "f": "Grolsch Veste wedstrijd.JPG",
   "home": "FC Twente",
   "item": "De Grolsch Veste",
@@ -1004,6 +1088,18 @@
   "home": "Feyenoord Rotterdam",
   "item": "De Kuip",
   "name": "De Kuip",
+  "r": 2
+ },
+ "deutsche bank park": {
+  "at": 1798287056,
+  "c": {
+   "a": "Vasyatka1",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Commerzbank-Arena.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Aerial_view_of_Commerzbank-Arena.jpg/1280px-Aerial_view_of_Commerzbank-Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Aerial view of Commerzbank-Arena.jpg",
+  "name": "deutsche bank park",
   "r": 2
  },
  "dragao arena": {
@@ -1081,12 +1177,12 @@
  "elland road": {
   "at": 1797408263,
   "c": {
-   "a": "Lufc83",
-   "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Elland_Road_Stadium_panoramic_view_from_its_southeastearn_corner.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Elland_Road_Stadium_panoramic_view_from_its_southeastearn_corner.jpg/1280px-Elland_Road_Stadium_panoramic_view_from_its_southeastearn_corner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Arne Müseler from Salzburg, AT",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2023_08_01_arne_mueseler_00125-Verbessert-RR_(53105644397).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2023_08_01_arne_mueseler_00125-Verbessert-RR_%2853105644397%29.jpg/1280px-2023_08_01_arne_mueseler_00125-Verbessert-RR_%2853105644397%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Elland Road Stadium panoramic view from its southeastearn corner.jpg",
+  "cf": "2023 08 01 arne mueseler 00125-Verbessert-RR (53105644397).jpg",
   "f": "Elland Road Stadium panoramic view from its southeastearn corner.jpg",
   "home": "Leeds United",
   "item": "Elland Road",
@@ -1642,6 +1738,18 @@
   "name": "estadio de vallecas teresa rivero",
   "r": 2
  },
+ "estadio do bessa": {
+  "at": 1798287056,
+  "c": {
+   "a": "Mister No",
+   "l": "CC BY 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Estadio_do_Besa_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Estadio_do_Besa_-_panoramio.jpg/1280px-Estadio_do_Besa_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Estadio do Besa - panoramio.jpg",
+  "name": "estadio do bessa",
+  "r": 2
+ },
  "estadio do dragao": {
   "at": 1797177621,
   "c": {
@@ -2116,6 +2224,18 @@
   "name": "Estadio Municipal Nuevo Pepico Amat",
   "r": 2
  },
+ "estadio old trafford": {
+  "at": 1798287056,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/1280px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Manchester United Old Trafford.jpg",
+  "name": "estadio old trafford",
+  "r": 2
+ },
  "estadio ramon sanchez pizjuan": {
   "at": 1797846371,
   "c": {
@@ -2266,6 +2386,18 @@
   "name": "EWS Arena, Göppingen",
   "r": 2
  },
+ "falmer stadium": {
+  "at": 1798287056,
+  "c": {
+   "a": "Simon Carey",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:American_Express_Community_Stadium_-_geograph.org.uk_-_2200952.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/8/87/American_Express_Community_Stadium_-_geograph.org.uk_-_2200952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "American Express Community Stadium - geograph.org.uk - 2200952.jpg",
+  "name": "falmer stadium",
+  "r": 2
+ },
  "fernando buesa arena": {
   "at": 1796590433,
   "c": {
@@ -2341,6 +2473,18 @@
   "name": "Gabino Sosa Stadium, Rosario",
   "r": 2
  },
+ "galgenwaard": {
+  "at": 1798287056,
+  "c": {
+   "a": "Victor van Werkhooven",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Cityside_Galgenwaard.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Cityside_Galgenwaard.jpg/1280px-Cityside_Galgenwaard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Cityside Galgenwaard.jpg",
+  "name": "galgenwaard",
+  "r": 2
+ },
  "getec arena": {
   "at": 1796590433,
   "c": {
@@ -2354,6 +2498,18 @@
   "home": null,
   "item": "GETEC Arena",
   "name": "GETEC Arena, Magdeburg",
+  "r": 2
+ },
+ "gewiss stadium": {
+  "at": 1798287056,
+  "c": {
+   "a": "Saggittarius A",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Gewiss_Stadium_dall%27alto.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gewiss_Stadium_dall%27alto.jpg/1280px-Gewiss_Stadium_dall%27alto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Gewiss Stadium dall'alto.jpg",
+  "name": "gewiss stadium",
   "r": 2
  },
  "ghelamco arena": {
@@ -2401,6 +2557,18 @@
   "name": "Giulesti Stadium",
   "r": 2
  },
+ "giuseppe meazza": {
+  "at": 1798287056,
+  "c": {
+   "a": "Zakarie Faibis",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:San_Siro_Stadium_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/San_Siro_Stadium_01.jpg/1280px-San_Siro_Stadium_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "San Siro Stadium 01.jpg",
+  "name": "giuseppe meazza",
+  "r": 2
+ },
  "giuseppe sinigaglia": {
   "at": 1797071219,
   "c": {
@@ -2429,6 +2597,18 @@
   "home": "NEC Nijmegen",
   "item": "Stadion de Goffert",
   "name": "Goffertstadion",
+  "r": 2
+ },
+ "goodison park": {
+  "at": 1798287056,
+  "c": {
+   "a": "Arne Müseler from Salzburg, AT",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2023_07_31_arne_mueseler_00002-Verbessert-RR_(53105688647).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2023_07_31_arne_mueseler_00002-Verbessert-RR_%2853105688647%29.jpg/1280px-2023_07_31_arne_mueseler_00002-Verbessert-RR_%2853105688647%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "2023 07 31 arne mueseler 00002-Verbessert-RR (53105688647).jpg",
+  "name": "goodison park",
   "r": 2
  },
  "gradski stadion banja luka": {
@@ -2486,6 +2666,18 @@
   "home": null,
   "item": "Gran Canaria Arena",
   "name": "Gran Canaria Arena, Las Palmas de Gran Canaria",
+  "r": 2
+ },
+ "grolsch veste": {
+  "at": 1798287056,
+  "c": {
+   "a": "w:User:Ultras GE~enwiki",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Arke_Stadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Arke_Stadion.jpg/1280px-Arke_Stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Arke Stadion.jpg",
+  "name": "grolsch veste",
   "r": 2
  },
  "groupama stadium": {
@@ -2751,6 +2943,18 @@
   "name": "Kalnapilio Arena, Panevėžys",
   "r": 2
  },
+ "kenilworth road": {
+  "at": 1798287056,
+  "c": {
+   "a": "Dave Martin from Morecambe",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:KenilworthRoadPanorama.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/KenilworthRoadPanorama.jpg/1280px-KenilworthRoadPanorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "KenilworthRoadPanorama.jpg",
+  "name": "kenilworth road",
+  "r": 2
+ },
  "king abdullah sports city": {
   "at": 1796590433,
   "c": {
@@ -2764,6 +2968,18 @@
   "home": null,
   "item": "King Abdullah Sports City",
   "name": "King Abdullah Sports City, Jeddah",
+  "r": 2
+ },
+ "king power stadium": {
+  "at": 1798287056,
+  "c": {
+   "a": "Ian S",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:King_Power_Stadium,_Leicester_-_geograph.org.uk_-_6946373.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/King_Power_Stadium%2C_Leicester_-_geograph.org.uk_-_6946373.jpg/1280px-King_Power_Stadium%2C_Leicester_-_geograph.org.uk_-_6946373.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "King Power Stadium, Leicester - geograph.org.uk - 6946373.jpg",
+  "name": "king power stadium",
   "r": 2
  },
  "king saud university indoor arena": {
@@ -2847,6 +3063,18 @@
   "home": null,
   "item": "Kristianstad Arena",
   "name": "Kristianstad Arena",
+  "r": 2
+ },
+ "la beaujoire": {
+  "at": 1798287056,
+  "c": {
+   "a": "Passion-tango",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:La_Beaujoire_en_Septembre_2014.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/La_Beaujoire_en_Septembre_2014.jpg/1280px-La_Beaujoire_en_Septembre_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "La Beaujoire en Septembre 2014.jpg",
+  "name": "la beaujoire",
   "r": 2
  },
  "la ceramica": {
@@ -3020,6 +3248,18 @@
   },
   "cf": "Panorámica del estadio Martínez Valero.jpg",
   "name": "martinez valero",
+  "r": 2
+ },
+ "matmut atlantique": {
+  "at": 1798287056,
+  "c": {
+   "a": "Danny Last",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Matmut_Atlantique_2023.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/9/94/Stade_Matmut_Atlantique_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Stade Matmut Atlantique 2023.jpg",
+  "name": "matmut atlantique",
   "r": 2
  },
  "max-schmeling-halle": {
@@ -3231,6 +3471,30 @@
   "name": "Mittelhessen-Arena, Wetzlar",
   "r": 2
  },
+ "molineux": {
+  "at": 1798287056,
+  "c": {
+   "a": "Jaggery",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Billy_Wright_Stand,_Molineux_Stadium,_Wolverhampton_(geograph_5136855).jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/3/35/Billy_Wright_Stand%2C_Molineux_Stadium%2C_Wolverhampton_%28geograph_5136855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Billy Wright Stand, Molineux Stadium, Wolverhampton (geograph 5136855).jpg",
+  "name": "molineux",
+  "r": 2
+ },
+ "molineux stadium": {
+  "at": 1798287056,
+  "c": {
+   "a": "Jaggery",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Billy_Wright_Stand,_Molineux_Stadium,_Wolverhampton_(geograph_5136855).jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/3/35/Billy_Wright_Stand%2C_Molineux_Stadium%2C_Wolverhampton_%28geograph_5136855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Billy Wright Stand, Molineux Stadium, Wolverhampton (geograph 5136855).jpg",
+  "name": "molineux stadium",
+  "r": 2
+ },
  "monte-carlo country club": {
   "at": 1796590433,
   "c": {
@@ -3289,6 +3553,18 @@
   "home": null,
   "item": "Multiusos Fontes do Sar",
   "name": "Multiusos Fontes do Sar, Santiago de Compostela",
+  "r": 2
+ },
+ "mungersdorfer stadion": {
+  "at": 1798287056,
+  "c": {
+   "a": "Adir Benyamini",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:1_(The_M%C3%BCngersdorfer_Stadion_(RheinEnergie_Stadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/1_%28The_M%C3%BCngersdorfer_Stadion_%28RheinEnergie_Stadion.jpg/1280px-1_%28The_M%C3%BCngersdorfer_Stadion_%28RheinEnergie_Stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "1 (The Müngersdorfer Stadion (RheinEnergie Stadion.jpg",
+  "name": "mungersdorfer stadion",
   "r": 2
  },
  "municipal adolfo suarez": {
@@ -3408,6 +3684,18 @@
   "name": "Nou Estadi Castalia",
   "r": 2
  },
+ "nouveau stade de bordeaux": {
+  "at": 1798287056,
+  "c": {
+   "a": "Danny Last",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Matmut_Atlantique_2023.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/9/94/Stade_Matmut_Atlantique_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Stade Matmut Atlantique 2023.jpg",
+  "name": "nouveau stade de bordeaux",
+  "r": 2
+ },
  "nrgi arena": {
   "at": 1796590433,
   "c": {
@@ -3463,6 +3751,30 @@
   },
   "cf": "Bilbao - San Mamés 01.jpg",
   "name": "nuevo san mames",
+  "r": 2
+ },
+ "old trafford": {
+  "at": 1798287056,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/1280px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Manchester United Old Trafford.jpg",
+  "name": "old trafford",
+  "r": 2
+ },
+ "old trafford stadium": {
+  "at": 1798287056,
+  "c": {
+   "a": "Arne Müseler",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/1280px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Manchester United Old Trafford.jpg",
+  "name": "old trafford stadium",
   "r": 2
  },
  "olimpico": {
@@ -4279,16 +4591,28 @@
  "prezero arena": {
   "at": 1797177621,
   "c": {
-   "a": "Photographs by Radosław Drożdżewski (User:Zwiadowca21)",
+   "a": "Rolf Kickuth",
    "l": "CC BY-SA 4.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Sinsheim_-_Rhein-Neckar-Arena_-_blick_von_der_Burg_Steinsberg_2016-03-28_17-08-31.JPG",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Sinsheim_-_Rhein-Neckar-Arena_-_blick_von_der_Burg_Steinsberg_2016-03-28_17-08-31.JPG/1280px-Sinsheim_-_Rhein-Neckar-Arena_-_blick_von_der_Burg_Steinsberg_2016-03-28_17-08-31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "p": "https://commons.wikimedia.org/wiki/File:HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg/1280px-HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Sinsheim - Rhein-Neckar-Arena - blick von der Burg Steinsberg 2016-03-28 17-08-31.JPG",
+  "cf": "HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg",
   "f": "Sinsheim - Rhein-Neckar-Arena - blick von der Burg Steinsberg 2016-03-28 17-08-31.JPG",
   "home": "TSG Hoffenheim",
   "item": "SNP Arena",
   "name": "PreZero Arena",
+  "r": 2
+ },
+ "prezero-arena": {
+  "at": 1798287056,
+  "c": {
+   "a": "Rolf Kickuth",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg/1280px-HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg",
+  "name": "prezero-arena",
   "r": 2
  },
  "principe felipe arena": {
@@ -4513,19 +4837,55 @@
   "name": "Red Bull Arena Salzburg",
   "r": 2
  },
+ "rhein-neckar-arena": {
+  "at": 1798287056,
+  "c": {
+   "a": "Rolf Kickuth",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg/1280px-HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "HoffenheimPreZeroArenaGlider2020-05-21-12-34-16.jpg",
+  "name": "rhein-neckar-arena",
+  "r": 2
+ },
+ "rheinenergie stadion": {
+  "at": 1798287056,
+  "c": {
+   "a": "Adir Benyamini",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:1_(The_M%C3%BCngersdorfer_Stadion_(RheinEnergie_Stadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/1_%28The_M%C3%BCngersdorfer_Stadion_%28RheinEnergie_Stadion.jpg/1280px-1_%28The_M%C3%BCngersdorfer_Stadion_%28RheinEnergie_Stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "1 (The Müngersdorfer Stadion (RheinEnergie Stadion.jpg",
+  "name": "rheinenergie stadion",
+  "r": 2
+ },
  "rheinenergiestadion": {
   "at": 1797071219,
   "c": {
-   "a": "Maximilian Zarbl",
-   "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:FIFA_WM06_Stadion_Koeln.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/FIFA_WM06_Stadion_Koeln.jpg/1280px-FIFA_WM06_Stadion_Koeln.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Adir Benyamini",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:1_(The_M%C3%BCngersdorfer_Stadion_(RheinEnergie_Stadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/1_%28The_M%C3%BCngersdorfer_Stadion_%28RheinEnergie_Stadion.jpg/1280px-1_%28The_M%C3%BCngersdorfer_Stadion_%28RheinEnergie_Stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "FIFA WM06 Stadion Koeln.jpg",
+  "cf": "1 (The Müngersdorfer Stadion (RheinEnergie Stadion.jpg",
   "f": "FIFA WM06 Stadion Koeln.jpg",
   "home": "FC Cologne",
   "item": "RheinEnergie Stadion",
   "name": "RheinEnergieStadion",
+  "r": 2
+ },
+ "rheinenergiestadion koln": {
+  "at": 1798287056,
+  "c": {
+   "a": "Adir Benyamini",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:1_(The_M%C3%BCngersdorfer_Stadion_(RheinEnergie_Stadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/1_%28The_M%C3%BCngersdorfer_Stadion_%28RheinEnergie_Stadion.jpg/1280px-1_%28The_M%C3%BCngersdorfer_Stadion_%28RheinEnergie_Stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "1 (The Müngersdorfer Stadion (RheinEnergie Stadion.jpg",
+  "name": "rheinenergiestadion koln",
   "r": 2
  },
  "riazor": {
@@ -4609,6 +4969,18 @@
   "home": null,
   "item": null,
   "name": "Rothenbach-Halle, Melsungen",
+  "r": 2
+ },
+ "ruhrstadion": {
+  "at": 1798287056,
+  "c": {
+   "a": "Vonovia",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Vonovia_Ruhrstadion_2016_day.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Vonovia_Ruhrstadion_2016_day.jpg/1280px-Vonovia_Ruhrstadion_2016_day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Vonovia Ruhrstadion 2016 day.jpg",
+  "name": "ruhrstadion",
   "r": 2
  },
  "s. darius and s. gireno stadium": {
@@ -4752,12 +5124,12 @@
  "selhurst park": {
   "at": 1797177621,
   "c": {
-   "a": "Arne Müseler",
-   "l": "CC BY-SA 3.0 de",
-   "p": "https://commons.wikimedia.org/wiki/File:London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG/1280px-London_Selhurst_Park_crystal_palace_stadium_aerialview.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Arne Müseler from Salzburg, AT",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2023_09_09_arne_mueseler_17_17_46_00741-Verbessert-RR_(53283239192).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2023_09_09_arne_mueseler_17_17_46_00741-Verbessert-RR_%2853283239192%29.jpg/1280px-2023_09_09_arne_mueseler_17_17_46_00741-Verbessert-RR_%2853283239192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "London Selhurst Park crystal palace stadium aerialview.JPG",
+  "cf": "2023 09 09 arne mueseler 17 17 46 00741-Verbessert-RR (53283239192).jpg",
   "f": "London Selhurst Park crystal palace stadium aerialview.JPG",
   "home": "Crystal Palace",
   "item": "Selhurst Park",
@@ -4897,6 +5269,18 @@
   "name": "Spotify Camp Nou",
   "r": 2
  },
+ "st mary's stadium": {
+  "at": 1798287056,
+  "c": {
+   "a": "David Martin",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Chapel_Stand,_St_Mary%27s_Stadium_-_geograph.org.uk_-_1935650.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Chapel_Stand%2C_St_Mary%27s_Stadium_-_geograph.org.uk_-_1935650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Chapel Stand, St Mary's Stadium - geograph.org.uk - 1935650.jpg",
+  "name": "st mary's stadium",
+  "r": 2
+ },
  "st. james' park": {
   "at": 1798008209,
   "c": {
@@ -4910,6 +5294,18 @@
   "home": "Newcastle United",
   "item": "St James’ Park",
   "name": "St. James' Park",
+  "r": 2
+ },
+ "stade allianz riviera": {
+  "at": 1798287056,
+  "c": {
+   "a": "Supporterhéninois",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Allianz_Riviera_Juillet_2013.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Allianz_Riviera_Juillet_2013.jpg/1280px-Allianz_Riviera_Juillet_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Allianz Riviera Juillet 2013.jpg",
+  "name": "stade allianz riviera",
   "r": 2
  },
  "stade bollaert-delelis": {
@@ -4955,6 +5351,30 @@
   "home": "Troyes",
   "item": "Stade de l'Aube",
   "name": "Stade de l'Aube",
+  "r": 2
+ },
+ "stade de la beaujoire": {
+  "at": 1798287056,
+  "c": {
+   "a": "Passion-tango",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:La_Beaujoire_en_Septembre_2014.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/La_Beaujoire_en_Septembre_2014.jpg/1280px-La_Beaujoire_en_Septembre_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "La Beaujoire en Septembre 2014.jpg",
+  "name": "stade de la beaujoire",
+  "r": 2
+ },
+ "stade de la beaujoire - louis fonteneau": {
+  "at": 1798287056,
+  "c": {
+   "a": "Passion-tango",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:La_Beaujoire_en_Septembre_2014.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/La_Beaujoire_en_Septembre_2014.jpg/1280px-La_Beaujoire_en_Septembre_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "La Beaujoire en Septembre 2014.jpg",
+  "name": "stade de la beaujoire - louis fonteneau",
   "r": 2
  },
  "stade des flandres": {
@@ -5015,6 +5435,18 @@
   "home": "AS Monaco",
   "item": "Stade Louis II",
   "name": "Stade Louis II",
+  "r": 2
+ },
+ "stade matmut atlantique": {
+  "at": 1798287056,
+  "c": {
+   "a": "Danny Last",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stade_Matmut_Atlantique_2023.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/9/94/Stade_Matmut_Atlantique_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Stade Matmut Atlantique 2023.jpg",
+  "name": "stade matmut atlantique",
   "r": 2
  },
  "stade oceane": {
@@ -5107,6 +5539,18 @@
   "name": "Stadio Artemio Franchi",
   "r": 2
  },
+ "stadio atleti azzurri d'italia": {
+  "at": 1798287056,
+  "c": {
+   "a": "Saggittarius A",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Gewiss_Stadium_dall%27alto.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Gewiss_Stadium_dall%27alto.jpg/1280px-Gewiss_Stadium_dall%27alto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Gewiss Stadium dall'alto.jpg",
+  "name": "stadio atleti azzurri d'italia",
+  "r": 2
+ },
  "stadio benito stirpe": {
   "at": 1797354758,
   "c": {
@@ -5120,6 +5564,18 @@
   "home": "Frosinone",
   "item": "Benito Stirpe Stadium",
   "name": "Stadio Benito Stirpe",
+  "r": 2
+ },
+ "stadio carlo castellani": {
+  "at": 1798287056,
+  "c": {
+   "a": "Freepenguin",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Carlo_Castellani_Stadium_(Empoli).jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/2/24/Carlo_Castellani_Stadium_%28Empoli%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Carlo Castellani Stadium (Empoli).jpg",
+  "name": "stadio carlo castellani",
   "r": 2
  },
  "stadio diego armando maradona": {
@@ -5150,6 +5606,18 @@
   "home": "Udinese",
   "item": "Stadio Friuli",
   "name": "Stadio Friuli",
+  "r": 2
+ },
+ "stadio giuseppe meazza": {
+  "at": 1798287056,
+  "c": {
+   "a": "Zakarie Faibis",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:San_Siro_Stadium_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/San_Siro_Stadium_01.jpg/1280px-San_Siro_Stadium_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "San Siro Stadium 01.jpg",
+  "name": "stadio giuseppe meazza",
   "r": 2
  },
  "stadio luigi ferraris": {
@@ -5197,6 +5665,18 @@
   "name": "Stadio Pier Luigi Penzo",
   "r": 2
  },
+ "stadio san siro": {
+  "at": 1798287056,
+  "c": {
+   "a": "Zakarie Faibis",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:San_Siro_Stadium_01.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/San_Siro_Stadium_01.jpg/1280px-San_Siro_Stadium_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "San Siro Stadium 01.jpg",
+  "name": "stadio san siro",
+  "r": 2
+ },
  "stadion an der alten forsterei": {
   "at": 1797772840,
   "c": {
@@ -5212,15 +5692,39 @@
   "name": "Stadion An der Alten Försterei",
   "r": 2
  },
+ "stadion de galgenwaard": {
+  "at": 1798287056,
+  "c": {
+   "a": "Victor van Werkhooven",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Cityside_Galgenwaard.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Cityside_Galgenwaard.jpg/1280px-Cityside_Galgenwaard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Cityside Galgenwaard.jpg",
+  "name": "stadion de galgenwaard",
+  "r": 2
+ },
+ "stadion de grolsch veste": {
+  "at": 1798287056,
+  "c": {
+   "a": "w:User:Ultras GE~enwiki",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Arke_Stadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Arke_Stadion.jpg/1280px-Arke_Stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Arke Stadion.jpg",
+  "name": "stadion de grolsch veste",
+  "r": 2
+ },
  "stadion galgenwaard": {
   "at": 1796839147,
   "c": {
-   "a": "Kevertje77 at Dutch Wikipedia",
+   "a": "Victor van Werkhooven",
    "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Stadion_FC_Utrecht_-_Bunnikside.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Stadion_FC_Utrecht_-_Bunnikside.jpg/1280px-Stadion_FC_Utrecht_-_Bunnikside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "p": "https://commons.wikimedia.org/wiki/File:Cityside_Galgenwaard.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Cityside_Galgenwaard.jpg/1280px-Cityside_Galgenwaard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Stadion FC Utrecht - Bunnikside.jpg",
+  "cf": "Cityside Galgenwaard.jpg",
   "f": "Stadion FC Utrecht - Bunnikside.jpg",
   "home": "FC Utrecht",
   "item": "Stadion Galgenwaard",
@@ -5365,12 +5869,12 @@
  "stamford bridge": {
   "at": 1797546630,
   "c": {
-   "a": "Arne Müseler",
-   "l": "CC BY-SA 3.0 de",
-   "p": "https://commons.wikimedia.org/wiki/File:London_Stamford_Bridge.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/London_Stamford_Bridge.jpg/1280px-London_Stamford_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Arne Müseler from Salzburg, AT",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2023_09_09_arne_mueseler_12_51_26_00727-Verbessert-RR_(53283236912).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2023_09_09_arne_mueseler_12_51_26_00727-Verbessert-RR_%2853283236912%29.jpg/1280px-2023_09_09_arne_mueseler_12_51_26_00727-Verbessert-RR_%2853283236912%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "London Stamford Bridge.jpg",
+  "cf": "2023 09 09 arne mueseler 12 51 26 00727-Verbessert-RR (53283236912).jpg",
   "f": "London Stamford Bridge.jpg",
   "home": "Chelsea",
   "item": "Stamford Bridge",
@@ -5515,16 +6019,28 @@
  "the city ground": {
   "at": 1797546630,
   "c": {
-   "a": "Arne Müseler",
-   "l": "CC BY-SA 3.0 de",
-   "p": "https://commons.wikimedia.org/wiki/File:Nottingham_the_city_ground_stadium_forest.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Nottingham_the_city_ground_stadium_forest.jpg/1280px-Nottingham_the_city_ground_stadium_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Bernd Jatzwauk Pommes104",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:CityGroundPanorama.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/e/e1/CityGroundPanorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
   },
-  "cf": "Nottingham the city ground stadium forest.jpg",
+  "cf": "CityGroundPanorama.jpg",
   "f": "Nottingham the city ground stadium forest.jpg",
   "home": "Nottingham Forest",
   "item": "City Ground",
   "name": "The City Ground",
+  "r": 2
+ },
+ "the king power stadium": {
+  "at": 1798287056,
+  "c": {
+   "a": "Ian S",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:King_Power_Stadium,_Leicester_-_geograph.org.uk_-_6946373.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/King_Power_Stadium%2C_Leicester_-_geograph.org.uk_-_6946373.jpg/1280px-King_Power_Stadium%2C_Leicester_-_geograph.org.uk_-_6946373.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "King Power Stadium, Leicester - geograph.org.uk - 6946373.jpg",
+  "name": "the king power stadium",
   "r": 2
  },
  "the mkm stadium": {
@@ -5570,6 +6086,18 @@
   "home": "Tottenham Hotspur",
   "item": "Tottenham Hotspur Stadium",
   "name": "Tottenham Hotspur Stadium",
+  "r": 2
+ },
+ "turf moor": {
+  "at": 1798287056,
+  "c": {
+   "a": "Colin Smith",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Burnley_F.C._-_Turf_Moor_-_geograph.org.uk_-_7284628.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Burnley_F.C._-_Turf_Moor_-_geograph.org.uk_-_7284628.jpg/1280px-Burnley_F.C._-_Turf_Moor_-_geograph.org.uk_-_7284628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Burnley F.C. - Turf Moor - geograph.org.uk - 7284628.jpg",
+  "name": "turf moor",
   "r": 2
  },
  "tynecastle park": {
@@ -5680,16 +6208,28 @@
  "veltins arena": {
   "at": 1797772840,
   "c": {
-   "a": "Frank Vincentz",
+   "a": "Helfmann",
    "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Gelsenkirchen_-_Schalker_Feld_-_AufSchalke_26_ies.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Gelsenkirchen_-_Schalker_Feld_-_AufSchalke_26_ies.jpg/1280px-Gelsenkirchen_-_Schalker_Feld_-_AufSchalke_26_ies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "p": "https://commons.wikimedia.org/wiki/File:Arena_auf_Schalke_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Arena_auf_Schalke_-_panoramio.jpg/1280px-Arena_auf_Schalke_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Gelsenkirchen - Schalker Feld - AufSchalke 26 ies.jpg",
+  "cf": "Arena auf Schalke - panoramio.jpg",
   "f": "Gelsenkirchen - Schalker Feld - AufSchalke 26 ies.jpg",
   "home": "Schalke 04",
   "item": "Arena AufSchalke",
   "name": "Veltins Arena",
+  "r": 2
+ },
+ "veltins-arena": {
+  "at": 1798287056,
+  "c": {
+   "a": "Helfmann",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Arena_auf_Schalke_-_panoramio.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Arena_auf_Schalke_-_panoramio.jpg/1280px-Arena_auf_Schalke_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Arena auf Schalke - panoramio.jpg",
+  "name": "veltins-arena",
   "r": 2
  },
  "veszprem arena": {
@@ -5705,6 +6245,18 @@
   "home": null,
   "item": "Veszprém Aréna",
   "name": "Veszprém Aréna",
+  "r": 2
+ },
+ "vfl wolfsburg arena": {
+  "at": 1798287056,
+  "c": {
+   "a": "Axel Hindemith",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_of_the_Volkswagen_Arena.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/3/33/Fa%C3%A7ade_of_the_Volkswagen_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Façade of the Volkswagen Arena.jpg",
+  "name": "vfl wolfsburg arena",
   "r": 2
  },
  "via del mare": {
@@ -5791,6 +6343,30 @@
   "name": "Vitality Stadium",
   "r": 2
  },
+ "voith arena": {
+  "at": 1798287056,
+  "c": {
+   "a": "Thilo Parg at German Wikipedia",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Albstadion_HDH_20080209.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Albstadion_HDH_20080209.jpg/1280px-Albstadion_HDH_20080209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Albstadion HDH 20080209.jpg",
+  "name": "voith arena",
+  "r": 2
+ },
+ "voith-arena": {
+  "at": 1798287056,
+  "c": {
+   "a": "Thilo Parg at German Wikipedia",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Albstadion_HDH_20080209.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Albstadion_HDH_20080209.jpg/1280px-Albstadion_HDH_20080209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Albstadion HDH 20080209.jpg",
+  "name": "voith-arena",
+  "r": 2
+ },
  "volksparkstadion": {
   "at": 1796839147,
   "c": {
@@ -5806,6 +6382,42 @@
   "name": "Volksparkstadion",
   "r": 2
  },
+ "volkswagen arena": {
+  "at": 1798287056,
+  "c": {
+   "a": "Axel Hindemith",
+   "l": "Public domain",
+   "p": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_of_the_Volkswagen_Arena.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/3/33/Fa%C3%A7ade_of_the_Volkswagen_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Façade of the Volkswagen Arena.jpg",
+  "name": "volkswagen arena",
+  "r": 2
+ },
+ "vonovia ruhrstadion": {
+  "at": 1798287056,
+  "c": {
+   "a": "Vonovia",
+   "l": "CC BY-SA 3.0 de",
+   "p": "https://commons.wikimedia.org/wiki/File:Vonovia_Ruhrstadion_2016_day.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Vonovia_Ruhrstadion_2016_day.jpg/1280px-Vonovia_Ruhrstadion_2016_day.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Vonovia Ruhrstadion 2016 day.jpg",
+  "name": "vonovia ruhrstadion",
+  "r": 2
+ },
+ "waldstadion": {
+  "at": 1798287056,
+  "c": {
+   "a": "Vasyatka1",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Commerzbank-Arena.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Aerial_view_of_Commerzbank-Arena.jpg/1280px-Aerial_view_of_Commerzbank-Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Aerial view of Commerzbank-Arena.jpg",
+  "name": "waldstadion",
+  "r": 2
+ },
  "wanda metropolitano": {
   "at": 1797846371,
   "c": {
@@ -5818,19 +6430,43 @@
   "name": "wanda metropolitano",
   "r": 2
  },
+ "weser-stadion": {
+  "at": 1798287056,
+  "c": {
+   "a": "Arne Müseler from Salzburg, AT",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2024_09_09_1143_03_arne_mueseler_00042_(54008604038).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2024_09_09_1143_03_arne_mueseler_00042_%2854008604038%29.jpg/1280px-2024_09_09_1143_03_arne_mueseler_00042_%2854008604038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "2024 09 09 1143 03 arne mueseler 00042 (54008604038).jpg",
+  "name": "weser-stadion",
+  "r": 2
+ },
  "weserstadion": {
   "at": 1797177621,
   "c": {
-   "a": "Arne Müseler",
-   "l": "CC BY-SA 4.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Germany_bremen_stadium.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Germany_bremen_stadium.jpg/1280px-Germany_bremen_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Arne Müseler from Salzburg, AT",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2024_09_09_1143_03_arne_mueseler_00042_(54008604038).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2024_09_09_1143_03_arne_mueseler_00042_%2854008604038%29.jpg/1280px-2024_09_09_1143_03_arne_mueseler_00042_%2854008604038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Germany bremen stadium.jpg",
+  "cf": "2024 09 09 1143 03 arne mueseler 00042 (54008604038).jpg",
   "f": "Germany bremen stadium.jpg",
   "home": "Werder Bremen",
   "item": "Weserstadion",
   "name": "Weserstadion",
+  "r": 2
+ },
+ "wohninvest weserstadion": {
+  "at": 1798287056,
+  "c": {
+   "a": "Arne Müseler from Salzburg, AT",
+   "l": "CC BY-SA 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:2024_09_09_1143_03_arne_mueseler_00042_(54008604038).jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2024_09_09_1143_03_arne_mueseler_00042_%2854008604038%29.jpg/1280px-2024_09_09_1143_03_arne_mueseler_00042_%2854008604038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "2024 09 09 1143 03 arne mueseler 00042 (54008604038).jpg",
+  "name": "wohninvest weserstadion",
   "r": 2
  },
  "wunderino arena": {
@@ -5851,16 +6487,28 @@
  "wwk arena": {
   "at": 1797683596,
   "c": {
-   "a": "Futbol vic",
-   "l": "CC BY-SA 3.0",
-   "p": "https://commons.wikimedia.org/wiki/File:Impuls_Arena_Augsburg_2011.jpg",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Impuls_Arena_Augsburg_2011.jpg/1280px-Impuls_Arena_Augsburg_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "a": "Jøn123",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fassade_der_WWK-Arena_nach_einem_Heimsieg.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fassade_der_WWK-Arena_nach_einem_Heimsieg.jpg/1280px-Fassade_der_WWK-Arena_nach_einem_Heimsieg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
-  "cf": "Impuls Arena Augsburg 2011.jpg",
+  "cf": "Fassade der WWK-Arena nach einem Heimsieg.jpg",
   "f": "Impuls Arena Augsburg 2011.jpg",
   "home": "FC Augsburg",
   "item": "WWK Arena",
   "name": "WWK Arena",
+  "r": 2
+ },
+ "wwk-arena": {
+  "at": 1798287056,
+  "c": {
+   "a": "Jøn123",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Fassade_der_WWK-Arena_nach_einem_Heimsieg.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fassade_der_WWK-Arena_nach_einem_Heimsieg.jpg/1280px-Fassade_der_WWK-Arena_nach_einem_Heimsieg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Fassade der WWK-Arena nach einem Heimsieg.jpg",
+  "name": "wwk-arena",
   "r": 2
  },
  "yas marina circuit": {
