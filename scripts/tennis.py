@@ -32,6 +32,7 @@ TOURNAMENTS = [
     (["billie jean king"], "Billie Jean King Cup"),
     (["united cup"], "United Cup"),
     (["laver cup"], "Laver Cup"),
+    (["six kings"], "Six Kings Slam"),
     (["paris masters", "rolex paris"], "Paris Masters"),
     (["australian open"], "Australian Open"),
     (["roland garros", "french open"], "French Open"),
