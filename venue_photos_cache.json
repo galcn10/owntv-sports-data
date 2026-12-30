@@ -466,6 +466,21 @@
   "name": "Arena Zagreb",
   "r": 2
  },
+ "aspmyra stadion": {
+  "at": 1798614877,
+  "c": {
+   "a": "Røed",
+   "l": "CC BY-SA 2.5",
+   "p": "https://commons.wikimedia.org/wiki/File:Aspmyra_stadion.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Aspmyra_stadion.jpg/1280px-Aspmyra_stadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Aspmyra stadion.jpg",
+  "f": "Aspmyra stadion.jpg",
+  "home": "Bodo/Glimt",
+  "item": "Aspmyra Stadion",
+  "name": "Aspmyra Stadion",
+  "r": 2
+ },
  "astroballe": {
   "at": 1796590433,
   "c": {
@@ -1328,6 +1343,21 @@
   },
   "cf": "Lille vs PSG 2019 - Stade Pierre Mauroy.jpg",
   "name": "decathlon arena",
+  "r": 2
+ },
+ "decathlon arena - stade pierre-mauroy": {
+  "at": 1798614877,
+  "c": {
+   "a": "Liondartois",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg/1280px-Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Lille vs PSG 2019 - Stade Pierre Mauroy.jpg",
+  "f": "Lille vs PSG 2019 - Stade Pierre Mauroy.jpg",
+  "home": "Lille",
+  "item": "Pierre Mauroy Stadium",
+  "name": "Decathlon Arena - Stade Pierre-Mauroy",
   "r": 2
  },
  "deutsche bank park": {
@@ -4395,6 +4425,21 @@
   "name": "olympic stadium london",
   "r": 2
  },
+ "opap arena": {
+  "at": 1798614877,
+  "c": {
+   "a": "Alf van Beem",
+   "l": "CC0",
+   "p": "https://commons.wikimedia.org/wiki/File:Arena,_Ajax_stadion,_Amsterdam.JPG",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Arena%2C_Ajax_stadion%2C_Amsterdam.JPG/1280px-Arena%2C_Ajax_stadion%2C_Amsterdam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Arena, Ajax stadion, Amsterdam.JPG",
+  "f": "Arena, Ajax stadion, Amsterdam.JPG",
+  "home": "AEK Athens",
+  "item": "Johan Cruyff Arena",
+  "name": "OPAP Arena",
+  "r": 2
+ },
  "opel arena": {
   "at": 1798288146,
   "c": {
@@ -5381,6 +5426,21 @@
   "home": "Sevilla",
   "item": "Ramón Sánchez Pizjuán Stadium",
   "name": "Ramón Sánchez Pizjuán Stadium",
+  "r": 2
+ },
+ "rams park": {
+  "at": 1798614877,
+  "c": {
+   "a": "1886kusagi",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Galatasaray_Arena_North-West_Corner.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Galatasaray_Arena_North-West_Corner.jpg/1280px-Galatasaray_Arena_North-West_Corner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Galatasaray Arena North-West Corner.jpg",
+  "f": "Galatasaray Arena North-West Corner.jpg",
+  "home": "Galatasaray",
+  "item": "Rams Park",
+  "name": "RAMS Park",
   "r": 2
  },
  "ratiopharm arena": {
