@@ -370,6 +370,21 @@
   "name": "Antarès, Le Mans",
   "r": 2
  },
+ "arasen stadion": {
+  "at": 1798706484,
+  "c": {
+   "a": "Marius Lauritsen",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:%C3%85r%C3%A5sen.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%C3%85r%C3%A5sen.jpg/1280px-%C3%85r%C3%A5sen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Åråsen.jpg",
+  "f": "Åråsen.jpg",
+  "home": "Lillestrom",
+  "item": "Åråsen Stadion",
+  "name": "Arasen Stadion",
+  "r": 2
+ },
  "arechi": {
   "at": 1798288146,
   "c": {
@@ -932,6 +947,21 @@
   "home": "Albacete",
   "item": "Estadio Carlos Belmonte",
   "name": "Carlos Belmonte",
+  "r": 2
+ },
+ "celtic park": {
+  "at": 1798706484,
+  "c": {
+   "a": "Zhi Yong Lee from Glasgow, UK",
+   "l": "CC BY 2.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Celtic_park_2.jpg",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Celtic_park_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "cf": "Celtic park 2.jpg",
+  "f": "Celtic park 2.jpg",
+  "home": "Celtic",
+  "item": "Celtic Park",
+  "name": "Celtic Park",
   "r": 2
  },
  "centennial hall": {
@@ -2923,6 +2953,21 @@
   "name": "geoffroy-guichard",
   "r": 2
  },
+ "georgios karaiskakis stadium": {
+  "at": 1798706484,
+  "c": {
+   "a": "TodorBozhinov",
+   "l": "CC BY-SA 3.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Karaiskakis_Stadium_Piraeus_Olympiacos-Arsenal.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Karaiskakis_Stadium_Piraeus_Olympiacos-Arsenal.jpg/1280px-Karaiskakis_Stadium_Piraeus_Olympiacos-Arsenal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Karaiskakis Stadium Piraeus Olympiacos-Arsenal.jpg",
+  "f": "Karaiskakis Stadium Piraeus Olympiacos-Arsenal.jpg",
+  "home": "Olympiacos",
+  "item": "Karaiskakis Stadium",
+  "name": "Georgios Karaiskakis Stadium",
+  "r": 2
+ },
  "getec arena": {
   "at": 1796590433,
   "c": {
@@ -3128,6 +3173,21 @@
   },
   "cf": "Arke Stadion.jpg",
   "name": "grolsch veste",
+  "r": 2
+ },
+ "groupama arena": {
+  "at": 1798706484,
+  "c": {
+   "a": "Cezar Suceveanu",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Stadionul_Albert_Florian_din_Budapesta1.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Stadionul_Albert_Florian_din_Budapesta1.jpg/1280px-Stadionul_Albert_Florian_din_Budapesta1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Stadionul Albert Florian din Budapesta1.jpg",
+  "f": "Stadionul Albert Florian din Budapesta1.jpg",
+  "home": "Ferencvaros",
+  "item": "Groupama Arena",
+  "name": "Groupama Arena",
   "r": 2
  },
  "groupama stadium": {
@@ -3857,6 +3917,21 @@
   },
   "cf": "Mercedes-Benz Arena, Stuttgart - panoramio.jpg",
   "name": "mercedes-benz arena",
+  "r": 2
+ },
+ "merkur arena": {
+  "at": 1798706484,
+  "c": {
+   "a": "Thomas Ledl",
+   "l": "CC BY 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Merkur_Arena,_Graz.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Merkur_Arena%2C_Graz.jpg/1280px-Merkur_Arena%2C_Graz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Merkur Arena, Graz.jpg",
+  "f": "Merkur Arena, Graz.jpg",
+  "home": "SK Sturm Graz",
+  "item": "Merkur Arena",
+  "name": "Merkur Arena",
   "r": 2
  },
  "mestalla": {
@@ -7412,6 +7487,21 @@
   "home": "AFC Bournemouth",
   "item": "Dean Court",
   "name": "Vitality Stadium",
+  "r": 2
+ },
+ "vodafone park": {
+  "at": 1798706484,
+  "c": {
+   "a": "Matt Growcoot",
+   "l": "CC BY-SA 4.0",
+   "p": "https://commons.wikimedia.org/wiki/File:Vodafone_Park.jpg",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Vodafone_Park.jpg/1280px-Vodafone_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "cf": "Vodafone Park.jpg",
+  "f": "Vodafone Park.jpg",
+  "home": "Besiktas",
+  "item": "Beşiktaş Stadium",
+  "name": "Vodafone Park",
   "r": 2
  },
  "voith arena": {
